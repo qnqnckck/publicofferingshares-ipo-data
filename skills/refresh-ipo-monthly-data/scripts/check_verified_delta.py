@@ -246,6 +246,8 @@ def locate_event(data, target):
 def feed_value(stock, field):
     mapping = {
         "offerPrice": "fundamentals.offerPrice",
+        "priceBandMin": "fundamentals.priceBandMin",
+        "priceBandMax": "fundamentals.priceBandMax",
         "institutionCompetitionRate": "fundamentals.institutionCompetitionRate",
         "institutionParticipants": "fundamentals.institutionParticipants",
         "lockupCommitmentRate": "fundamentals.lockupCommitmentRate",
@@ -270,6 +272,22 @@ def feed_value(stock, field):
         except (KeyError, IndexError, TypeError, ValueError):
             return None
     return at(stock, dotted)
+
+
+def is_subscription_year_transfer(old_stock, stock, path, destination, evidence_dates):
+    """Only move a stable issue ID when an official retail window crosses years."""
+    if not isinstance(old_stock, dict) or not isinstance(stock, dict):
+        return False
+    try:
+        old_start = datetime.strptime(old_stock["subscriptionStart"], "%Y-%m-%d")
+        new_start = datetime.strptime(stock["subscriptionStart"], "%Y-%m-%d")
+    except (KeyError, ValueError, TypeError):
+        return False
+    return (old_stock.get("id") == stock.get("id") and
+            old_start.year != new_start.year and
+            path == f"ipo_competition_data/yearly/{old_start.year}.json" and
+            destination == f"ipo_competition_data/yearly/{new_start.year}.json" and
+            evidence_dates == (stock["subscriptionStart"], stock.get("subscriptionEnd")))
 
 
 def check(repo, manifest_path, source_record_path, source_root,
@@ -543,6 +561,25 @@ def check(repo, manifest_path, source_record_path, source_root,
             failures.append(f"target membership removal is not declared by a baseline row and membership=none: {item_id}")
         if item_id != target and (path, item_id) not in declared_removals:
             failures.append(f"non-target membership removal is not declared in the manifest: {item_id}")
+        if evidence.get("type") == "corrected_subscription_year":
+            dest = evidence.get("toPath")
+            old_stock = base_json(repo, base, stock_rel)
+            source = read_json(source_record_path).get("sources", {}).get(evidence.get("sourceName"), {})
+            raw = (source_root / source.get("rawFile", "")).resolve()
+            url = urlparse(source.get("url", ""))
+            dates = None
+            if (source_root in raw.parents and raw.is_file() and
+                    url.scheme == "https" and url.netloc == "dart.fss.or.kr" and
+                    url.path == "/report/viewer.do" and
+                    sha256(raw) == source.get("rawSha256")):
+                body = raw.read_text(encoding="utf-8")
+                if manifest["target"]["issuer"] in dart_document_text(body):
+                    dates = dart_subscription_dates(body)
+            if (item_id != target or dest not in manifest["changedDataPaths"] or
+                    manifest.get("feedMembership", {}).get(dest) != "one" or
+                    not is_subscription_year_transfer(old_stock, stock, path, dest, dates)):
+                failures.append(f"invalid source-backed subscription year transfer: {path}/{item_id}")
+            continue
         if evidence.get("type") == "canonical_recent_window_eviction":
             spec = manifest.get("canonicalWindow", {}).get(path, {})
             reference_path = manifest.get("newMembershipReferencePath")
@@ -751,7 +788,13 @@ def check(repo, manifest_path, source_record_path, source_root,
                 failures.append(f"canonical event differs from verified field: {field}")
     manual_path = repo / manifest["canonicalManualPath"]
     manual = read_json(manual_path).get(target)
-    if not isinstance(manual, dict):
+    if manifest.get("manualFundamentalsAbsent") is True:
+        old_manual_all = base_json(repo, base, manifest["canonicalManualPath"])
+        if (not isinstance(old_manual_all, dict) or target in old_manual_all or
+                target in read_json(manual_path) or manifest["canonicalManualPath"] in actual or
+                manifest.get("verifiedManualFields") or manifest.get("allowedCanonicalManualLeafPointers")):
+            failures.append("declared absent manual override exists or was modified")
+    elif not isinstance(manual, dict):
         failures.append("canonical manual fundamentals are missing the target")
     else:
         old_manual_all = base_json(repo, base, manifest["canonicalManualPath"])
