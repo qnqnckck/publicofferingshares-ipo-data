@@ -888,8 +888,8 @@
       "identifiers": {
         "subscriptionKey": "엔키화이트햇_20261201_20261202",
         "normalizedCompany": "엔키화이트햇",
-        "corpCode": null,
-        "stockCode": null,
+        "corpCode": "01795859",
+        "stockCode": "0091L0",
         "kindCode": null,
         "isin": null
       },
@@ -902,7 +902,7 @@
       "subscriptionStart": "2026-12-01",
       "subscriptionEnd": "2026-12-02",
       "refundDate": "2026-12-04",
-      "listingDate": null,
+      "listingDate": "2026-12-11",
       "lockupReleaseDate": null,
       "generalSharesDate": null,
       "cbBwDate": null,
@@ -911,21 +911,36 @@
         "신영증권"
       ],
       "fundamentals": {
-        "offerPrice": null,
+        "offerPrice": 16500,
         "priceBandMin": 13000,
         "priceBandMax": 16500,
-        "topBandConfirmation": null,
-        "institutionCompetitionRate": null,
-        "institutionParticipants": null,
-        "lockupCommitmentRate": null,
+        "topBandConfirmation": true,
+        "institutionCompetitionRate": 933.57,
+        "institutionParticipants": 1920,
+        "lockupCommitmentRate": 0.017831553044655515,
         "floatRate": 0.3795,
-        "marketCapKrw": null,
+        "marketCapKrw": 174873831000,
         "publicAllocationShares": 425000,
         "hasPutbackRight": false,
         "putbackSummary": "일반청약자 환매청구권 없음"
       },
       "outcome": null,
-      "snapshots": [],
+      "snapshots": [
+        {
+          "capturedAt": "2026-12-01T08:55:25.722706+09:00",
+          "source": "naver_ipo_disclosed_allocation",
+          "sourceUrl": "https://m.stock.naver.com/front-api/ipo/detail?code=A0091L0",
+          "brokers": [
+            {
+              "name": "신영증권",
+              "offeredShares": 425000,
+              "equalAllocationShares": 212500,
+              "proportionalAllocationShares": 212500,
+              "offerPrice": 16500
+            }
+          ]
+        }
+      ],
       "analysis": {
         "methodVersion": "ipo-score-v5-demand-value",
         "score": {
