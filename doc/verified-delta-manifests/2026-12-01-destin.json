@@ -1,0 +1,130 @@
+{
+  "baseHead": "2238ebf0898f5b208775aebfbd1c66e06a1e8c5a",
+  "target": {
+    "id": "데스틴파워_2026-12-14",
+    "issuer": "데스틴파워",
+    "company": "데스틴파워",
+    "stockCode": null
+  },
+  "allowedChangedPaths": [
+    "data/discovered/ipo_events.json",
+    "ipo_competition_data/stocks/데스틴파워_2026-12-14.json",
+    "ipo_competition_data/index.json",
+    "ipo_competition_data/dashboard.json",
+    "ipo_competition_data/upcoming.json",
+    "ipo_competition_data/yearly/2026.json",
+    "doc/verified-delta-manifests/2026-12-01-destin.json"
+  ],
+  "changedDataPaths": [
+    "data/discovered/ipo_events.json",
+    "ipo_competition_data/stocks/데스틴파워_2026-12-14.json",
+    "ipo_competition_data/index.json",
+    "ipo_competition_data/dashboard.json",
+    "ipo_competition_data/upcoming.json",
+    "ipo_competition_data/yearly/2026.json"
+  ],
+  "canonicalPaths": [
+    "data/discovered/ipo_events.json"
+  ],
+  "canonicalEventPath": "data/discovered/ipo_events.json",
+  "canonicalManualPath": "data/manual_fundamentals.json",
+  "canonicalVerifiedFields": {
+    "subscriptionStart": "2026-12-11",
+    "subscriptionEnd": "2026-12-14",
+    "refundDate": "2026-12-16",
+    "identifiers.subscriptionKey": "데스틴파워_20261211_20261214",
+    "sourceUrl": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20261116002218&dcmNo=11662699&eleId=9&offset=2806378&length=190466&dtd=dart4.xsd"
+  },
+  "verifiedManualFields": {},
+  "verifiedFields": {
+    "subscriptionStart": "2026-12-11",
+    "subscriptionEnd": "2026-12-14",
+    "refundDate": "2026-12-16",
+    "identifiers.subscriptionKey": "데스틴파워_20261211_20261214"
+  },
+  "feedPaths": [
+    "ipo_competition_data/index.json",
+    "ipo_competition_data/dashboard.json",
+    "ipo_competition_data/upcoming.json",
+    "ipo_competition_data/yearly/2026.json"
+  ],
+  "feedMembership": {
+    "ipo_competition_data/index.json": "preserve",
+    "ipo_competition_data/dashboard.json": "preserve",
+    "ipo_competition_data/upcoming.json": "preserve",
+    "ipo_competition_data/yearly/2026.json": "preserve"
+  },
+  "feedGeneratedAt": {
+    "ipo_competition_data/index.json": "2026-12-01T08:58:08.229864",
+    "ipo_competition_data/dashboard.json": "2026-12-01T08:58:08.229864",
+    "ipo_competition_data/upcoming.json": "2026-12-01T08:58:08.229864",
+    "ipo_competition_data/yearly/2026.json": "2026-12-01T08:58:08.229864"
+  },
+  "feedParityFields": [
+    "subscriptionStart",
+    "subscriptionEnd",
+    "refundDate",
+    "offerPrice",
+    "institutionCompetitionRate"
+  ],
+  "allowedFeedLeafPointers": {
+    "ipo_competition_data/index.json": [
+      "/expectedGainRate",
+      "/identifiers/subscriptionKey",
+      "/refundDate",
+      "/subscriptionEnd",
+      "/subscriptionStart"
+    ],
+    "ipo_competition_data/dashboard.json": [
+      "/identifiers/subscriptionKey",
+      "/refundDate",
+      "/subscriptionEnd",
+      "/subscriptionStart"
+    ],
+    "ipo_competition_data/upcoming.json": [
+      "/expectedGainRate",
+      "/identifiers/subscriptionKey",
+      "/refundDate",
+      "/subscriptionEnd",
+      "/subscriptionStart"
+    ],
+    "ipo_competition_data/yearly/2026.json": [
+      "/expectedGainRate",
+      "/identifiers/subscriptionKey",
+      "/refundDate",
+      "/subscriptionEnd",
+      "/subscriptionStart"
+    ]
+  },
+  "allowedStockLeafPointers": [
+    "/analysis/expectedReturn/assumptions/generalCalibrationSampleCount",
+    "/identifiers/subscriptionKey",
+    "/refundDate",
+    "/subscriptionEnd",
+    "/subscriptionStart"
+  ],
+  "allowedCanonicalEventLeafPointers": [
+    "/identifiers/subscriptionKey",
+    "/refundDate",
+    "/sourceUrl",
+    "/subscriptionEnd",
+    "/subscriptionStart"
+  ],
+  "allowedCanonicalManualLeafPointers": [],
+  "expectedSnapshots": [],
+  "requireEmptyRetailSnapshots": true,
+  "retainedNullFields": [],
+  "membershipAsOfDate": "2026-12-01",
+  "assertNotMemberPaths": [
+    "ipo_competition_data/active.json",
+    "ipo_competition_data/recent.json"
+  ],
+  "sourceRecordFields": {
+    "subscriptionStart": "2026-12-11",
+    "subscriptionEnd": "2026-12-14",
+    "refundDate": "2026-12-16",
+    "identifiers.subscriptionKey": "데스틴파워_20261211_20261214"
+  },
+  "membershipRemovalEvidence": [],
+  "manualFundamentalsAbsent": true
+}
