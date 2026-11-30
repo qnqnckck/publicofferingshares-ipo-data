@@ -1,0 +1,112 @@
+{
+  "baseHead": "f4d019929e994bd65fa341be41a7aaa3a1e5b610",
+  "target": {
+    "id": "이노보테라퓨틱스_2026-12-07",
+    "issuer": "이노보테라퓨틱스",
+    "company": "이노보테라퓨틱스",
+    "stockCode": null
+  },
+  "allowedChangedPaths": [
+    "data/discovered/ipo_events.json",
+    "ipo_competition_data/stocks/이노보테라퓨틱스_2026-12-07.json",
+    "ipo_competition_data/index.json",
+    "ipo_competition_data/dashboard.json",
+    "ipo_competition_data/upcoming.json",
+    "ipo_competition_data/yearly/2026.json",
+    "doc/verified-delta-manifests/2026-12-01-inno.json"
+  ],
+  "changedDataPaths": [
+    "data/discovered/ipo_events.json",
+    "ipo_competition_data/stocks/이노보테라퓨틱스_2026-12-07.json",
+    "ipo_competition_data/index.json",
+    "ipo_competition_data/dashboard.json",
+    "ipo_competition_data/upcoming.json",
+    "ipo_competition_data/yearly/2026.json"
+  ],
+  "canonicalPaths": [
+    "data/discovered/ipo_events.json"
+  ],
+  "canonicalEventPath": "data/discovered/ipo_events.json",
+  "canonicalManualPath": "data/manual_fundamentals.json",
+  "canonicalVerifiedFields": {
+    "subscriptionStart": "2026-12-07",
+    "subscriptionEnd": "2026-12-08",
+    "listingDate": "2026-12-16",
+    "identifiers.subscriptionKey": "이노보테라퓨틱스_20261207_20261208",
+    "sourceUrl": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20261109000160&dcmNo=11646214&eleId=9&offset=695546&length=190462&dtd=dart4.xsd"
+  },
+  "verifiedManualFields": {},
+  "verifiedFields": {
+    "subscriptionStart": "2026-12-07",
+    "subscriptionEnd": "2026-12-08",
+    "listingDate": "2026-12-16",
+    "identifiers.subscriptionKey": "이노보테라퓨틱스_20261207_20261208"
+  },
+  "feedPaths": [
+    "ipo_competition_data/index.json",
+    "ipo_competition_data/dashboard.json",
+    "ipo_competition_data/upcoming.json",
+    "ipo_competition_data/yearly/2026.json"
+  ],
+  "feedMembership": {
+    "ipo_competition_data/index.json": "preserve",
+    "ipo_competition_data/dashboard.json": "preserve",
+    "ipo_competition_data/upcoming.json": "preserve",
+    "ipo_competition_data/yearly/2026.json": "preserve"
+  },
+  "feedGeneratedAt": {
+    "ipo_competition_data/index.json": "2026-12-01T08:58:13.124553",
+    "ipo_competition_data/dashboard.json": "2026-12-01T08:58:13.124553",
+    "ipo_competition_data/upcoming.json": "2026-12-01T08:58:13.124553",
+    "ipo_competition_data/yearly/2026.json": "2026-12-01T08:58:13.124553"
+  },
+  "feedParityFields": [
+    "subscriptionStart",
+    "subscriptionEnd",
+    "listingDate",
+    "offerPrice",
+    "institutionCompetitionRate"
+  ],
+  "allowedFeedLeafPointers": {
+    "ipo_competition_data/index.json": [
+      "/expectedGainRate",
+      "/listingDate"
+    ],
+    "ipo_competition_data/dashboard.json": [
+      "/listingDate"
+    ],
+    "ipo_competition_data/upcoming.json": [
+      "/expectedGainRate",
+      "/listingDate"
+    ],
+    "ipo_competition_data/yearly/2026.json": [
+      "/expectedGainRate",
+      "/listingDate"
+    ]
+  },
+  "allowedStockLeafPointers": [
+    "/analysis/expectedReturn/assumptions/generalCalibrationSampleCount",
+    "/listingDate"
+  ],
+  "allowedCanonicalEventLeafPointers": [
+    "/listingDate",
+    "/sourceUrl"
+  ],
+  "allowedCanonicalManualLeafPointers": [],
+  "expectedSnapshots": [],
+  "requireEmptyRetailSnapshots": true,
+  "retainedNullFields": [],
+  "membershipAsOfDate": "2026-12-01",
+  "assertNotMemberPaths": [
+    "ipo_competition_data/active.json",
+    "ipo_competition_data/recent.json"
+  ],
+  "sourceRecordFields": {
+    "subscriptionStart": "2026-12-07",
+    "subscriptionEnd": "2026-12-08",
+    "listingDate": "2026-12-16",
+    "identifiers.subscriptionKey": "이노보테라퓨틱스_20261207_20261208"
+  },
+  "membershipRemovalEvidence": [],
+  "manualFundamentalsAbsent": true
+}
