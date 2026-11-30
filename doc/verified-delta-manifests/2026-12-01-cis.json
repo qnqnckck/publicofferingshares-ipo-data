@@ -1,0 +1,107 @@
+{
+  "baseHead": "6277cebfc592f28399858273c8a4b217e8f27de9",
+  "target": {
+    "id": "씨아이에스케미칼_2026-12-10",
+    "issuer": "씨아이에스케미칼",
+    "company": "씨아이에스케미칼",
+    "stockCode": null
+  },
+  "allowedChangedPaths": [
+    "data/discovered/ipo_events.json",
+    "ipo_competition_data/stocks/씨아이에스케미칼_2026-12-10.json",
+    "ipo_competition_data/index.json",
+    "ipo_competition_data/dashboard.json",
+    "ipo_competition_data/upcoming.json",
+    "ipo_competition_data/yearly/2027.json",
+    "doc/verified-delta-manifests/2026-12-01-cis.json"
+  ],
+  "changedDataPaths": [
+    "data/discovered/ipo_events.json",
+    "ipo_competition_data/stocks/씨아이에스케미칼_2026-12-10.json",
+    "ipo_competition_data/index.json",
+    "ipo_competition_data/dashboard.json",
+    "ipo_competition_data/upcoming.json",
+    "ipo_competition_data/yearly/2027.json"
+  ],
+  "canonicalPaths": [
+    "data/discovered/ipo_events.json"
+  ],
+  "canonicalEventPath": "data/discovered/ipo_events.json",
+  "canonicalManualPath": "data/manual_fundamentals.json",
+  "canonicalVerifiedFields": {
+    "subscriptionStart": "2027-01-21",
+    "subscriptionEnd": "2027-01-22",
+    "listingDate": "2027-02-03",
+    "identifiers.subscriptionKey": "씨아이에스케미칼_20270121_20270122",
+    "sourceUrl": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20261127001324&dcmNo=11679706&eleId=1&offset=849&length=2452717&dtd=dart4.xsd"
+  },
+  "verifiedManualFields": {},
+  "verifiedFields": {
+    "subscriptionStart": "2027-01-21",
+    "subscriptionEnd": "2027-01-22",
+    "listingDate": "2027-02-03",
+    "identifiers.subscriptionKey": "씨아이에스케미칼_20270121_20270122"
+  },
+  "feedPaths": [
+    "ipo_competition_data/index.json",
+    "ipo_competition_data/dashboard.json",
+    "ipo_competition_data/upcoming.json",
+    "ipo_competition_data/yearly/2027.json"
+  ],
+  "feedMembership": {
+    "ipo_competition_data/index.json": "preserve",
+    "ipo_competition_data/dashboard.json": "preserve",
+    "ipo_competition_data/upcoming.json": "preserve",
+    "ipo_competition_data/yearly/2027.json": "preserve"
+  },
+  "feedGeneratedAt": {
+    "ipo_competition_data/index.json": "2026-12-01T08:58:19.662538",
+    "ipo_competition_data/dashboard.json": "2026-12-01T08:58:19.662538",
+    "ipo_competition_data/upcoming.json": "2026-12-01T08:58:19.662538",
+    "ipo_competition_data/yearly/2027.json": "2026-12-01T08:58:19.662538"
+  },
+  "feedParityFields": [
+    "subscriptionStart",
+    "subscriptionEnd",
+    "listingDate",
+    "offerPrice",
+    "institutionCompetitionRate"
+  ],
+  "allowedFeedLeafPointers": {
+    "ipo_competition_data/index.json": [
+      "/listingDate"
+    ],
+    "ipo_competition_data/dashboard.json": [
+      "/listingDate"
+    ],
+    "ipo_competition_data/upcoming.json": [
+      "/listingDate"
+    ],
+    "ipo_competition_data/yearly/2027.json": [
+      "/listingDate"
+    ]
+  },
+  "allowedStockLeafPointers": [
+    "/listingDate"
+  ],
+  "allowedCanonicalEventLeafPointers": [
+    "/listingDate"
+  ],
+  "allowedCanonicalManualLeafPointers": [],
+  "expectedSnapshots": [],
+  "requireEmptyRetailSnapshots": true,
+  "retainedNullFields": [],
+  "membershipAsOfDate": "2026-12-01",
+  "assertNotMemberPaths": [
+    "ipo_competition_data/active.json",
+    "ipo_competition_data/recent.json"
+  ],
+  "sourceRecordFields": {
+    "subscriptionStart": "2027-01-21",
+    "subscriptionEnd": "2027-01-22",
+    "listingDate": "2027-02-03",
+    "identifiers.subscriptionKey": "씨아이에스케미칼_20270121_20270122"
+  },
+  "membershipRemovalEvidence": [],
+  "manualFundamentalsAbsent": true
+}
