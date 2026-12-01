@@ -295,6 +295,10 @@ def check(repo, manifest_path, source_record_path, source_root,
     repo = Path(repo).resolve()
     source_root = Path(source_root).resolve()
     manifest = read_json(manifest_path)
+    if manifest.get("policyVersion") == "verified_new_offerings_v1":
+        from check_new_offerings import check_new_offerings
+        return check_new_offerings(repo, manifest_path, source_record_path, source_root,
+                                   baseline_phase, candidate_phase, baseline_completeness, candidate_completeness)
     failures, notes = [], []
     base = manifest["baseHead"]
     if git(repo, "rev-parse", "HEAD") != base:
