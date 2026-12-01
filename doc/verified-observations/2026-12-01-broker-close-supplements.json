@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "timezone": "Asia/Seoul",
+  "language": "ko",
+  "scope": "Supplementary provider observations for an existing timestamp. Existing published snapshots and feed values are preserved.",
+  "observations": [
+    {
+      "eventId": "이에스티_2026-10-22",
+      "company": "이에스티",
+      "stockCode": "495910",
+      "broker": "대신증권",
+      "providerUpdatedAt": "2026-10-23T16:02:47+09:00",
+      "retrievedAt": "2026-12-01T09:03:45.287133+09:00",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/detail?code=A495910",
+      "rawSha256": "b66ff364ac22d368575fce0f146762b4b488864c77b876b2e4bd498e872240b0",
+      "sourceField": "joinManagers[].ttlCmptRatio",
+      "observation": {
+        "competitionRate": 28.95
+      },
+      "existingSnapshot": {
+        "source": "naver_calculator_intraday_observation",
+        "capturedAt": "2026-10-23T16:02:47+09:00",
+        "competitionRate": null
+      },
+      "status": "supplementary_observation_only"
+    },
+    {
+      "eventId": "래블업_2026-10-22",
+      "company": "래블업",
+      "stockCode": "0147B0",
+      "broker": "NH투자증권",
+      "providerUpdatedAt": "2026-10-23T16:02:49+09:00",
+      "retrievedAt": "2026-12-01T09:06:42.178761+09:00",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/detail?code=A0147B0",
+      "rawSha256": "c88c5c87ef5a4f67cb3f54fe9ab08ecfbfcb3c90061967b2861575f76a88ef44",
+      "sourceField": "joinManagers[].ttlCmptRatio",
+      "observation": {
+        "competitionRate": 3.55
+      },
+      "existingSnapshot": {
+        "source": "naver_calculator_intraday_observation",
+        "capturedAt": "2026-10-23T16:02:49+09:00",
+        "competitionRate": null
+      },
+      "status": "supplementary_observation_only"
+    },
+    {
+      "eventId": "영광_2026-10-22",
+      "company": "영광",
+      "stockCode": "359410",
+      "broker": "한국투자증권",
+      "providerUpdatedAt": "2026-10-23T16:02:49+09:00",
+      "retrievedAt": "2026-12-01T09:06:42.273075+09:00",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/detail?code=A359410",
+      "rawSha256": "cea873d8ec3cadc6fc7247b9c6aeb4650c09703f99b63c4ca3a5d642a8320520",
+      "sourceField": "joinManagers[].ttlCmptRatio",
+      "observation": {
+        "competitionRate": 684.73
+      },
+      "existingSnapshot": {
+        "source": "naver_calculator_intraday_observation",
+        "capturedAt": "2026-10-23T16:02:49+09:00",
+        "competitionRate": null
+      },
+      "status": "supplementary_observation_only"
+    }
+  ]
+}
