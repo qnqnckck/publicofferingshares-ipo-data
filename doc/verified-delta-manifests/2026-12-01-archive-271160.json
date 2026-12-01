@@ -1,0 +1,178 @@
+{
+  "baseHead": "034214e9e4a528bca5f09f02435c03f338fdb15f",
+  "target": {
+    "id": "하나에어로다이내믹스_2026-11-10",
+    "company": "하나에어로다이내믹스",
+    "issuer": "하나에어로다이내믹스",
+    "stockCode": "271160",
+    "date": "2026-11-10"
+  },
+  "allowedChangedPaths": [
+    "data/broker_snapshots/2026-12-01-archive-271160.json",
+    "ipo_competition_data/stocks/하나에어로다이내믹스_2026-11-10.json",
+    "doc/verified-delta-manifests/2026-12-01-archive-271160.json"
+  ],
+  "changedDataPaths": [
+    "data/broker_snapshots/2026-12-01-archive-271160.json",
+    "ipo_competition_data/stocks/하나에어로다이내믹스_2026-11-10.json"
+  ],
+  "canonicalPaths": [
+    "data/broker_snapshots/2026-12-01-archive-271160.json"
+  ],
+  "canonicalEventPath": "data/discovered/ipo_events.json",
+  "canonicalManualPath": "data/manual_fundamentals.json",
+  "canonicalVerifiedFields": {},
+  "verifiedManualFields": {},
+  "verifiedFields": {
+    "snapshots.0": {
+      "capturedAt": "2026-11-11T16:00:22+09:00",
+      "source": "naver_ipo_broker_close_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/detail?code=A271160",
+      "brokers": [
+        {
+          "name": "IBK투자증권",
+          "offeredShares": 1100000,
+          "subscribedShares": null,
+          "offerPrice": 5700,
+          "depositRate": null,
+          "feeKrw": null,
+          "competitionRate": 1851.14,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 3702.28,
+          "equalAllocationShares": 550000,
+          "proportionalAllocationShares": 550000,
+          "expectedEqualShares": null,
+          "applicationCount": 129620
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 1100000,
+        "subscribedShares": null,
+        "competitionRate": 1851.14
+      }
+    }
+  },
+  "feedPaths": [],
+  "feedMembership": {},
+  "feedGeneratedAt": {},
+  "feedParityFields": [],
+  "newMembershipReferencePath": "ipo_competition_data/index.json",
+  "allowedFeedLeafPointers": {},
+  "allowedStockLeafPointers": [
+    "/snapshots"
+  ],
+  "allowedCanonicalEventLeafPointers": [],
+  "allowedCanonicalManualLeafPointers": [],
+  "expectedSnapshots": [
+    {
+      "capturedAt": "2026-11-11T16:00:22+09:00",
+      "source": "naver_ipo_broker_close_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/detail?code=A271160",
+      "brokers": [
+        {
+          "name": "IBK투자증권",
+          "offeredShares": 1100000,
+          "subscribedShares": null,
+          "offerPrice": 5700,
+          "depositRate": null,
+          "feeKrw": null,
+          "competitionRate": 1851.14,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 3702.28,
+          "equalAllocationShares": 550000,
+          "proportionalAllocationShares": 550000,
+          "expectedEqualShares": null,
+          "applicationCount": 129620
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 1100000,
+        "subscribedShares": null,
+        "competitionRate": 1851.14
+      }
+    },
+    {
+      "capturedAt": "2026-11-13T19:32:19.532600+09:00",
+      "source": "dart_official_issuance_results_report",
+      "sourceUrl": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20261113000458&dcmNo=11653471&eleId=1&offset=0&length=0&dtd=dart4.xsd",
+      "brokers": [
+        {
+          "name": "IBK투자증권",
+          "offeredShares": 1100000,
+          "subscribedShares": 2036256250,
+          "offerPrice": 5700,
+          "depositRate": null,
+          "feeKrw": null,
+          "competitionRate": 1851.1420454545455,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": null,
+          "equalAllocationShares": 550000,
+          "proportionalAllocationShares": 550000,
+          "expectedEqualShares": null,
+          "applicationCount": 129620
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 1100000,
+        "subscribedShares": 2036256250,
+        "competitionRate": 1851.1420454545455
+      }
+    }
+  ],
+  "requireEmptyRetailSnapshots": false,
+  "retainedNullFields": [],
+  "membershipAsOfDate": "2026-12-01",
+  "assertNotMemberPaths": [
+    "ipo_competition_data/upcoming.json",
+    "ipo_competition_data/active.json"
+  ],
+  "sourceRecordFields": {
+    "brokers.0.updtTm": "2026-11-11T16:00:22",
+    "brokers.0.orgEqlShares": 550000,
+    "brokers.0.orgPrtShares": 550000,
+    "brokers.0.ttlCmptRatio": 1851.14,
+    "brokers.0.prtCmptRatio": 3702.28,
+    "brokers.0.sbscNum": 129620
+  },
+  "membershipRemovalEvidence": [],
+  "feedVerifiedValues": {},
+  "sourceObservations": [
+    {
+      "kind": "historical_broker_observation",
+      "sourceUpdatedAt": "2026-11-11T16:00:22+09:00",
+      "collectedAt": "2026-12-01T09:03:45.120125+09:00",
+      "rawSha256": "a5c9a23ba5f6cb640f650420d8a1924c86fc147f97a965b08595accbba322bf3",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/detail?code=A271160"
+    }
+  ],
+  "historicalBrokerInsertion": {
+    "inputPath": "data/broker_snapshots/2026-12-01-archive-271160.json",
+    "snapshot": {
+      "capturedAt": "2026-11-11T16:00:22+09:00",
+      "source": "naver_ipo_broker_close_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/detail?code=A271160",
+      "brokers": [
+        {
+          "name": "IBK투자증권",
+          "offeredShares": 1100000,
+          "subscribedShares": null,
+          "offerPrice": 5700,
+          "depositRate": null,
+          "feeKrw": null,
+          "competitionRate": 1851.14,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 3702.28,
+          "equalAllocationShares": 550000,
+          "proportionalAllocationShares": 550000,
+          "expectedEqualShares": null,
+          "applicationCount": 129620
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 1100000,
+        "subscribedShares": null,
+        "competitionRate": 1851.14
+      }
+    }
+  }
+}
