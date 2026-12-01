@@ -1,0 +1,168 @@
+{
+  "baseHead": "8168a99d4f02059e88ed999703d4d99d71eb018b",
+  "target": {
+    "id": "엠비디_2026-11-12",
+    "company": "엠비디",
+    "issuer": "엠비디",
+    "stockCode": "498150",
+    "broker": "하나증권",
+    "date": "2026-11-12"
+  },
+  "canonicalPaths": [
+    "data/discovered/ipo_events.json",
+    "data/outcomes/2026-12-01-mbd-listing.json"
+  ],
+  "canonicalEventPath": "data/discovered/ipo_events.json",
+  "canonicalManualPath": "data/manual_fundamentals.json",
+  "changedDataPaths": [
+    "data/discovered/ipo_events.json",
+    "ipo_competition_data/stocks/엠비디_2026-11-12.json",
+    "ipo_competition_data/index.json",
+    "ipo_competition_data/recent.json",
+    "ipo_competition_data/yearly/2026.json",
+    "ipo_competition_data/dashboard.json",
+    "data/outcomes/2026-12-01-mbd-listing.json"
+  ],
+  "allowedChangedPaths": [
+    "data/discovered/ipo_events.json",
+    "ipo_competition_data/stocks/엠비디_2026-11-12.json",
+    "doc/verified-delta-manifests/2026-12-01-mbd-listing.json",
+    "ipo_competition_data/index.json",
+    "ipo_competition_data/recent.json",
+    "ipo_competition_data/yearly/2026.json",
+    "ipo_competition_data/dashboard.json",
+    "data/outcomes/2026-12-01-mbd-listing.json"
+  ],
+  "canonicalVerifiedFields": {
+    "listingDate": "2026-11-24"
+  },
+  "verifiedManualFields": {},
+  "verifiedFields": {
+    "listingDate": "2026-11-24",
+    "outcome.openReturnRate": -0.15285714285714286,
+    "outcome.highReturnRate": -0.04285714285714286,
+    "outcome.closeReturnRate": -0.4
+  },
+  "feedPaths": [
+    "ipo_competition_data/index.json",
+    "ipo_competition_data/recent.json",
+    "ipo_competition_data/yearly/2026.json",
+    "ipo_competition_data/dashboard.json"
+  ],
+  "feedMembership": {
+    "ipo_competition_data/index.json": "preserve",
+    "ipo_competition_data/recent.json": "preserve",
+    "ipo_competition_data/yearly/2026.json": "preserve",
+    "ipo_competition_data/dashboard.json": "preserve"
+  },
+  "feedParityFields": [
+    "listingDate"
+  ],
+  "feedVerifiedValues": {
+    "ipo_competition_data/index.json": {
+      "listingDate": "2026-11-24"
+    },
+    "ipo_competition_data/recent.json": {
+      "listingDate": "2026-11-24"
+    },
+    "ipo_competition_data/yearly/2026.json": {
+      "listingDate": "2026-11-24"
+    },
+    "ipo_competition_data/dashboard.json": {
+      "listingDate": "2026-11-24"
+    }
+  },
+  "feedGeneratedAt": {
+    "ipo_competition_data/index.json": "2026-12-01T09:00:15.506661",
+    "ipo_competition_data/recent.json": "2026-12-01T09:00:15.506661",
+    "ipo_competition_data/yearly/2026.json": "2026-12-01T09:00:15.506661",
+    "ipo_competition_data/dashboard.json": "2026-12-01T09:00:15.506661"
+  },
+  "allowedFeedLeafPointers": {
+    "ipo_competition_data/index.json": [
+      "/listingDate"
+    ],
+    "ipo_competition_data/recent.json": [
+      "/listingDate"
+    ],
+    "ipo_competition_data/yearly/2026.json": [
+      "/listingDate"
+    ],
+    "ipo_competition_data/dashboard.json": [
+      "/listingDate"
+    ]
+  },
+  "allowedStockLeafPointers": [
+    "/listingDate",
+    "/outcome",
+    "/analysis/inputs/hasOutcome"
+  ],
+  "allowedCanonicalEventLeafPointers": [
+    "/listingDate"
+  ],
+  "allowedCanonicalManualLeafPointers": [],
+  "expectedSnapshots": [
+    {
+      "capturedAt": "2026-11-23T00:00:16.821878+09:00",
+      "source": "dart_official_issuance_results_report",
+      "sourceUrl": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20261117000038&dcmNo=11662979&eleId=5&offset=6830&length=134344&dtd=dart4.xsd",
+      "brokers": [
+        {
+          "name": "하나증권",
+          "offeredShares": 500000,
+          "subscribedShares": 86457840,
+          "offerPrice": 7000,
+          "depositRate": null,
+          "feeKrw": null,
+          "competitionRate": 172.91568,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": null,
+          "equalAllocationShares": 250000,
+          "proportionalAllocationShares": 250000,
+          "expectedEqualShares": null,
+          "applicationCount": 37635
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 500000,
+        "subscribedShares": 86457840,
+        "competitionRate": 172.91568
+      }
+    }
+  ],
+  "requireEmptyRetailSnapshots": false,
+  "retainedNullFields": [],
+  "sourceRecordFields": {
+    "listingDate": "2026-11-24",
+    "openPrice": 5930,
+    "highPrice": 6700,
+    "closePrice": 4200
+  },
+  "assertNotMemberPaths": [
+    "ipo_competition_data/active.json",
+    "ipo_competition_data/upcoming.json"
+  ],
+  "membershipRemovalEvidence": [],
+  "sourceObservation": {
+    "field": "listingDate",
+    "value": "2026-11-24",
+    "status": "listed",
+    "sourceUrl": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do",
+    "rawSha256": "e74de8080489517b327213842feebfc30a9ebc6d2eac33aa38e25f0d17c1b702"
+  },
+  "sourceObservations": [
+    {
+      "field": "listingDate",
+      "value": "2026-11-24",
+      "status": "listed",
+      "sourceUrl": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do",
+      "rawSha256": "e74de8080489517b327213842feebfc30a9ebc6d2eac33aa38e25f0d17c1b702"
+    },
+    {
+      "field": "outcome",
+      "sourceUrl": "https://fchart.stock.naver.com/sise.nhn?symbol=498150&timeframe=day&count=20&requestType=0",
+      "rawSha256": "7ed83b27604d5712a030d90218b32643334a6d2e515a7d379b7ced838b276133",
+      "kind": "listing day historical OHLC"
+    }
+  ]
+}

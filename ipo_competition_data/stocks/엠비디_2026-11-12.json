@@ -18,7 +18,7 @@
   "subscriptionStart": "2026-11-12",
   "subscriptionEnd": "2026-11-13",
   "refundDate": "2026-11-17",
-  "listingDate": null,
+  "listingDate": "2026-11-24",
   "lockupReleaseDate": null,
   "generalSharesDate": null,
   "cbBwDate": null,
@@ -40,7 +40,13 @@
     "hasPutbackRight": false,
     "putbackSummary": "증권신고서상 일반청약자 환매청구권 없음"
   },
-  "outcome": null,
+  "outcome": {
+    "listingDate": "2026-11-24",
+    "openReturnRate": -0.15285714285714286,
+    "highReturnRate": -0.04285714285714286,
+    "closeReturnRate": -0.4,
+    "sourceUrl": "https://fchart.stock.naver.com/sise.nhn?symbol=498150&timeframe=day&count=20&requestType=0"
+  },
   "snapshots": [
     {
       "capturedAt": "2026-11-23T00:00:16.821878+09:00",
@@ -151,7 +157,7 @@
       "institutionCompetitionRate": 187.1,
       "lockupCommitmentRate": 0.0,
       "floatRate": 0.3406,
-      "hasOutcome": false,
+      "hasOutcome": true,
       "scoreMode": "general_pre_subscription_demand_value",
       "demandScore": 23,
       "valueScore": 80
