@@ -5,7 +5,7 @@
     "subscriptionKey": "아이엠스팩1호_20261026_20261027",
     "normalizedCompany": "아이엠스팩1호",
     "corpCode": null,
-    "stockCode": null,
+    "stockCode": "0222E0",
     "kindCode": null,
     "isin": null
   },
@@ -40,7 +40,13 @@
     "hasPutbackRight": false,
     "putbackSummary": "일반청약자 환매청구권 없음"
   },
-  "outcome": null,
+  "outcome": {
+    "listingDate": "2026-11-04",
+    "openReturnRate": 0.29,
+    "highReturnRate": 0.8425,
+    "closeReturnRate": -0.0695,
+    "sourceUrl": "https://fchart.stock.naver.com/sise.nhn?symbol=0222E0&timeframe=day&count=60&requestType=0"
+  },
   "snapshots": [
     {
       "capturedAt": "2026-10-26T11:03:00+09:00",
@@ -168,9 +174,9 @@
       {
         "broker": "iM증권",
         "equalScore": 100,
-        "proportionalScore": 90,
+        "proportionalScore": null,
         "expectedEqualShares": 13.4175,
-        "estimatedDepositForOneProportionalShare": 1112730,
+        "estimatedDepositForOneProportionalShare": null,
         "feeKrw": null,
         "dataQuality": "broker_verified"
       }
@@ -184,7 +190,7 @@
       "institutionCompetitionRate": 1266.52,
       "lockupCommitmentRate": null,
       "floatRate": 0.9542,
-      "hasOutcome": false,
+      "hasOutcome": true,
       "scoreMode": "spac_live_balanced",
       "demandScore": 76,
       "valueScore": 76

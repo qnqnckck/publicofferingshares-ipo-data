@@ -1,0 +1,232 @@
+{
+  "baseHead": "d472b6c6eaf337c065d21fa9389182978dfeeacb",
+  "target": {
+    "id": "아이엠스팩1호_2026-10-26",
+    "issuer": "아이엠스팩1호",
+    "company": "아이엠스팩1호",
+    "stockCode": "0222E0",
+    "date": "2026-10-26"
+  },
+  "canonicalPaths": [
+    "data/outcomes/2026-12-01-listing-0222E0.json",
+    "data/discovered/ipo_events.json"
+  ],
+  "canonicalEventPath": "data/discovered/ipo_events.json",
+  "canonicalManualPath": "data/manual_fundamentals.json",
+  "changedDataPaths": [
+    "data/outcomes/2026-12-01-listing-0222E0.json",
+    "ipo_competition_data/stocks/아이엠스팩1호_2026-10-26.json",
+    "data/discovered/ipo_events.json",
+    "ipo_competition_data/index.json",
+    "ipo_competition_data/recent.json",
+    "ipo_competition_data/dashboard.json",
+    "ipo_competition_data/yearly/2026.json"
+  ],
+  "allowedChangedPaths": [
+    "data/outcomes/2026-12-01-listing-0222E0.json",
+    "ipo_competition_data/stocks/아이엠스팩1호_2026-10-26.json",
+    "data/discovered/ipo_events.json",
+    "ipo_competition_data/index.json",
+    "ipo_competition_data/recent.json",
+    "ipo_competition_data/dashboard.json",
+    "ipo_competition_data/yearly/2026.json",
+    "doc/verified-delta-manifests/2026-12-01-listing-0222E0.json"
+  ],
+  "canonicalVerifiedFields": {
+    "identifiers.stockCode": "0222E0"
+  },
+  "verifiedManualFields": {},
+  "verifiedFields": {
+    "outcome.listingDate": "2026-11-04",
+    "outcome.openReturnRate": 0.29,
+    "outcome.highReturnRate": 0.8425,
+    "outcome.closeReturnRate": -0.0695,
+    "outcome.sourceUrl": "https://fchart.stock.naver.com/sise.nhn?symbol=0222E0&timeframe=day&count=60&requestType=0",
+    "identifiers.stockCode": "0222E0",
+    "analysis.brokerScores": [
+      {
+        "broker": "iM증권",
+        "equalScore": 100,
+        "proportionalScore": null,
+        "expectedEqualShares": 13.4175,
+        "estimatedDepositForOneProportionalShare": null,
+        "feeKrw": null,
+        "dataQuality": "broker_verified"
+      }
+    ]
+  },
+  "feedPaths": [
+    "ipo_competition_data/index.json",
+    "ipo_competition_data/recent.json",
+    "ipo_competition_data/dashboard.json",
+    "ipo_competition_data/yearly/2026.json"
+  ],
+  "feedMembership": {
+    "ipo_competition_data/index.json": "preserve",
+    "ipo_competition_data/recent.json": "preserve",
+    "ipo_competition_data/dashboard.json": "preserve",
+    "ipo_competition_data/yearly/2026.json": "preserve"
+  },
+  "feedParityFields": [],
+  "feedVerifiedValues": {
+    "ipo_competition_data/index.json": {
+      "identifiers": {
+        "subscriptionKey": "아이엠스팩1호_20261026_20261027",
+        "normalizedCompany": "아이엠스팩1호",
+        "corpCode": null,
+        "stockCode": "0222E0",
+        "kindCode": null,
+        "isin": null
+      }
+    },
+    "ipo_competition_data/recent.json": {
+      "identifiers": {
+        "subscriptionKey": "아이엠스팩1호_20261026_20261027",
+        "normalizedCompany": "아이엠스팩1호",
+        "corpCode": null,
+        "stockCode": "0222E0",
+        "kindCode": null,
+        "isin": null
+      }
+    },
+    "ipo_competition_data/dashboard.json": {
+      "identifiers": {
+        "subscriptionKey": "아이엠스팩1호_20261026_20261027",
+        "normalizedCompany": "아이엠스팩1호",
+        "corpCode": null,
+        "stockCode": "0222E0",
+        "kindCode": null,
+        "isin": null
+      }
+    },
+    "ipo_competition_data/yearly/2026.json": {
+      "identifiers": {
+        "subscriptionKey": "아이엠스팩1호_20261026_20261027",
+        "normalizedCompany": "아이엠스팩1호",
+        "corpCode": null,
+        "stockCode": "0222E0",
+        "kindCode": null,
+        "isin": null
+      }
+    }
+  },
+  "feedGeneratedAt": {
+    "ipo_competition_data/index.json": "2026-12-01T09:04:39.023820",
+    "ipo_competition_data/recent.json": "2026-12-01T09:04:39.023820",
+    "ipo_competition_data/dashboard.json": "2026-12-01T09:04:39.023820",
+    "ipo_competition_data/yearly/2026.json": "2026-12-01T09:04:39.023820"
+  },
+  "allowedFeedLeafPointers": {
+    "ipo_competition_data/index.json": [
+      "/identifiers/stockCode"
+    ],
+    "ipo_competition_data/recent.json": [
+      "/identifiers/stockCode"
+    ],
+    "ipo_competition_data/dashboard.json": [
+      "/identifiers/stockCode"
+    ],
+    "ipo_competition_data/yearly/2026.json": [
+      "/identifiers/stockCode"
+    ]
+  },
+  "allowedStockLeafPointers": [
+    "/outcome",
+    "/analysis/inputs/hasOutcome",
+    "/identifiers/stockCode",
+    "/analysis/brokerScores"
+  ],
+  "allowedCanonicalEventLeafPointers": [
+    "/identifiers/stockCode"
+  ],
+  "allowedCanonicalManualLeafPointers": [],
+  "expectedSnapshots": [
+    {
+      "capturedAt": "2026-10-26T11:03:00+09:00",
+      "source": "imsec_official_subscription_terms",
+      "sourceUrl": "https://ww2.imfnsec.com/research/bussiness_indust/re020301.jsp?bid=C_A001&aid=4922",
+      "brokers": [
+        {
+          "name": "iM증권",
+          "offeredShares": 1250000,
+          "subscribedShares": null,
+          "offerPrice": 2000,
+          "depositRate": 1.0,
+          "feeKrw": null,
+          "competitionRate": null,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": null,
+          "equalAllocationShares": null,
+          "proportionalAllocationShares": null,
+          "expectedEqualShares": null,
+          "applicationCount": null
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 1250000,
+        "subscribedShares": null,
+        "competitionRate": null
+      }
+    },
+    {
+      "capturedAt": "2026-10-29T12:04:00+09:00",
+      "source": "dart_final_allotment_report_derived_ratios",
+      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261029000155",
+      "brokers": [
+        {
+          "name": "iM증권",
+          "offeredShares": 1250000,
+          "subscribedShares": 1390912890,
+          "offerPrice": 2000,
+          "depositRate": null,
+          "feeKrw": null,
+          "competitionRate": 1112.730312,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": null,
+          "equalAllocationShares": 625000,
+          "proportionalAllocationShares": 625000,
+          "expectedEqualShares": null,
+          "applicationCount": 46581
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 1250000,
+        "subscribedShares": 1390912890,
+        "competitionRate": 1112.730312
+      }
+    }
+  ],
+  "requireEmptyRetailSnapshots": false,
+  "retainedNullFields": [],
+  "sourceRecordFields": {
+    "stockCode": "0222E0",
+    "listingDate": "2026-11-04",
+    "offerPrice": 2000,
+    "openPrice": 2580,
+    "highPrice": 3685,
+    "lowPrice": 1859,
+    "closePrice": 1861
+  },
+  "assertNotMemberPaths": [
+    "ipo_competition_data/active.json",
+    "ipo_competition_data/upcoming.json"
+  ],
+  "membershipRemovalEvidence": [],
+  "sourceObservation": {
+    "field": "outcome",
+    "sourceUrl": "https://fchart.stock.naver.com/sise.nhn?symbol=0222E0&timeframe=day&count=60&requestType=0",
+    "rawSha256": "521f6082bf45598405f98b955aafbcc27feacfccc1070447dd016812db633335"
+  },
+  "sourceObservations": [
+    {
+      "field": "listingDate",
+      "sourceUrl": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do",
+      "rawSha256": "e74de8080489517b327213842feebfc30a9ebc6d2eac33aa38e25f0d17c1b702"
+    },
+    {
+      "field": "outcome",
+      "sourceUrl": "https://fchart.stock.naver.com/sise.nhn?symbol=0222E0&timeframe=day&count=60&requestType=0",
+      "rawSha256": "521f6082bf45598405f98b955aafbcc27feacfccc1070447dd016812db633335"
+    }
+  ]
+}
