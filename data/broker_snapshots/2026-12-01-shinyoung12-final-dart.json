@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "notes": [
+    "Final DART results. Aggregate competition calculated from subscribed/public shares. Numeric proportional rate absent; null. Equal 19 plus lottery and tier-specific proportional awards are not a single applicant result."
+  ],
+  "snapshots": [
+    {
+      "id": "신영해피투모로우제12호스팩_2026-11-24",
+      "company": "신영해피투모로우제12호스팩",
+      "capturedAt": "2026-11-25T16:03:09+09:00",
+      "source": "naver_ipo_disclosed_broker_result",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/detail?code=A0231Y0",
+      "brokers": [
+        {
+          "name": "신영증권",
+          "applicationCount": 40962,
+          "proportionalCompetitionRate": 506.49,
+          "competitionRate": 253.25,
+          "equalAllocationShares": 781250,
+          "proportionalAllocationShares": 781250,
+          "offeredShares": 1562500,
+          "offerPrice": 2000
+        }
+      ]
+    },
+    {
+      "id": "신영해피투모로우제12호스팩_2026-11-24",
+      "company": "신영해피투모로우제12호스팩",
+      "capturedAt": "2026-12-01T08:56:55.026418+09:00",
+      "source": "dart_official_issuance_results_report",
+      "sourceUrl": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20261127001899&dcmNo=11680868&eleId=5&offset=6356&length=147858&dtd=dart4.xsd",
+      "sourcePublishedDate": "2026-11-27",
+      "brokers": [
+        {
+          "name": "신영증권",
+          "offeredShares": 1562500,
+          "subscribedShares": 395697780,
+          "competitionRate": 253.2465792,
+          "equalAllocationShares": 781250,
+          "proportionalAllocationShares": 781250,
+          "proportionalCompetitionRate": null,
+          "applicationCount": 40962,
+          "equalCompetitionRate": null,
+          "expectedEqualShares": null,
+          "offerPrice": 2000,
+          "depositRate": null,
+          "feeKrw": null
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 1562500,
+        "subscribedShares": 395697780,
+        "competitionRate": 253.2465792,
+        "applicationCount": 40962
+      }
+    }
+  ]
+}
