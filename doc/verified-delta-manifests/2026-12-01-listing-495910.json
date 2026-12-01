@@ -1,0 +1,350 @@
+{
+  "baseHead": "6b77111dae3c630fa29585ffff2c0757ab4a5286",
+  "target": {
+    "id": "이에스티_2026-10-22",
+    "issuer": "이에스티",
+    "company": "이에스티",
+    "stockCode": "495910",
+    "date": "2026-10-22"
+  },
+  "canonicalPaths": [
+    "data/outcomes/2026-12-01-listing-495910.json"
+  ],
+  "canonicalEventPath": "data/discovered/ipo_events.json",
+  "canonicalManualPath": "data/manual_fundamentals.json",
+  "changedDataPaths": [
+    "data/outcomes/2026-12-01-listing-495910.json",
+    "ipo_competition_data/stocks/이에스티_2026-10-22.json"
+  ],
+  "allowedChangedPaths": [
+    "data/outcomes/2026-12-01-listing-495910.json",
+    "ipo_competition_data/stocks/이에스티_2026-10-22.json",
+    "doc/verified-delta-manifests/2026-12-01-listing-495910.json"
+  ],
+  "canonicalVerifiedFields": {},
+  "verifiedManualFields": {},
+  "verifiedFields": {
+    "outcome.listingDate": "2026-11-04",
+    "outcome.openReturnRate": 0.2814516129032258,
+    "outcome.highReturnRate": 0.6693548387096774,
+    "outcome.closeReturnRate": -0.20403225806451614,
+    "outcome.sourceUrl": "https://fchart.stock.naver.com/sise.nhn?symbol=495910&timeframe=day&count=60&requestType=0"
+  },
+  "feedPaths": [],
+  "feedMembership": {},
+  "feedParityFields": [],
+  "feedVerifiedValues": {},
+  "feedGeneratedAt": {},
+  "allowedFeedLeafPointers": {},
+  "allowedStockLeafPointers": [
+    "/outcome",
+    "/analysis/inputs/hasOutcome"
+  ],
+  "allowedCanonicalEventLeafPointers": [],
+  "allowedCanonicalManualLeafPointers": [],
+  "expectedSnapshots": [
+    {
+      "capturedAt": "2026-10-23T08:58:45+09:00",
+      "source": "naver_calculator_intraday_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/calculator/operands?code=A495910",
+      "brokers": [
+        {
+          "name": "대신증권",
+          "offeredShares": 550000,
+          "subscribedShares": null,
+          "offerPrice": 12400,
+          "depositRate": 0.5,
+          "feeKrw": null,
+          "competitionRate": 5.16,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 10.32,
+          "equalAllocationShares": 275000,
+          "proportionalAllocationShares": 275000,
+          "expectedEqualShares": null,
+          "applicationCount": 19801
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 550000,
+        "subscribedShares": null,
+        "competitionRate": 5.16
+      }
+    },
+    {
+      "capturedAt": "2026-10-23T09:53:36+09:00",
+      "source": "naver_calculator_intraday_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/calculator/operands?code=A495910",
+      "brokers": [
+        {
+          "name": "대신증권",
+          "offeredShares": 550000,
+          "subscribedShares": null,
+          "offerPrice": 12400,
+          "depositRate": 0.5,
+          "feeKrw": null,
+          "competitionRate": 10.45,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 20.9,
+          "equalAllocationShares": 275000,
+          "proportionalAllocationShares": 275000,
+          "expectedEqualShares": null,
+          "applicationCount": 24551
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 550000,
+        "subscribedShares": null,
+        "competitionRate": 10.45
+      }
+    },
+    {
+      "capturedAt": "2026-10-23T10:51:33+09:00",
+      "source": "naver_calculator_intraday_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/calculator/operands?code=A495910",
+      "brokers": [
+        {
+          "name": "대신증권",
+          "offeredShares": 550000,
+          "subscribedShares": null,
+          "offerPrice": 12400,
+          "depositRate": 0.5,
+          "feeKrw": null,
+          "competitionRate": 15.31,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 30.62,
+          "equalAllocationShares": 275000,
+          "proportionalAllocationShares": 275000,
+          "expectedEqualShares": null,
+          "applicationCount": 29101
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 550000,
+        "subscribedShares": null,
+        "competitionRate": 15.31
+      }
+    },
+    {
+      "capturedAt": "2026-10-23T11:55:33+09:00",
+      "source": "naver_calculator_intraday_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/calculator/operands?code=A495910",
+      "brokers": [
+        {
+          "name": "대신증권",
+          "offeredShares": 550000,
+          "subscribedShares": null,
+          "offerPrice": 12400,
+          "depositRate": 0.5,
+          "feeKrw": null,
+          "competitionRate": 18.2,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 36.39,
+          "equalAllocationShares": 275000,
+          "proportionalAllocationShares": 275000,
+          "expectedEqualShares": null,
+          "applicationCount": 32829
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 550000,
+        "subscribedShares": null,
+        "competitionRate": 18.2
+      }
+    },
+    {
+      "capturedAt": "2026-10-23T12:56:33+09:00",
+      "source": "naver_calculator_intraday_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/calculator/operands?code=A495910",
+      "brokers": [
+        {
+          "name": "대신증권",
+          "offeredShares": 550000,
+          "subscribedShares": null,
+          "offerPrice": 12400,
+          "depositRate": 0.5,
+          "feeKrw": null,
+          "competitionRate": 20.57,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 41.13,
+          "equalAllocationShares": 275000,
+          "proportionalAllocationShares": 275000,
+          "expectedEqualShares": null,
+          "applicationCount": 35985
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 550000,
+        "subscribedShares": null,
+        "competitionRate": 20.57
+      }
+    },
+    {
+      "capturedAt": "2026-10-23T13:54:36+09:00",
+      "source": "naver_calculator_intraday_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/calculator/operands?code=A495910",
+      "brokers": [
+        {
+          "name": "대신증권",
+          "offeredShares": 550000,
+          "subscribedShares": null,
+          "offerPrice": 12400,
+          "depositRate": 0.5,
+          "feeKrw": null,
+          "competitionRate": 22.63,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 45.26,
+          "equalAllocationShares": 275000,
+          "proportionalAllocationShares": 275000,
+          "expectedEqualShares": null,
+          "applicationCount": 39659
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 550000,
+        "subscribedShares": null,
+        "competitionRate": 22.63
+      }
+    },
+    {
+      "capturedAt": "2026-10-23T15:01:46+09:00",
+      "source": "naver_calculator_intraday_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/calculator/operands?code=A495910",
+      "brokers": [
+        {
+          "name": "대신증권",
+          "offeredShares": 550000,
+          "subscribedShares": null,
+          "offerPrice": 12400,
+          "depositRate": 0.5,
+          "feeKrw": null,
+          "competitionRate": 24.48,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 48.95,
+          "equalAllocationShares": 275000,
+          "proportionalAllocationShares": 275000,
+          "expectedEqualShares": null,
+          "applicationCount": 44485
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 550000,
+        "subscribedShares": null,
+        "competitionRate": 24.48
+      }
+    },
+    {
+      "capturedAt": "2026-10-23T15:53:37+09:00",
+      "source": "naver_calculator_intraday_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/calculator/operands?code=A495910",
+      "brokers": [
+        {
+          "name": "대신증권",
+          "offeredShares": 550000,
+          "subscribedShares": null,
+          "offerPrice": 12400,
+          "depositRate": 0.5,
+          "feeKrw": null,
+          "competitionRate": 28.01,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 56.02,
+          "equalAllocationShares": 275000,
+          "proportionalAllocationShares": 275000,
+          "expectedEqualShares": null,
+          "applicationCount": 49503
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 550000,
+        "subscribedShares": null,
+        "competitionRate": 28.01
+      }
+    },
+    {
+      "capturedAt": "2026-10-23T16:02:47+09:00",
+      "source": "naver_calculator_intraday_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/calculator/operands?code=A495910",
+      "brokers": [
+        {
+          "name": "대신증권",
+          "offeredShares": 550000,
+          "subscribedShares": null,
+          "offerPrice": 12400,
+          "depositRate": 0.5,
+          "feeKrw": null,
+          "competitionRate": null,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 57.9,
+          "equalAllocationShares": 275000,
+          "proportionalAllocationShares": 275000,
+          "expectedEqualShares": null,
+          "applicationCount": 50437
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 550000,
+        "subscribedShares": null,
+        "competitionRate": null
+      }
+    },
+    {
+      "capturedAt": "2026-10-29T09:29:11+09:00",
+      "source": "dart_final_allotment_report_derived_ratios",
+      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261027000044",
+      "brokers": [
+        {
+          "name": "대신증권",
+          "offeredShares": 550000,
+          "subscribedShares": 15922330,
+          "offerPrice": 12400,
+          "depositRate": null,
+          "feeKrw": null,
+          "competitionRate": 28.949690909090908,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": null,
+          "equalAllocationShares": 275000,
+          "proportionalAllocationShares": 275000,
+          "expectedEqualShares": null,
+          "applicationCount": 50437
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 550000,
+        "subscribedShares": 15922330,
+        "competitionRate": 28.949690909090908
+      }
+    }
+  ],
+  "requireEmptyRetailSnapshots": false,
+  "retainedNullFields": [],
+  "sourceRecordFields": {
+    "stockCode": "495910",
+    "listingDate": "2026-11-04",
+    "offerPrice": 12400,
+    "openPrice": 15890,
+    "highPrice": 20700,
+    "lowPrice": 9370,
+    "closePrice": 9870
+  },
+  "assertNotMemberPaths": [
+    "ipo_competition_data/active.json",
+    "ipo_competition_data/upcoming.json"
+  ],
+  "membershipRemovalEvidence": [],
+  "sourceObservation": {
+    "field": "outcome",
+    "sourceUrl": "https://fchart.stock.naver.com/sise.nhn?symbol=495910&timeframe=day&count=60&requestType=0",
+    "rawSha256": "d720a9b60990d550558fa2218062e6ff4340d1a4af7fa6e34899b80ea8cb5854"
+  },
+  "sourceObservations": [
+    {
+      "field": "listingDate",
+      "sourceUrl": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do",
+      "rawSha256": "e74de8080489517b327213842feebfc30a9ebc6d2eac33aa38e25f0d17c1b702"
+    },
+    {
+      "field": "outcome",
+      "sourceUrl": "https://fchart.stock.naver.com/sise.nhn?symbol=495910&timeframe=day&count=60&requestType=0",
+      "rawSha256": "d720a9b60990d550558fa2218062e6ff4340d1a4af7fa6e34899b80ea8cb5854"
+    }
+  ]
+}
