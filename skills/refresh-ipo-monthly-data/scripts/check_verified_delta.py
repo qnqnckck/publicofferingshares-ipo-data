@@ -338,7 +338,17 @@ def check(repo, manifest_path, source_record_path, source_root,
         if old:
             old_snaps = old.get("snapshots", [])
             new_snaps = stock.get("snapshots", [])
-            if new_snaps[:len(old_snaps)] != old_snaps:
+            if "historicalBrokerInsertion" in manifest:
+                from check_historical_broker import verify_historical_broker
+                try:
+                    spec = manifest["historicalBrokerInsertion"]
+                    if base_json(repo, base, spec["inputPath"]) is not None:
+                        raise ValueError("historical canonical snapshot file already exists")
+                    verify_historical_broker(repo, spec, old, stock, read_json(source_record_path),
+                                             source_root, actual, manifest_path)
+                except (ValueError, TypeError, KeyError, IndexError, OSError) as error:
+                    failures.append(f"invalid historical broker observation: {error}")
+            elif new_snaps[:len(old_snaps)] != old_snaps:
                 failures.append("existing target snapshots were not preserved as a prefix")
         if stock.get("snapshots", []) != manifest.get("expectedSnapshots", stock.get("snapshots", [])):
             failures.append("target snapshot contents differ from declared expected state")
