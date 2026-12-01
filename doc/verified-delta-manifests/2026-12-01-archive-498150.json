@@ -1,0 +1,178 @@
+{
+  "baseHead": "f3c0a6a2a8763700b4609458432f8060939f6213",
+  "target": {
+    "id": "엠비디_2026-11-12",
+    "company": "엠비디",
+    "issuer": "엠비디",
+    "stockCode": "498150",
+    "date": "2026-11-12"
+  },
+  "allowedChangedPaths": [
+    "data/broker_snapshots/2026-12-01-archive-498150.json",
+    "ipo_competition_data/stocks/엠비디_2026-11-12.json",
+    "doc/verified-delta-manifests/2026-12-01-archive-498150.json"
+  ],
+  "changedDataPaths": [
+    "data/broker_snapshots/2026-12-01-archive-498150.json",
+    "ipo_competition_data/stocks/엠비디_2026-11-12.json"
+  ],
+  "canonicalPaths": [
+    "data/broker_snapshots/2026-12-01-archive-498150.json"
+  ],
+  "canonicalEventPath": "data/discovered/ipo_events.json",
+  "canonicalManualPath": "data/manual_fundamentals.json",
+  "canonicalVerifiedFields": {},
+  "verifiedManualFields": {},
+  "verifiedFields": {
+    "snapshots.0": {
+      "capturedAt": "2026-11-13T16:35:47+09:00",
+      "source": "naver_ipo_broker_close_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/detail?code=A498150",
+      "brokers": [
+        {
+          "name": "하나증권",
+          "offeredShares": 500000,
+          "subscribedShares": null,
+          "offerPrice": 7000,
+          "depositRate": null,
+          "feeKrw": null,
+          "competitionRate": 172.42,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 344.83,
+          "equalAllocationShares": 250000,
+          "proportionalAllocationShares": 250000,
+          "expectedEqualShares": null,
+          "applicationCount": 37635
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 500000,
+        "subscribedShares": null,
+        "competitionRate": 172.42
+      }
+    }
+  },
+  "feedPaths": [],
+  "feedMembership": {},
+  "feedGeneratedAt": {},
+  "feedParityFields": [],
+  "newMembershipReferencePath": "ipo_competition_data/index.json",
+  "allowedFeedLeafPointers": {},
+  "allowedStockLeafPointers": [
+    "/snapshots"
+  ],
+  "allowedCanonicalEventLeafPointers": [],
+  "allowedCanonicalManualLeafPointers": [],
+  "expectedSnapshots": [
+    {
+      "capturedAt": "2026-11-13T16:35:47+09:00",
+      "source": "naver_ipo_broker_close_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/detail?code=A498150",
+      "brokers": [
+        {
+          "name": "하나증권",
+          "offeredShares": 500000,
+          "subscribedShares": null,
+          "offerPrice": 7000,
+          "depositRate": null,
+          "feeKrw": null,
+          "competitionRate": 172.42,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 344.83,
+          "equalAllocationShares": 250000,
+          "proportionalAllocationShares": 250000,
+          "expectedEqualShares": null,
+          "applicationCount": 37635
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 500000,
+        "subscribedShares": null,
+        "competitionRate": 172.42
+      }
+    },
+    {
+      "capturedAt": "2026-11-23T00:00:16.821878+09:00",
+      "source": "dart_official_issuance_results_report",
+      "sourceUrl": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20261117000038&dcmNo=11662979&eleId=5&offset=6830&length=134344&dtd=dart4.xsd",
+      "brokers": [
+        {
+          "name": "하나증권",
+          "offeredShares": 500000,
+          "subscribedShares": 86457840,
+          "offerPrice": 7000,
+          "depositRate": null,
+          "feeKrw": null,
+          "competitionRate": 172.91568,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": null,
+          "equalAllocationShares": 250000,
+          "proportionalAllocationShares": 250000,
+          "expectedEqualShares": null,
+          "applicationCount": 37635
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 500000,
+        "subscribedShares": 86457840,
+        "competitionRate": 172.91568
+      }
+    }
+  ],
+  "requireEmptyRetailSnapshots": false,
+  "retainedNullFields": [],
+  "membershipAsOfDate": "2026-12-01",
+  "assertNotMemberPaths": [
+    "ipo_competition_data/upcoming.json",
+    "ipo_competition_data/active.json"
+  ],
+  "sourceRecordFields": {
+    "brokers.0.updtTm": "2026-11-13T16:35:47",
+    "brokers.0.orgEqlShares": 250000,
+    "brokers.0.orgPrtShares": 250000,
+    "brokers.0.ttlCmptRatio": 172.42,
+    "brokers.0.prtCmptRatio": 344.83,
+    "brokers.0.sbscNum": 37635
+  },
+  "membershipRemovalEvidence": [],
+  "feedVerifiedValues": {},
+  "sourceObservations": [
+    {
+      "kind": "historical_broker_observation",
+      "sourceUpdatedAt": "2026-11-13T16:35:47+09:00",
+      "collectedAt": "2026-12-01T09:06:42.071337+09:00",
+      "rawSha256": "022e0115d99806e0923cc91cf63d16c39cfe5425cf51b542d456fc0934c65211",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/detail?code=A498150"
+    }
+  ],
+  "historicalBrokerInsertion": {
+    "inputPath": "data/broker_snapshots/2026-12-01-archive-498150.json",
+    "snapshot": {
+      "capturedAt": "2026-11-13T16:35:47+09:00",
+      "source": "naver_ipo_broker_close_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/detail?code=A498150",
+      "brokers": [
+        {
+          "name": "하나증권",
+          "offeredShares": 500000,
+          "subscribedShares": null,
+          "offerPrice": 7000,
+          "depositRate": null,
+          "feeKrw": null,
+          "competitionRate": 172.42,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 344.83,
+          "equalAllocationShares": 250000,
+          "proportionalAllocationShares": 250000,
+          "expectedEqualShares": null,
+          "applicationCount": 37635
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 500000,
+        "subscribedShares": null,
+        "competitionRate": 172.42
+      }
+    }
+  }
+}
