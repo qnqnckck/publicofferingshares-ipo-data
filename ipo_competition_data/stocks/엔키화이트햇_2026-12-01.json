@@ -68,6 +68,33 @@
         "subscribedShares": null,
         "competitionRate": null
       }
+    },
+    {
+      "capturedAt": "2026-12-01T08:59:15+09:00",
+      "source": "naver_ipo_broker_intraday",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/progress?gsrClass=G%2CS%2CR&page=1&pageSize=50&progressType=subscribing",
+      "brokers": [
+        {
+          "name": "신영증권",
+          "offeredShares": 425000,
+          "subscribedShares": null,
+          "offerPrice": 16500,
+          "depositRate": null,
+          "feeKrw": null,
+          "competitionRate": 0.66,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 1.31,
+          "equalAllocationShares": 212500,
+          "proportionalAllocationShares": 212500,
+          "expectedEqualShares": null,
+          "applicationCount": 1159
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 425000,
+        "subscribedShares": null,
+        "competitionRate": 0.66
+      }
     }
   ],
   "analysis": {
@@ -90,43 +117,43 @@
       "mode": "general_pre_subscription_demand_value"
     },
     "expectedReturn": {
-      "expectedListingGainRate": 0.6678,
-      "bearCaseListingGainRate": 0.4678,
-      "baseCaseListingGainRate": 0.6678,
-      "bullCaseListingGainRate": 1.0078,
+      "expectedListingGainRate": 0.5142,
+      "bearCaseListingGainRate": 0.3342,
+      "baseCaseListingGainRate": 0.5142,
+      "bullCaseListingGainRate": 0.7942,
       "expectedAllocatedShares": {
-        "minimumSubscription": 0.013,
-        "oneMillionKrw": 0.076,
-        "fiveMillionKrw": 0.379
+        "minimumSubscription": 198.499,
+        "oneMillionKrw": 200.0,
+        "fiveMillionKrw": 200.0
       },
       "expectedProfitKrw": {
-        "minimumSubscription": 138,
-        "oneMillionKrw": 835,
-        "fiveMillionKrw": 4174
+        "minimumSubscription": 1684145,
+        "oneMillionKrw": 1696878,
+        "fiveMillionKrw": 1696878
       },
       "assumptions": {
         "offerPrice": 16500,
-        "competitionRate": null,
+        "competitionRate": 0.66,
         "feeKrw": null,
         "method": "ipo_score_v6_general_competition_calibrated",
-        "generalCompetitionBaseline": 0.0,
+        "generalCompetitionBaseline": 0.03,
         "generalPriorBase": 0.48781612571428573,
         "institutionBoost": 0.05419625000000001,
         "lockupBoost": 0.0,
         "participantBoost": 0.04,
         "topBandBoost": 0.06,
         "scoreBoost": -0.04,
-        "competitionPresent": false,
-        "generalCalibrationApplied": 0.18,
-        "generalCalibrationSampleCount": 67,
-        "generalCompetitionPending": true
+        "competitionPresent": true,
+        "generalCalibrationApplied": 0.0,
+        "generalCalibrationSampleCount": 68,
+        "generalCompetitionPending": false
       }
     },
     "decision": {
       "level": "neutral",
       "label": "중립",
       "reasons": [
-        "아직 판단에 필요한 입력 데이터가 충분하지 않습니다."
+        "최근 확인된 일반청약 경쟁률은 0.66대 1입니다."
       ],
       "warnings": [
         "본 지표는 투자 권유가 아니라 공개 데이터 기반 참고값입니다."
@@ -135,17 +162,17 @@
     "brokerScores": [
       {
         "broker": "신영증권",
-        "equalScore": 30,
-        "proportionalScore": null,
-        "expectedEqualShares": null,
-        "estimatedDepositForOneProportionalShare": null,
+        "equalScore": 100,
+        "proportionalScore": 100,
+        "expectedEqualShares": 183.3477,
+        "estimatedDepositForOneProportionalShare": 10808,
         "feeKrw": null,
-        "dataQuality": "partial"
+        "dataQuality": "broker_verified"
       }
     ],
     "inputs": {
-      "latestCompetitionRate": null,
-      "snapshotCount": 1,
+      "latestCompetitionRate": 0.66,
+      "snapshotCount": 2,
       "leadManagerCount": 1,
       "market": "KOSDAQ",
       "hasOfferPrice": true,

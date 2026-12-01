@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "notes": [
+    "One broker; reported aggregate and proportional competition, independent source fields. Provider timestamp in KST. Intraday, not a final allocation."
+  ],
+  "snapshots": [
+    {
+      "id": "엔키화이트햇_2026-12-01",
+      "company": "엔키화이트햇",
+      "capturedAt": "2026-12-01T08:59:15+09:00",
+      "source": "naver_ipo_broker_intraday",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/progress?gsrClass=G%2CS%2CR&page=1&pageSize=50&progressType=subscribing",
+      "brokers": [
+        {
+          "name": "신영증권",
+          "offeredShares": 425000,
+          "subscribedShares": null,
+          "offerPrice": 16500,
+          "competitionRate": 0.66,
+          "equalAllocationShares": 212500,
+          "proportionalAllocationShares": 212500,
+          "applicationCount": 1159,
+          "proportionalCompetitionRate": 1.31,
+          "expectedEqualShares": null
+        }
+      ],
+      "aggregateCompetitionRate": 0.66
+    }
+  ]
+}
