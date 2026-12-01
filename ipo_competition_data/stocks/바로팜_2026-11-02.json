@@ -5,7 +5,7 @@
     "subscriptionKey": "바로팜_20261102_20261103",
     "normalizedCompany": "바로팜",
     "corpCode": null,
-    "stockCode": null,
+    "stockCode": "0153R0",
     "kindCode": null,
     "isin": null
   },
@@ -40,7 +40,13 @@
     "hasPutbackRight": true,
     "putbackSummary": "일반청약자 환매청구권 상장일부터 3개월"
   },
-  "outcome": null,
+  "outcome": {
+    "listingDate": "2026-11-11",
+    "openReturnRate": -0.024390243902439025,
+    "highReturnRate": 0.05914634146341463,
+    "closeReturnRate": -0.2841463414634146,
+    "sourceUrl": "https://fchart.stock.naver.com/sise.nhn?symbol=0153R0&timeframe=day&count=60&requestType=0"
+  },
   "snapshots": [
     {
       "capturedAt": "2026-11-02T09:59:10+09:00",
@@ -531,7 +537,7 @@
       "institutionCompetitionRate": 152.36,
       "lockupCommitmentRate": 0.00034907617727169925,
       "floatRate": 0.3033,
-      "hasOutcome": false,
+      "hasOutcome": true,
       "scoreMode": "general_pre_subscription_demand_value",
       "demandScore": 23,
       "valueScore": 83

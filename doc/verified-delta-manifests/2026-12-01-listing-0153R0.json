@@ -1,0 +1,571 @@
+{
+  "baseHead": "8fda5dafddb66e505817c28cf34fa1217a7b053c",
+  "target": {
+    "id": "바로팜_2026-11-02",
+    "issuer": "바로팜",
+    "company": "바로팜",
+    "stockCode": "0153R0",
+    "date": "2026-11-02"
+  },
+  "canonicalPaths": [
+    "data/outcomes/2026-12-01-listing-0153R0.json",
+    "data/discovered/ipo_events.json"
+  ],
+  "canonicalEventPath": "data/discovered/ipo_events.json",
+  "canonicalManualPath": "data/manual_fundamentals.json",
+  "changedDataPaths": [
+    "data/outcomes/2026-12-01-listing-0153R0.json",
+    "ipo_competition_data/stocks/바로팜_2026-11-02.json",
+    "data/discovered/ipo_events.json",
+    "ipo_competition_data/index.json",
+    "ipo_competition_data/recent.json",
+    "ipo_competition_data/dashboard.json",
+    "ipo_competition_data/yearly/2026.json"
+  ],
+  "allowedChangedPaths": [
+    "data/outcomes/2026-12-01-listing-0153R0.json",
+    "ipo_competition_data/stocks/바로팜_2026-11-02.json",
+    "data/discovered/ipo_events.json",
+    "ipo_competition_data/index.json",
+    "ipo_competition_data/recent.json",
+    "ipo_competition_data/dashboard.json",
+    "ipo_competition_data/yearly/2026.json",
+    "doc/verified-delta-manifests/2026-12-01-listing-0153R0.json"
+  ],
+  "canonicalVerifiedFields": {
+    "identifiers.stockCode": "0153R0"
+  },
+  "verifiedManualFields": {},
+  "verifiedFields": {
+    "outcome.listingDate": "2026-11-11",
+    "outcome.openReturnRate": -0.024390243902439025,
+    "outcome.highReturnRate": 0.05914634146341463,
+    "outcome.closeReturnRate": -0.2841463414634146,
+    "outcome.sourceUrl": "https://fchart.stock.naver.com/sise.nhn?symbol=0153R0&timeframe=day&count=60&requestType=0",
+    "identifiers.stockCode": "0153R0"
+  },
+  "feedPaths": [
+    "ipo_competition_data/index.json",
+    "ipo_competition_data/recent.json",
+    "ipo_competition_data/dashboard.json",
+    "ipo_competition_data/yearly/2026.json"
+  ],
+  "feedMembership": {
+    "ipo_competition_data/index.json": "preserve",
+    "ipo_competition_data/recent.json": "preserve",
+    "ipo_competition_data/dashboard.json": "preserve",
+    "ipo_competition_data/yearly/2026.json": "preserve"
+  },
+  "feedParityFields": [],
+  "feedVerifiedValues": {
+    "ipo_competition_data/index.json": {
+      "identifiers": {
+        "subscriptionKey": "바로팜_20261102_20261103",
+        "normalizedCompany": "바로팜",
+        "corpCode": null,
+        "stockCode": "0153R0",
+        "kindCode": null,
+        "isin": null
+      }
+    },
+    "ipo_competition_data/recent.json": {
+      "identifiers": {
+        "subscriptionKey": "바로팜_20261102_20261103",
+        "normalizedCompany": "바로팜",
+        "corpCode": null,
+        "stockCode": "0153R0",
+        "kindCode": null,
+        "isin": null
+      }
+    },
+    "ipo_competition_data/dashboard.json": {
+      "identifiers": {
+        "subscriptionKey": "바로팜_20261102_20261103",
+        "normalizedCompany": "바로팜",
+        "corpCode": null,
+        "stockCode": "0153R0",
+        "kindCode": null,
+        "isin": null
+      }
+    },
+    "ipo_competition_data/yearly/2026.json": {
+      "identifiers": {
+        "subscriptionKey": "바로팜_20261102_20261103",
+        "normalizedCompany": "바로팜",
+        "corpCode": null,
+        "stockCode": "0153R0",
+        "kindCode": null,
+        "isin": null
+      }
+    }
+  },
+  "feedGeneratedAt": {
+    "ipo_competition_data/index.json": "2026-12-01T09:04:39.023820",
+    "ipo_competition_data/recent.json": "2026-12-01T09:04:39.023820",
+    "ipo_competition_data/dashboard.json": "2026-12-01T09:04:39.023820",
+    "ipo_competition_data/yearly/2026.json": "2026-12-01T09:04:39.023820"
+  },
+  "allowedFeedLeafPointers": {
+    "ipo_competition_data/index.json": [
+      "/identifiers/stockCode"
+    ],
+    "ipo_competition_data/recent.json": [
+      "/identifiers/stockCode"
+    ],
+    "ipo_competition_data/dashboard.json": [
+      "/identifiers/stockCode"
+    ],
+    "ipo_competition_data/yearly/2026.json": [
+      "/identifiers/stockCode"
+    ]
+  },
+  "allowedStockLeafPointers": [
+    "/outcome",
+    "/analysis/inputs/hasOutcome",
+    "/identifiers/stockCode"
+  ],
+  "allowedCanonicalEventLeafPointers": [
+    "/identifiers/stockCode"
+  ],
+  "allowedCanonicalManualLeafPointers": [],
+  "expectedSnapshots": [
+    {
+      "capturedAt": "2026-11-02T09:59:10+09:00",
+      "source": "naver_calculator_intraday_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/calculator/operands?code=A0153R0",
+      "brokers": [
+        {
+          "name": "미래에셋증권",
+          "offeredShares": 445000,
+          "subscribedShares": null,
+          "offerPrice": 16400,
+          "depositRate": 0.5,
+          "feeKrw": null,
+          "competitionRate": 0.19,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 0.38,
+          "equalAllocationShares": 222500,
+          "proportionalAllocationShares": 222500,
+          "expectedEqualShares": null,
+          "applicationCount": 1851
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 445000,
+        "subscribedShares": null,
+        "competitionRate": 0.19
+      }
+    },
+    {
+      "capturedAt": "2026-11-02T11:02:40+09:00",
+      "source": "naver_calculator_intraday_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/calculator/operands?code=A0153R0",
+      "brokers": [
+        {
+          "name": "미래에셋증권",
+          "offeredShares": 445000,
+          "subscribedShares": null,
+          "offerPrice": 16400,
+          "depositRate": 0.5,
+          "feeKrw": null,
+          "competitionRate": 0.49,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 0.98,
+          "equalAllocationShares": 222500,
+          "proportionalAllocationShares": 222500,
+          "expectedEqualShares": null,
+          "applicationCount": 3753
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 445000,
+        "subscribedShares": null,
+        "competitionRate": 0.49
+      }
+    },
+    {
+      "capturedAt": "2026-11-02T12:00:04+09:00",
+      "source": "naver_calculator_intraday_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/calculator/operands?code=A0153R0",
+      "brokers": [
+        {
+          "name": "미래에셋증권",
+          "offeredShares": 445000,
+          "subscribedShares": null,
+          "offerPrice": 16400,
+          "depositRate": 0.5,
+          "feeKrw": null,
+          "competitionRate": 0.68,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 1.36,
+          "equalAllocationShares": 222500,
+          "proportionalAllocationShares": 222500,
+          "expectedEqualShares": null,
+          "applicationCount": 4912
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 445000,
+        "subscribedShares": null,
+        "competitionRate": 0.68
+      }
+    },
+    {
+      "capturedAt": "2026-11-02T15:58:58+09:00",
+      "source": "naver_calculator_intraday_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/calculator/operands?code=A0153R0",
+      "brokers": [
+        {
+          "name": "미래에셋증권",
+          "offeredShares": 445000,
+          "subscribedShares": null,
+          "offerPrice": 16400,
+          "depositRate": 0.5,
+          "feeKrw": null,
+          "competitionRate": 1.8,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 3.6,
+          "equalAllocationShares": 222500,
+          "proportionalAllocationShares": 222500,
+          "expectedEqualShares": null,
+          "applicationCount": 12020
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 445000,
+        "subscribedShares": null,
+        "competitionRate": 1.8
+      }
+    },
+    {
+      "capturedAt": "2026-11-03T08:57:15+09:00",
+      "source": "naver_calculator_intraday_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/calculator/operands?code=A0153R0",
+      "brokers": [
+        {
+          "name": "미래에셋증권",
+          "offeredShares": 445000,
+          "subscribedShares": null,
+          "offerPrice": 16400,
+          "depositRate": 0.5,
+          "feeKrw": null,
+          "competitionRate": 2.08,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 4.16,
+          "equalAllocationShares": 222500,
+          "proportionalAllocationShares": 222500,
+          "expectedEqualShares": null,
+          "applicationCount": 13004
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 445000,
+        "subscribedShares": null,
+        "competitionRate": 2.08
+      }
+    },
+    {
+      "capturedAt": "2026-11-03T09:57:47+09:00",
+      "source": "naver_calculator_intraday_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/calculator/operands?code=A0153R0",
+      "brokers": [
+        {
+          "name": "미래에셋증권",
+          "offeredShares": 445000,
+          "subscribedShares": null,
+          "offerPrice": 16400,
+          "depositRate": 0.5,
+          "feeKrw": null,
+          "competitionRate": 3.87,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 7.74,
+          "equalAllocationShares": 222500,
+          "proportionalAllocationShares": 222500,
+          "expectedEqualShares": null,
+          "applicationCount": 16651
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 445000,
+        "subscribedShares": null,
+        "competitionRate": 3.87
+      }
+    },
+    {
+      "capturedAt": "2026-11-03T10:55:18+09:00",
+      "source": "naver_calculator_intraday_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/calculator/operands?code=A0153R0",
+      "brokers": [
+        {
+          "name": "미래에셋증권",
+          "offeredShares": 445000,
+          "subscribedShares": null,
+          "offerPrice": 16400,
+          "depositRate": 0.5,
+          "feeKrw": null,
+          "competitionRate": 5.87,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 11.74,
+          "equalAllocationShares": 222500,
+          "proportionalAllocationShares": 222500,
+          "expectedEqualShares": null,
+          "applicationCount": 21593
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 445000,
+        "subscribedShares": null,
+        "competitionRate": 5.87
+      }
+    },
+    {
+      "capturedAt": "2026-11-03T12:01:52+09:00",
+      "source": "naver_calculator_intraday_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/calculator/operands?code=A0153R0",
+      "brokers": [
+        {
+          "name": "미래에셋증권",
+          "offeredShares": 445000,
+          "subscribedShares": null,
+          "offerPrice": 16400,
+          "depositRate": 0.5,
+          "feeKrw": null,
+          "competitionRate": 7.98,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 15.96,
+          "equalAllocationShares": 222500,
+          "proportionalAllocationShares": 222500,
+          "expectedEqualShares": null,
+          "applicationCount": 26980
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 445000,
+        "subscribedShares": null,
+        "competitionRate": 7.98
+      }
+    },
+    {
+      "capturedAt": "2026-11-03T13:02:26+09:00",
+      "source": "naver_calculator_intraday_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/calculator/operands?code=A0153R0",
+      "brokers": [
+        {
+          "name": "미래에셋증권",
+          "offeredShares": 445000,
+          "subscribedShares": null,
+          "offerPrice": 16400,
+          "depositRate": 0.5,
+          "feeKrw": null,
+          "competitionRate": 9.32,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 18.64,
+          "equalAllocationShares": 222500,
+          "proportionalAllocationShares": 222500,
+          "expectedEqualShares": null,
+          "applicationCount": 32163
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 445000,
+        "subscribedShares": null,
+        "competitionRate": 9.32
+      }
+    },
+    {
+      "capturedAt": "2026-11-03T13:56:52+09:00",
+      "source": "naver_calculator_intraday_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/calculator/operands?code=A0153R0",
+      "brokers": [
+        {
+          "name": "미래에셋증권",
+          "offeredShares": 445000,
+          "subscribedShares": null,
+          "offerPrice": 16400,
+          "depositRate": 0.5,
+          "feeKrw": null,
+          "competitionRate": 11.39,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 22.78,
+          "equalAllocationShares": 222500,
+          "proportionalAllocationShares": 222500,
+          "expectedEqualShares": null,
+          "applicationCount": 38624
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 445000,
+        "subscribedShares": null,
+        "competitionRate": 11.39
+      }
+    },
+    {
+      "capturedAt": "2026-11-03T15:00:22+09:00",
+      "source": "naver_calculator_intraday_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/calculator/operands?code=A0153R0",
+      "brokers": [
+        {
+          "name": "미래에셋증권",
+          "offeredShares": 445000,
+          "subscribedShares": null,
+          "offerPrice": 16400,
+          "depositRate": 0.5,
+          "feeKrw": null,
+          "competitionRate": 14.39,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 28.78,
+          "equalAllocationShares": 222500,
+          "proportionalAllocationShares": 222500,
+          "expectedEqualShares": null,
+          "applicationCount": 47324
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 445000,
+        "subscribedShares": null,
+        "competitionRate": 14.39
+      }
+    },
+    {
+      "capturedAt": "2026-11-03T15:30:36+09:00",
+      "source": "naver_calculator_intraday_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/calculator/operands?code=A0153R0",
+      "brokers": [
+        {
+          "name": "미래에셋증권",
+          "offeredShares": 445000,
+          "subscribedShares": null,
+          "offerPrice": 16400,
+          "depositRate": 0.5,
+          "feeKrw": null,
+          "competitionRate": 15.46,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 30.92,
+          "equalAllocationShares": 222500,
+          "proportionalAllocationShares": 222500,
+          "expectedEqualShares": null,
+          "applicationCount": 49693
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 445000,
+        "subscribedShares": null,
+        "competitionRate": 15.46
+      }
+    },
+    {
+      "capturedAt": "2026-11-03T16:00:51+09:00",
+      "source": "naver_calculator_intraday_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/calculator/operands?code=A0153R0",
+      "brokers": [
+        {
+          "name": "미래에셋증권",
+          "offeredShares": 445000,
+          "subscribedShares": null,
+          "offerPrice": 16400,
+          "depositRate": 0.5,
+          "feeKrw": null,
+          "competitionRate": 19.27,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 38.54,
+          "equalAllocationShares": 222500,
+          "proportionalAllocationShares": 222500,
+          "expectedEqualShares": null,
+          "applicationCount": 52856
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 445000,
+        "subscribedShares": null,
+        "competitionRate": 19.27
+      }
+    },
+    {
+      "capturedAt": "2026-11-03T16:08:39+09:00",
+      "source": "naver_calculator_intraday_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/calculator/operands?code=A0153R0",
+      "brokers": [
+        {
+          "name": "미래에셋증권",
+          "offeredShares": 445000,
+          "subscribedShares": null,
+          "offerPrice": 16400,
+          "depositRate": 0.5,
+          "feeKrw": null,
+          "competitionRate": 19.27,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 38.54,
+          "equalAllocationShares": 222500,
+          "proportionalAllocationShares": 222500,
+          "expectedEqualShares": null,
+          "applicationCount": 52856
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 445000,
+        "subscribedShares": null,
+        "competitionRate": 19.27
+      }
+    },
+    {
+      "capturedAt": "2026-11-12T14:13:14.392+09:00",
+      "source": "dart_official_issuance_results_report",
+      "sourceUrl": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20261105000006&dcmNo=11641888&eleId=1&offset=0&length=0&dtd=dart4.xsd",
+      "brokers": [
+        {
+          "name": "미래에셋증권",
+          "offeredShares": 445000,
+          "subscribedShares": 8577190,
+          "offerPrice": 16400,
+          "depositRate": 0.5,
+          "feeKrw": null,
+          "competitionRate": 19.27458426966292,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": null,
+          "equalAllocationShares": 222500,
+          "proportionalAllocationShares": 222500,
+          "expectedEqualShares": null,
+          "applicationCount": 52856
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 445000,
+        "subscribedShares": 8577190,
+        "competitionRate": 19.27458426966292
+      }
+    }
+  ],
+  "requireEmptyRetailSnapshots": false,
+  "retainedNullFields": [],
+  "sourceRecordFields": {
+    "stockCode": "0153R0",
+    "listingDate": "2026-11-11",
+    "offerPrice": 16400,
+    "openPrice": 16000,
+    "highPrice": 17370,
+    "lowPrice": 11510,
+    "closePrice": 11740
+  },
+  "assertNotMemberPaths": [
+    "ipo_competition_data/active.json",
+    "ipo_competition_data/upcoming.json"
+  ],
+  "membershipRemovalEvidence": [],
+  "sourceObservation": {
+    "field": "outcome",
+    "sourceUrl": "https://fchart.stock.naver.com/sise.nhn?symbol=0153R0&timeframe=day&count=60&requestType=0",
+    "rawSha256": "74b8c0fb4c9cfc9e896735c5a9d16159b7bae1d651af92e897902d4e36f98e45"
+  },
+  "sourceObservations": [
+    {
+      "field": "listingDate",
+      "sourceUrl": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do",
+      "rawSha256": "e74de8080489517b327213842feebfc30a9ebc6d2eac33aa38e25f0d17c1b702"
+    },
+    {
+      "field": "outcome",
+      "sourceUrl": "https://fchart.stock.naver.com/sise.nhn?symbol=0153R0&timeframe=day&count=60&requestType=0",
+      "rawSha256": "74b8c0fb4c9cfc9e896735c5a9d16159b7bae1d651af92e897902d4e36f98e45"
+    }
+  ]
+}
