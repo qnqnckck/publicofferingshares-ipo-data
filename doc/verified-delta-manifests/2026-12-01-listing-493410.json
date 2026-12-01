@@ -1,0 +1,566 @@
+{
+  "baseHead": "f89982e66f6b5f181640c15d3916333d8d96d390",
+  "target": {
+    "id": "넥스아이_2026-11-03",
+    "issuer": "넥스아이",
+    "company": "넥스아이",
+    "stockCode": "493410",
+    "date": "2026-11-03"
+  },
+  "canonicalPaths": [
+    "data/outcomes/2026-12-01-listing-493410.json"
+  ],
+  "canonicalEventPath": "data/discovered/ipo_events.json",
+  "canonicalManualPath": "data/manual_fundamentals.json",
+  "changedDataPaths": [
+    "data/outcomes/2026-12-01-listing-493410.json",
+    "ipo_competition_data/stocks/넥스아이_2026-11-03.json"
+  ],
+  "allowedChangedPaths": [
+    "data/outcomes/2026-12-01-listing-493410.json",
+    "ipo_competition_data/stocks/넥스아이_2026-11-03.json",
+    "doc/verified-delta-manifests/2026-12-01-listing-493410.json"
+  ],
+  "canonicalVerifiedFields": {},
+  "verifiedManualFields": {},
+  "verifiedFields": {
+    "outcome.listingDate": "2026-11-12",
+    "outcome.openReturnRate": -0.0475,
+    "outcome.highReturnRate": -0.0125,
+    "outcome.closeReturnRate": -0.4,
+    "outcome.sourceUrl": "https://fchart.stock.naver.com/sise.nhn?symbol=493410&timeframe=day&count=60&requestType=0"
+  },
+  "feedPaths": [],
+  "feedMembership": {},
+  "feedParityFields": [],
+  "feedVerifiedValues": {},
+  "feedGeneratedAt": {},
+  "allowedFeedLeafPointers": {},
+  "allowedStockLeafPointers": [
+    "/outcome",
+    "/analysis/inputs/hasOutcome"
+  ],
+  "allowedCanonicalEventLeafPointers": [],
+  "allowedCanonicalManualLeafPointers": [],
+  "expectedSnapshots": [
+    {
+      "capturedAt": "2026-11-03T09:00:19+09:00",
+      "source": "naver_calculator_intraday_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/calculator/operands?code=A493410",
+      "brokers": [
+        {
+          "name": "한국투자증권",
+          "offeredShares": 1250000,
+          "subscribedShares": null,
+          "offerPrice": 8000,
+          "depositRate": 0.5,
+          "feeKrw": null,
+          "competitionRate": 0.04,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 0.08,
+          "equalAllocationShares": 625000,
+          "proportionalAllocationShares": 625000,
+          "expectedEqualShares": null,
+          "applicationCount": 1153
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 1250000,
+        "subscribedShares": null,
+        "competitionRate": 0.04
+      }
+    },
+    {
+      "capturedAt": "2026-11-03T10:00:31+09:00",
+      "source": "naver_calculator_intraday_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/calculator/operands?code=A493410",
+      "brokers": [
+        {
+          "name": "한국투자증권",
+          "offeredShares": 1250000,
+          "subscribedShares": null,
+          "offerPrice": 8000,
+          "depositRate": 0.5,
+          "feeKrw": null,
+          "competitionRate": 0.24,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 0.48,
+          "equalAllocationShares": 625000,
+          "proportionalAllocationShares": 625000,
+          "expectedEqualShares": null,
+          "applicationCount": 3628
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 1250000,
+        "subscribedShares": null,
+        "competitionRate": 0.24
+      }
+    },
+    {
+      "capturedAt": "2026-11-03T10:54:43+09:00",
+      "source": "naver_calculator_intraday_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/calculator/operands?code=A493410",
+      "brokers": [
+        {
+          "name": "한국투자증권",
+          "offeredShares": 1250000,
+          "subscribedShares": null,
+          "offerPrice": 8000,
+          "depositRate": 0.5,
+          "feeKrw": null,
+          "competitionRate": 0.63,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 0.27,
+          "equalAllocationShares": 625000,
+          "proportionalAllocationShares": 625000,
+          "expectedEqualShares": null,
+          "applicationCount": 6468
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 1250000,
+        "subscribedShares": null,
+        "competitionRate": 0.63
+      }
+    },
+    {
+      "capturedAt": "2026-11-03T12:00:56+09:00",
+      "source": "naver_calculator_intraday_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/calculator/operands?code=A493410",
+      "brokers": [
+        {
+          "name": "한국투자증권",
+          "offeredShares": 1250000,
+          "subscribedShares": null,
+          "offerPrice": 8000,
+          "depositRate": 0.5,
+          "feeKrw": null,
+          "competitionRate": 0.75,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 0.49,
+          "equalAllocationShares": 625000,
+          "proportionalAllocationShares": 625000,
+          "expectedEqualShares": null,
+          "applicationCount": 8723
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 1250000,
+        "subscribedShares": null,
+        "competitionRate": 0.75
+      }
+    },
+    {
+      "capturedAt": "2026-11-03T13:01:06+09:00",
+      "source": "naver_calculator_intraday_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/calculator/operands?code=A493410",
+      "brokers": [
+        {
+          "name": "한국투자증권",
+          "offeredShares": 1250000,
+          "subscribedShares": null,
+          "offerPrice": 8000,
+          "depositRate": 0.5,
+          "feeKrw": null,
+          "competitionRate": 0.83,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 0.66,
+          "equalAllocationShares": 625000,
+          "proportionalAllocationShares": 625000,
+          "expectedEqualShares": null,
+          "applicationCount": 10612
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 1250000,
+        "subscribedShares": null,
+        "competitionRate": 0.83
+      }
+    },
+    {
+      "capturedAt": "2026-11-03T13:55:19+09:00",
+      "source": "naver_calculator_intraday_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/calculator/operands?code=A493410",
+      "brokers": [
+        {
+          "name": "한국투자증권",
+          "offeredShares": 1250000,
+          "subscribedShares": null,
+          "offerPrice": 8000,
+          "depositRate": 0.5,
+          "feeKrw": null,
+          "competitionRate": 0.93,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 0.85,
+          "equalAllocationShares": 625000,
+          "proportionalAllocationShares": 625000,
+          "expectedEqualShares": null,
+          "applicationCount": 12218
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 1250000,
+        "subscribedShares": null,
+        "competitionRate": 0.93
+      }
+    },
+    {
+      "capturedAt": "2026-11-03T15:01:32+09:00",
+      "source": "naver_calculator_intraday_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/calculator/operands?code=A493410",
+      "brokers": [
+        {
+          "name": "한국투자증권",
+          "offeredShares": 1250000,
+          "subscribedShares": null,
+          "offerPrice": 8000,
+          "depositRate": 0.5,
+          "feeKrw": null,
+          "competitionRate": 1.11,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 1.21,
+          "equalAllocationShares": 625000,
+          "proportionalAllocationShares": 625000,
+          "expectedEqualShares": null,
+          "applicationCount": 14236
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 1250000,
+        "subscribedShares": null,
+        "competitionRate": 1.11
+      }
+    },
+    {
+      "capturedAt": "2026-11-03T15:28:38+09:00",
+      "source": "naver_calculator_intraday_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/calculator/operands?code=A493410",
+      "brokers": [
+        {
+          "name": "한국투자증권",
+          "offeredShares": 1250000,
+          "subscribedShares": null,
+          "offerPrice": 8000,
+          "depositRate": 0.5,
+          "feeKrw": null,
+          "competitionRate": 1.15,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 1.29,
+          "equalAllocationShares": 625000,
+          "proportionalAllocationShares": 625000,
+          "expectedEqualShares": null,
+          "applicationCount": 14987
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 1250000,
+        "subscribedShares": null,
+        "competitionRate": 1.15
+      }
+    },
+    {
+      "capturedAt": "2026-11-03T16:01:45+09:00",
+      "source": "naver_calculator_intraday_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/calculator/operands?code=A493410",
+      "brokers": [
+        {
+          "name": "한국투자증권",
+          "offeredShares": 1250000,
+          "subscribedShares": null,
+          "offerPrice": 8000,
+          "depositRate": 0.5,
+          "feeKrw": null,
+          "competitionRate": 1.23,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 1.47,
+          "equalAllocationShares": 625000,
+          "proportionalAllocationShares": 625000,
+          "expectedEqualShares": null,
+          "applicationCount": 15916
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 1250000,
+        "subscribedShares": null,
+        "competitionRate": 1.23
+      }
+    },
+    {
+      "capturedAt": "2026-11-03T16:08:34+09:00",
+      "source": "naver_calculator_intraday_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/calculator/operands?code=A493410",
+      "brokers": [
+        {
+          "name": "한국투자증권",
+          "offeredShares": 1250000,
+          "subscribedShares": null,
+          "offerPrice": 8000,
+          "depositRate": 0.5,
+          "feeKrw": null,
+          "competitionRate": 1.23,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 1.47,
+          "equalAllocationShares": 625000,
+          "proportionalAllocationShares": 625000,
+          "expectedEqualShares": null,
+          "applicationCount": 15916
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 1250000,
+        "subscribedShares": null,
+        "competitionRate": 1.23
+      }
+    },
+    {
+      "capturedAt": "2026-11-04T09:05:53+09:00",
+      "source": "naver_calculator_intraday_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/calculator/operands?code=A493410",
+      "brokers": [
+        {
+          "name": "한국투자증권",
+          "offeredShares": 1250000,
+          "subscribedShares": null,
+          "offerPrice": 8000,
+          "depositRate": 0.5,
+          "feeKrw": null,
+          "competitionRate": 1.69,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 2.38,
+          "equalAllocationShares": 625000,
+          "proportionalAllocationShares": 625000,
+          "expectedEqualShares": null,
+          "applicationCount": 18087
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 1250000,
+        "subscribedShares": null,
+        "competitionRate": 1.69
+      }
+    },
+    {
+      "capturedAt": "2026-11-04T09:55:31+09:00",
+      "source": "naver_calculator_intraday_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/calculator/operands?code=A493410",
+      "brokers": [
+        {
+          "name": "한국투자증권",
+          "offeredShares": 1250000,
+          "subscribedShares": null,
+          "offerPrice": 8000,
+          "depositRate": 0.5,
+          "feeKrw": null,
+          "competitionRate": 3.28,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 5.55,
+          "equalAllocationShares": 625000,
+          "proportionalAllocationShares": 625000,
+          "expectedEqualShares": null,
+          "applicationCount": 22837
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 1250000,
+        "subscribedShares": null,
+        "competitionRate": 3.28
+      }
+    },
+    {
+      "capturedAt": "2026-11-04T10:56:05+09:00",
+      "source": "naver_calculator_intraday_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/calculator/operands?code=A493410",
+      "brokers": [
+        {
+          "name": "한국투자증권",
+          "offeredShares": 1250000,
+          "subscribedShares": null,
+          "offerPrice": 8000,
+          "depositRate": 0.5,
+          "feeKrw": null,
+          "competitionRate": 4.84,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 8.67,
+          "equalAllocationShares": 625000,
+          "proportionalAllocationShares": 625000,
+          "expectedEqualShares": null,
+          "applicationCount": 28225
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 1250000,
+        "subscribedShares": null,
+        "competitionRate": 4.84
+      }
+    },
+    {
+      "capturedAt": "2026-11-04T11:56:35+09:00",
+      "source": "naver_calculator_intraday_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/calculator/operands?code=A493410",
+      "brokers": [
+        {
+          "name": "한국투자증권",
+          "offeredShares": 1250000,
+          "subscribedShares": null,
+          "offerPrice": 8000,
+          "depositRate": 0.5,
+          "feeKrw": null,
+          "competitionRate": 6.28,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 11.55,
+          "equalAllocationShares": 625000,
+          "proportionalAllocationShares": 625000,
+          "expectedEqualShares": null,
+          "applicationCount": 32112
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 1250000,
+        "subscribedShares": null,
+        "competitionRate": 6.28
+      }
+    },
+    {
+      "capturedAt": "2026-11-04T12:57:06+09:00",
+      "source": "naver_calculator_intraday_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/calculator/operands?code=A493410",
+      "brokers": [
+        {
+          "name": "한국투자증권",
+          "offeredShares": 1250000,
+          "subscribedShares": null,
+          "offerPrice": 8000,
+          "depositRate": 0.5,
+          "feeKrw": null,
+          "competitionRate": 6.89,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 12.78,
+          "equalAllocationShares": 625000,
+          "proportionalAllocationShares": 625000,
+          "expectedEqualShares": null,
+          "applicationCount": 35754
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 1250000,
+        "subscribedShares": null,
+        "competitionRate": 6.89
+      }
+    },
+    {
+      "capturedAt": "2026-11-04T14:00:43+09:00",
+      "source": "naver_calculator_intraday_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/calculator/operands?code=A493410",
+      "brokers": [
+        {
+          "name": "한국투자증권",
+          "offeredShares": 1250000,
+          "subscribedShares": null,
+          "offerPrice": 8000,
+          "depositRate": 0.5,
+          "feeKrw": null,
+          "competitionRate": 7.75,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 14.51,
+          "equalAllocationShares": 625000,
+          "proportionalAllocationShares": 625000,
+          "expectedEqualShares": null,
+          "applicationCount": 40321
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 1250000,
+        "subscribedShares": null,
+        "competitionRate": 7.75
+      }
+    },
+    {
+      "capturedAt": "2026-11-04T14:58:14+09:00",
+      "source": "naver_calculator_intraday_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/calculator/operands?code=A493410",
+      "brokers": [
+        {
+          "name": "한국투자증권",
+          "offeredShares": 1250000,
+          "subscribedShares": null,
+          "offerPrice": 8000,
+          "depositRate": 0.5,
+          "feeKrw": null,
+          "competitionRate": 8.38,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 15.76,
+          "equalAllocationShares": 625000,
+          "proportionalAllocationShares": 625000,
+          "expectedEqualShares": null,
+          "applicationCount": 45398
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 1250000,
+        "subscribedShares": null,
+        "competitionRate": 8.38
+      }
+    },
+    {
+      "capturedAt": "2026-11-04T16:02:52+09:00",
+      "source": "naver_calculator_intraday_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/calculator/operands?code=A493410",
+      "brokers": [
+        {
+          "name": "한국투자증권",
+          "offeredShares": 1250000,
+          "subscribedShares": null,
+          "offerPrice": 8000,
+          "depositRate": 0.5,
+          "feeKrw": null,
+          "competitionRate": 13.26,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 25.52,
+          "equalAllocationShares": 625000,
+          "proportionalAllocationShares": 625000,
+          "expectedEqualShares": null,
+          "applicationCount": 56990
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 1250000,
+        "subscribedShares": null,
+        "competitionRate": 13.26
+      }
+    }
+  ],
+  "requireEmptyRetailSnapshots": false,
+  "retainedNullFields": [],
+  "sourceRecordFields": {
+    "stockCode": "493410",
+    "listingDate": "2026-11-12",
+    "offerPrice": 8000,
+    "openPrice": 7620,
+    "highPrice": 7900,
+    "lowPrice": 4800,
+    "closePrice": 4800
+  },
+  "assertNotMemberPaths": [
+    "ipo_competition_data/active.json",
+    "ipo_competition_data/upcoming.json"
+  ],
+  "membershipRemovalEvidence": [],
+  "sourceObservation": {
+    "field": "outcome",
+    "sourceUrl": "https://fchart.stock.naver.com/sise.nhn?symbol=493410&timeframe=day&count=60&requestType=0",
+    "rawSha256": "d1a8ca48af1a78b92bd57f42662ab5bf73ce6e61d3abcf65d27a5e9bcecd51cd"
+  },
+  "sourceObservations": [
+    {
+      "field": "listingDate",
+      "sourceUrl": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do",
+      "rawSha256": "e74de8080489517b327213842feebfc30a9ebc6d2eac33aa38e25f0d17c1b702"
+    },
+    {
+      "field": "outcome",
+      "sourceUrl": "https://fchart.stock.naver.com/sise.nhn?symbol=493410&timeframe=day&count=60&requestType=0",
+      "rawSha256": "d1a8ca48af1a78b92bd57f42662ab5bf73ce6e61d3abcf65d27a5e9bcecd51cd"
+    }
+  ]
+}

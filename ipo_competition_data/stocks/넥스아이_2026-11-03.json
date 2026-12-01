@@ -40,7 +40,13 @@
     "hasPutbackRight": false,
     "putbackSummary": "일반청약자 환매청구권 없음"
   },
-  "outcome": null,
+  "outcome": {
+    "listingDate": "2026-11-12",
+    "openReturnRate": -0.0475,
+    "highReturnRate": -0.0125,
+    "closeReturnRate": -0.4,
+    "sourceUrl": "https://fchart.stock.naver.com/sise.nhn?symbol=493410&timeframe=day&count=60&requestType=0"
+  },
   "snapshots": [
     {
       "capturedAt": "2026-11-03T09:00:19+09:00",
@@ -611,7 +617,7 @@
       "institutionCompetitionRate": 66.58,
       "lockupCommitmentRate": 0.0006488071160523692,
       "floatRate": 0.3697,
-      "hasOutcome": false,
+      "hasOutcome": true,
       "scoreMode": "general_pre_subscription_demand_value",
       "demandScore": 18,
       "valueScore": 45
