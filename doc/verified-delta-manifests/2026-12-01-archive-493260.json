@@ -1,0 +1,205 @@
+{
+  "baseHead": "48ca5efda712e1cb37c38a9587ec5771f08d86f2",
+  "target": {
+    "id": "옵토닉스_2026-11-05",
+    "company": "옵토닉스",
+    "issuer": "옵토닉스",
+    "stockCode": "493260",
+    "date": "2026-11-05"
+  },
+  "allowedChangedPaths": [
+    "data/broker_snapshots/2026-12-01-archive-493260.json",
+    "ipo_competition_data/stocks/옵토닉스_2026-11-05.json",
+    "doc/verified-delta-manifests/2026-12-01-archive-493260.json"
+  ],
+  "changedDataPaths": [
+    "data/broker_snapshots/2026-12-01-archive-493260.json",
+    "ipo_competition_data/stocks/옵토닉스_2026-11-05.json"
+  ],
+  "canonicalPaths": [
+    "data/broker_snapshots/2026-12-01-archive-493260.json"
+  ],
+  "canonicalEventPath": "data/discovered/ipo_events.json",
+  "canonicalManualPath": "data/manual_fundamentals.json",
+  "canonicalVerifiedFields": {},
+  "verifiedManualFields": {},
+  "verifiedFields": {
+    "snapshots.0": {
+      "capturedAt": "2026-11-06T16:00:50+09:00",
+      "source": "naver_ipo_broker_close_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/detail?code=A493260",
+      "brokers": [
+        {
+          "name": "한국투자증권",
+          "offeredShares": 550000,
+          "subscribedShares": null,
+          "offerPrice": 12000,
+          "depositRate": null,
+          "feeKrw": null,
+          "competitionRate": 1343.17,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 2685.34,
+          "equalAllocationShares": 275000,
+          "proportionalAllocationShares": 275000,
+          "expectedEqualShares": null,
+          "applicationCount": 244223
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 550000,
+        "subscribedShares": null,
+        "competitionRate": 1343.17
+      }
+    }
+  },
+  "feedPaths": [],
+  "feedMembership": {},
+  "feedGeneratedAt": {},
+  "feedParityFields": [],
+  "newMembershipReferencePath": "ipo_competition_data/index.json",
+  "allowedFeedLeafPointers": {},
+  "allowedStockLeafPointers": [
+    "/snapshots"
+  ],
+  "allowedCanonicalEventLeafPointers": [],
+  "allowedCanonicalManualLeafPointers": [],
+  "expectedSnapshots": [
+    {
+      "capturedAt": "2026-11-06T16:00:50+09:00",
+      "source": "naver_ipo_broker_close_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/detail?code=A493260",
+      "brokers": [
+        {
+          "name": "한국투자증권",
+          "offeredShares": 550000,
+          "subscribedShares": null,
+          "offerPrice": 12000,
+          "depositRate": null,
+          "feeKrw": null,
+          "competitionRate": 1343.17,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 2685.34,
+          "equalAllocationShares": 275000,
+          "proportionalAllocationShares": 275000,
+          "expectedEqualShares": null,
+          "applicationCount": 244223
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 550000,
+        "subscribedShares": null,
+        "competitionRate": 1343.17
+      }
+    },
+    {
+      "capturedAt": "2026-11-12T14:13:15.032+09:00",
+      "source": "dart_official_issuance_results_report",
+      "sourceUrl": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20261110000258&dcmNo=11647869&eleId=1&offset=0&length=0&dtd=dart4.xsd",
+      "brokers": [
+        {
+          "name": "한국투자증권",
+          "offeredShares": 550000,
+          "subscribedShares": 738828300,
+          "offerPrice": 12000,
+          "depositRate": null,
+          "feeKrw": null,
+          "competitionRate": 1343.3241818181818,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": null,
+          "equalAllocationShares": 275000,
+          "proportionalAllocationShares": 275000,
+          "expectedEqualShares": null,
+          "applicationCount": 244228
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 550000,
+        "subscribedShares": 738828300,
+        "competitionRate": 1343.3241818181818
+      }
+    },
+    {
+      "capturedAt": "2026-11-12T16:13:16.837+09:00",
+      "source": "naver_calculator_live",
+      "sourceUrl": "https://ustock.naver.com/service/ipo/493260",
+      "brokers": [
+        {
+          "name": "한국투자증권",
+          "offeredShares": 550000,
+          "subscribedShares": null,
+          "offerPrice": 12000,
+          "depositRate": null,
+          "feeKrw": null,
+          "competitionRate": null,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 2685.7,
+          "equalAllocationShares": null,
+          "proportionalAllocationShares": null,
+          "expectedEqualShares": 1.13,
+          "applicationCount": null
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 550000,
+        "subscribedShares": null,
+        "competitionRate": null
+      }
+    }
+  ],
+  "requireEmptyRetailSnapshots": false,
+  "retainedNullFields": [],
+  "membershipAsOfDate": "2026-12-01",
+  "assertNotMemberPaths": [
+    "ipo_competition_data/upcoming.json",
+    "ipo_competition_data/active.json"
+  ],
+  "sourceRecordFields": {
+    "brokers.0.updtTm": "2026-11-06T16:00:50",
+    "brokers.0.orgEqlShares": 275000,
+    "brokers.0.orgPrtShares": 275000,
+    "brokers.0.ttlCmptRatio": 1343.17,
+    "brokers.0.prtCmptRatio": 2685.34,
+    "brokers.0.sbscNum": 244223
+  },
+  "membershipRemovalEvidence": [],
+  "feedVerifiedValues": {},
+  "sourceObservations": [
+    {
+      "kind": "historical_broker_observation",
+      "sourceUpdatedAt": "2026-11-06T16:00:50+09:00",
+      "collectedAt": "2026-12-01T09:03:45.125710+09:00",
+      "rawSha256": "cf2b778948d566d37b19cf3f03e8e78edaeae6f1b1c4801d044fdcc6ad42ffe3",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/detail?code=A493260"
+    }
+  ],
+  "historicalBrokerInsertion": {
+    "inputPath": "data/broker_snapshots/2026-12-01-archive-493260.json",
+    "snapshot": {
+      "capturedAt": "2026-11-06T16:00:50+09:00",
+      "source": "naver_ipo_broker_close_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/detail?code=A493260",
+      "brokers": [
+        {
+          "name": "한국투자증권",
+          "offeredShares": 550000,
+          "subscribedShares": null,
+          "offerPrice": 12000,
+          "depositRate": null,
+          "feeKrw": null,
+          "competitionRate": 1343.17,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 2685.34,
+          "equalAllocationShares": 275000,
+          "proportionalAllocationShares": 275000,
+          "expectedEqualShares": null,
+          "applicationCount": 244223
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 550000,
+        "subscribedShares": null,
+        "competitionRate": 1343.17
+      }
+    }
+  }
+}
