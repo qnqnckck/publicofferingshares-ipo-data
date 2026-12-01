@@ -1,0 +1,205 @@
+{
+  "baseHead": "47fba2f5d7b0c83139af5be97e0fc718e012d3b2",
+  "target": {
+    "id": "아이엠스팩1호_2026-10-26",
+    "company": "아이엠스팩1호",
+    "issuer": "아이엠스팩1호",
+    "stockCode": "0222E0",
+    "date": "2026-10-26"
+  },
+  "allowedChangedPaths": [
+    "data/broker_snapshots/2026-12-01-archive-0222E0.json",
+    "ipo_competition_data/stocks/아이엠스팩1호_2026-10-26.json",
+    "doc/verified-delta-manifests/2026-12-01-archive-0222E0.json"
+  ],
+  "changedDataPaths": [
+    "data/broker_snapshots/2026-12-01-archive-0222E0.json",
+    "ipo_competition_data/stocks/아이엠스팩1호_2026-10-26.json"
+  ],
+  "canonicalPaths": [
+    "data/broker_snapshots/2026-12-01-archive-0222E0.json"
+  ],
+  "canonicalEventPath": "data/discovered/ipo_events.json",
+  "canonicalManualPath": "data/manual_fundamentals.json",
+  "canonicalVerifiedFields": {},
+  "verifiedManualFields": {},
+  "verifiedFields": {
+    "snapshots.1": {
+      "capturedAt": "2026-10-27T16:10:35+09:00",
+      "source": "naver_ipo_broker_close_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/detail?code=A0222E0",
+      "brokers": [
+        {
+          "name": "iM증권",
+          "offeredShares": 1250000,
+          "subscribedShares": null,
+          "offerPrice": 2000,
+          "depositRate": null,
+          "feeKrw": null,
+          "competitionRate": 1112.73,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 2225.46,
+          "equalAllocationShares": 625000,
+          "proportionalAllocationShares": 625000,
+          "expectedEqualShares": null,
+          "applicationCount": 46581
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 1250000,
+        "subscribedShares": null,
+        "competitionRate": 1112.73
+      }
+    }
+  },
+  "feedPaths": [],
+  "feedMembership": {},
+  "feedGeneratedAt": {},
+  "feedParityFields": [],
+  "newMembershipReferencePath": "ipo_competition_data/index.json",
+  "allowedFeedLeafPointers": {},
+  "allowedStockLeafPointers": [
+    "/snapshots"
+  ],
+  "allowedCanonicalEventLeafPointers": [],
+  "allowedCanonicalManualLeafPointers": [],
+  "expectedSnapshots": [
+    {
+      "capturedAt": "2026-10-26T11:03:00+09:00",
+      "source": "imsec_official_subscription_terms",
+      "sourceUrl": "https://ww2.imfnsec.com/research/bussiness_indust/re020301.jsp?bid=C_A001&aid=4922",
+      "brokers": [
+        {
+          "name": "iM증권",
+          "offeredShares": 1250000,
+          "subscribedShares": null,
+          "offerPrice": 2000,
+          "depositRate": 1.0,
+          "feeKrw": null,
+          "competitionRate": null,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": null,
+          "equalAllocationShares": null,
+          "proportionalAllocationShares": null,
+          "expectedEqualShares": null,
+          "applicationCount": null
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 1250000,
+        "subscribedShares": null,
+        "competitionRate": null
+      }
+    },
+    {
+      "capturedAt": "2026-10-27T16:10:35+09:00",
+      "source": "naver_ipo_broker_close_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/detail?code=A0222E0",
+      "brokers": [
+        {
+          "name": "iM증권",
+          "offeredShares": 1250000,
+          "subscribedShares": null,
+          "offerPrice": 2000,
+          "depositRate": null,
+          "feeKrw": null,
+          "competitionRate": 1112.73,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 2225.46,
+          "equalAllocationShares": 625000,
+          "proportionalAllocationShares": 625000,
+          "expectedEqualShares": null,
+          "applicationCount": 46581
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 1250000,
+        "subscribedShares": null,
+        "competitionRate": 1112.73
+      }
+    },
+    {
+      "capturedAt": "2026-10-29T12:04:00+09:00",
+      "source": "dart_final_allotment_report_derived_ratios",
+      "sourceUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261029000155",
+      "brokers": [
+        {
+          "name": "iM증권",
+          "offeredShares": 1250000,
+          "subscribedShares": 1390912890,
+          "offerPrice": 2000,
+          "depositRate": null,
+          "feeKrw": null,
+          "competitionRate": 1112.730312,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": null,
+          "equalAllocationShares": 625000,
+          "proportionalAllocationShares": 625000,
+          "expectedEqualShares": null,
+          "applicationCount": 46581
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 1250000,
+        "subscribedShares": 1390912890,
+        "competitionRate": 1112.730312
+      }
+    }
+  ],
+  "requireEmptyRetailSnapshots": false,
+  "retainedNullFields": [],
+  "membershipAsOfDate": "2026-12-01",
+  "assertNotMemberPaths": [
+    "ipo_competition_data/upcoming.json",
+    "ipo_competition_data/active.json"
+  ],
+  "sourceRecordFields": {
+    "brokers.0.updtTm": "2026-10-27T16:10:35",
+    "brokers.0.orgEqlShares": 625000,
+    "brokers.0.orgPrtShares": 625000,
+    "brokers.0.ttlCmptRatio": 1112.73,
+    "brokers.0.prtCmptRatio": 2225.46,
+    "brokers.0.sbscNum": 46581
+  },
+  "membershipRemovalEvidence": [],
+  "feedVerifiedValues": {},
+  "sourceObservations": [
+    {
+      "kind": "historical_broker_observation",
+      "sourceUpdatedAt": "2026-10-27T16:10:35+09:00",
+      "collectedAt": "2026-12-01T09:03:45.323095+09:00",
+      "rawSha256": "a1e1c8d11ecb8875fbca24c7c0920640ab507e7907203a879e09e61cfa092be3",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/detail?code=A0222E0"
+    }
+  ],
+  "historicalBrokerInsertion": {
+    "inputPath": "data/broker_snapshots/2026-12-01-archive-0222E0.json",
+    "snapshot": {
+      "capturedAt": "2026-10-27T16:10:35+09:00",
+      "source": "naver_ipo_broker_close_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/detail?code=A0222E0",
+      "brokers": [
+        {
+          "name": "iM증권",
+          "offeredShares": 1250000,
+          "subscribedShares": null,
+          "offerPrice": 2000,
+          "depositRate": null,
+          "feeKrw": null,
+          "competitionRate": 1112.73,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 2225.46,
+          "equalAllocationShares": 625000,
+          "proportionalAllocationShares": 625000,
+          "expectedEqualShares": null,
+          "applicationCount": 46581
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 1250000,
+        "subscribedShares": null,
+        "competitionRate": 1112.73
+      }
+    }
+  }
+}
