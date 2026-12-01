@@ -1,0 +1,242 @@
+{
+  "baseHead": "d6a90d942f40813a4c75e334578e9dddae2af9cd",
+  "target": {
+    "id": "유캐스트_2026-11-18",
+    "issuer": "유캐스트",
+    "company": "유캐스트",
+    "stockCode": "0175C0",
+    "date": "2026-11-18"
+  },
+  "canonicalPaths": [
+    "data/outcomes/2026-12-01-listing-0175C0.json"
+  ],
+  "canonicalEventPath": "data/discovered/ipo_events.json",
+  "canonicalManualPath": "data/manual_fundamentals.json",
+  "changedDataPaths": [
+    "data/outcomes/2026-12-01-listing-0175C0.json",
+    "ipo_competition_data/stocks/유캐스트_2026-11-18.json"
+  ],
+  "allowedChangedPaths": [
+    "data/outcomes/2026-12-01-listing-0175C0.json",
+    "ipo_competition_data/stocks/유캐스트_2026-11-18.json",
+    "doc/verified-delta-manifests/2026-12-01-listing-0175C0.json"
+  ],
+  "canonicalVerifiedFields": {},
+  "verifiedManualFields": {},
+  "verifiedFields": {
+    "outcome.listingDate": "2026-11-30",
+    "outcome.openReturnRate": -0.26052631578947366,
+    "outcome.highReturnRate": -0.07894736842105263,
+    "outcome.closeReturnRate": -0.27210526315789474,
+    "outcome.sourceUrl": "https://fchart.stock.naver.com/sise.nhn?symbol=0175C0&timeframe=day&count=60&requestType=0"
+  },
+  "feedPaths": [],
+  "feedMembership": {},
+  "feedParityFields": [],
+  "feedVerifiedValues": {},
+  "feedGeneratedAt": {},
+  "allowedFeedLeafPointers": {},
+  "allowedStockLeafPointers": [
+    "/outcome",
+    "/analysis/inputs/hasOutcome"
+  ],
+  "allowedCanonicalEventLeafPointers": [],
+  "allowedCanonicalManualLeafPointers": [],
+  "expectedSnapshots": [
+    {
+      "capturedAt": "2026-11-19T08:33:34+09:00",
+      "source": "naver_calculator_intraday_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/calculator/operands?code=A0175C0",
+      "brokers": [
+        {
+          "name": "신영증권",
+          "offeredShares": 40000,
+          "subscribedShares": null,
+          "offerPrice": 19000,
+          "depositRate": 0.5,
+          "feeKrw": null,
+          "competitionRate": 0.86,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 1.71,
+          "equalAllocationShares": 20000,
+          "proportionalAllocationShares": 20000,
+          "expectedEqualShares": null,
+          "applicationCount": 372
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 40000,
+        "subscribedShares": null,
+        "competitionRate": null
+      }
+    },
+    {
+      "capturedAt": "2026-11-19T08:51:43+09:00",
+      "source": "naver_calculator_intraday_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/calculator/operands?code=A0175C0",
+      "brokers": [
+        {
+          "name": "유진투자증권",
+          "offeredShares": 160000,
+          "subscribedShares": null,
+          "offerPrice": 19000,
+          "depositRate": 0.5,
+          "feeKrw": null,
+          "competitionRate": null,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": null,
+          "equalAllocationShares": 80000,
+          "proportionalAllocationShares": 80000,
+          "expectedEqualShares": null,
+          "applicationCount": 1277
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 160000,
+        "subscribedShares": null,
+        "competitionRate": null
+      }
+    },
+    {
+      "capturedAt": "2026-11-19T09:01:07+09:00",
+      "source": "naver_calculator_intraday_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/calculator/operands?code=A0175C0",
+      "brokers": [
+        {
+          "name": "신영증권",
+          "offeredShares": 40000,
+          "subscribedShares": null,
+          "offerPrice": 19000,
+          "depositRate": 0.5,
+          "feeKrw": null,
+          "competitionRate": 1.07,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 2.13,
+          "equalAllocationShares": 20000,
+          "proportionalAllocationShares": 20000,
+          "expectedEqualShares": null,
+          "applicationCount": 381
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 40000,
+        "subscribedShares": null,
+        "competitionRate": null
+      }
+    },
+    {
+      "capturedAt": "2026-11-19T09:09:47+09:00",
+      "source": "naver_calculator_intraday_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/calculator/operands?code=A0175C0",
+      "brokers": [
+        {
+          "name": "유진투자증권",
+          "offeredShares": 160000,
+          "subscribedShares": null,
+          "offerPrice": 19000,
+          "depositRate": 0.5,
+          "feeKrw": null,
+          "competitionRate": null,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": null,
+          "equalAllocationShares": 80000,
+          "proportionalAllocationShares": 80000,
+          "expectedEqualShares": null,
+          "applicationCount": 1315
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 160000,
+        "subscribedShares": null,
+        "competitionRate": null
+      }
+    },
+    {
+      "capturedAt": "2026-11-19T16:07:05+09:00",
+      "source": "naver_calculator_post_close_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/calculator/operands?code=A0175C0",
+      "brokers": [
+        {
+          "name": "유진투자증권",
+          "offeredShares": 160000,
+          "subscribedShares": null,
+          "offerPrice": 19000,
+          "depositRate": 0.5,
+          "feeKrw": null,
+          "competitionRate": 0.09,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 0.18,
+          "equalAllocationShares": 80000,
+          "proportionalAllocationShares": 80000,
+          "expectedEqualShares": null,
+          "applicationCount": 2500
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 160000,
+        "subscribedShares": null,
+        "competitionRate": null
+      }
+    },
+    {
+      "capturedAt": "2026-11-19T16:07:46+09:00",
+      "source": "naver_calculator_post_close_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/calculator/operands?code=A0175C0",
+      "brokers": [
+        {
+          "name": "신영증권",
+          "offeredShares": 40000,
+          "subscribedShares": null,
+          "offerPrice": 19000,
+          "depositRate": 0.5,
+          "feeKrw": null,
+          "competitionRate": 2.1,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 4.19,
+          "equalAllocationShares": 20000,
+          "proportionalAllocationShares": 20000,
+          "expectedEqualShares": null,
+          "applicationCount": 660
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 40000,
+        "subscribedShares": null,
+        "competitionRate": null
+      }
+    }
+  ],
+  "requireEmptyRetailSnapshots": false,
+  "retainedNullFields": [],
+  "sourceRecordFields": {
+    "stockCode": "0175C0",
+    "listingDate": "2026-11-30",
+    "offerPrice": 19000,
+    "openPrice": 14050,
+    "highPrice": 17500,
+    "lowPrice": 13440,
+    "closePrice": 13830
+  },
+  "assertNotMemberPaths": [
+    "ipo_competition_data/active.json",
+    "ipo_competition_data/upcoming.json"
+  ],
+  "membershipRemovalEvidence": [],
+  "sourceObservation": {
+    "field": "outcome",
+    "sourceUrl": "https://fchart.stock.naver.com/sise.nhn?symbol=0175C0&timeframe=day&count=60&requestType=0",
+    "rawSha256": "0d8408424ec187412351e1c5f6f1ac3aa62002d718e657dff4f20e2eb6ab4331"
+  },
+  "sourceObservations": [
+    {
+      "field": "listingDate",
+      "sourceUrl": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do",
+      "rawSha256": "e74de8080489517b327213842feebfc30a9ebc6d2eac33aa38e25f0d17c1b702"
+    },
+    {
+      "field": "outcome",
+      "sourceUrl": "https://fchart.stock.naver.com/sise.nhn?symbol=0175C0&timeframe=day&count=60&requestType=0",
+      "rawSha256": "0d8408424ec187412351e1c5f6f1ac3aa62002d718e657dff4f20e2eb6ab4331"
+    }
+  ]
+}
