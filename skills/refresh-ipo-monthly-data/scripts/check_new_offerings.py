@@ -58,21 +58,34 @@ def verify_sources(record, root, as_of):
                 require(url.path == path and query.get('rcpNo') == [receipt], 'DART receipt URL')
     nav = read_json(paths['naver'])['result']
     info, reg = nav['ipoInfo'], nav['registrationStatement']
-    require(nav['ipoCode'] == 'A' + ids['stockCode'] and info['compName'] == company
+    spac = event['securityType'] == 'SPAC'
+    source_name = info['compName']
+    if spac:
+        require(info.get('gsrClass') == 'S' and source_name.endswith('기업인수목적')
+                and company == source_name.removesuffix('기업인수목적')+'스팩', 'SPAC issuer')
+    require(nav['ipoCode'] == 'A' + ids['stockCode'] and (spac or info['compName'] == company)
             and nav['listedExamination']['marketType'] == '코스닥' and event['market'] == 'KOSDAQ',
             'issuer identity and market')
     require(not any(info.get(k) for k in ['rwDate','pwDate','lcalDate']) and not nav.get('demandForecastingResult'),
             'withdrawn or result-bearing source requires separate review')
     for field, source in [('demandForecastStart','dfStartDate'),('demandForecastEnd','dfEndDate'),
                           ('subscriptionStart','poStartDate'),('subscriptionEnd','poEndDate'),('refundDate','refundDate')]:
-        require(event[field] == info[source], field)
+        if spac and field in ('demandForecastStart','demandForecastEnd','refundDate'):
+            # Some pre-subscription SPAC rows carry a prior year for these fields.
+            # Validate the full DART dates below, and allow only an impossible
+            # pre-filing date with matching month and day from the secondary source.
+            if event[field] != info[source]:
+                require(info[source] < info['regSmDate'] and info[source][4:] == event[field][4:],
+                        'conflicting secondary date '+field)
+        else:
+            require(event[field] == info[source], field)
     start, end = event['subscriptionStart'], event['subscriptionEnd']
     require(date.fromisoformat(event['demandForecastStart']) <= date.fromisoformat(event['demandForecastEnd'])
             < date.fromisoformat(start) <= date.fromisoformat(end) <= date.fromisoformat(event['refundDate'])
             and as_of < start, 'date sequence or offering already active')
     require(event['id'] == company + '_' + start and '/' not in company and ids['normalizedCompany'] == company
             and ids['subscriptionKey'] == '_'.join([company,start.replace('-',''),end.replace('-','')]), 'wrong event ID')
-    require(event['securityType'] == 'IPO' and event['demandForecastDate'] == event['demandForecastStart']
+    require((spac or event['securityType'] == 'IPO') and event['demandForecastDate'] == event['demandForecastStart']
             and event['listingDate'] is None and event['outcome'] is None and event['snapshots'] == []
             and event['sourceUrl'] == evidence['general']['url'], 'unexpected new record state')
     funds = event['fundamentals']
@@ -84,6 +97,9 @@ def verify_sources(record, root, as_of):
         return ' '.join(unescape(re.sub(r'<[^>]+>', ' ', paths[key].read_text())).split())
     risk, general, summary = map(plain, ['risk','general','summary'])
     require(f"{funds['floatRate']*100:.2f}%" in risk and 0 < funds['floatRate'] <= 1, 'float source')
+    if spac:
+        from check_spac_disclosure import verify_spac_schedule
+        verify_spac_schedule(event, paths, info)
     require(type(funds['hasPutbackRight']) is bool, 'invalid putback type')
     if funds['hasPutbackRight']:
         require('일반청약자는 상장일부터 3개월까지 환매청구권을 행사할 수 있습니다' in general
