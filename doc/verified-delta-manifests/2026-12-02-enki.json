@@ -1,0 +1,322 @@
+{
+  "baseHead": "af1d480b8a8502f9b04bff4ce0d521a503e5f72c",
+  "target": {
+    "id": "엔키화이트햇_2026-12-01",
+    "issuer": "엔키화이트햇",
+    "company": "엔키화이트햇",
+    "stockCode": "0091L0",
+    "date": "2026-12-01"
+  },
+  "allowedChangedPaths": [
+    "data/broker_snapshots/2026-12-02-enki.json",
+    "ipo_competition_data/stocks/엔키화이트햇_2026-12-01.json",
+    "doc/verified-delta-manifests/2026-12-02-enki.json",
+    "ipo_competition_data/index.json",
+    "ipo_competition_data/active.json",
+    "ipo_competition_data/dashboard.json",
+    "ipo_competition_data/recent.json",
+    "ipo_competition_data/yearly/2026.json",
+    "ipo_competition_data/recent-enki-reference.json"
+  ],
+  "changedDataPaths": [
+    "data/broker_snapshots/2026-12-02-enki.json",
+    "ipo_competition_data/stocks/엔키화이트햇_2026-12-01.json",
+    "ipo_competition_data/index.json",
+    "ipo_competition_data/active.json",
+    "ipo_competition_data/dashboard.json",
+    "ipo_competition_data/recent.json",
+    "ipo_competition_data/yearly/2026.json"
+  ],
+  "canonicalPaths": [
+    "data/broker_snapshots/2026-12-02-enki.json"
+  ],
+  "canonicalEventPath": "data/discovered/ipo_events.json",
+  "canonicalManualPath": "data/manual_fundamentals.json",
+  "canonicalVerifiedFields": {},
+  "verifiedManualFields": {},
+  "verifiedFields": {
+    "snapshots.2.brokers.0.name": "신영증권",
+    "snapshots.2.brokers.0.offeredShares": 425000,
+    "snapshots.2.brokers.0.subscribedShares": null,
+    "snapshots.2.brokers.0.offerPrice": 16500,
+    "snapshots.2.brokers.0.competitionRate": 523.63,
+    "snapshots.2.brokers.0.equalAllocationShares": 212500,
+    "snapshots.2.brokers.0.proportionalAllocationShares": 212500,
+    "snapshots.2.brokers.0.applicationCount": 76590,
+    "snapshots.2.brokers.0.proportionalCompetitionRate": 1047.25,
+    "snapshots.2.brokers.0.expectedEqualShares": null
+  },
+  "feedPaths": [
+    "ipo_competition_data/index.json",
+    "ipo_competition_data/active.json",
+    "ipo_competition_data/dashboard.json",
+    "ipo_competition_data/recent.json",
+    "ipo_competition_data/yearly/2026.json"
+  ],
+  "feedMembership": {
+    "ipo_competition_data/index.json": "preserve",
+    "ipo_competition_data/active.json": "preserve",
+    "ipo_competition_data/dashboard.json": "preserve",
+    "ipo_competition_data/recent.json": "canonical_window",
+    "ipo_competition_data/yearly/2026.json": "preserve"
+  },
+  "feedGeneratedAt": {
+    "ipo_competition_data/index.json": "2026-12-02T22:53:52.239800",
+    "ipo_competition_data/active.json": "2026-12-02T22:53:52.239800",
+    "ipo_competition_data/dashboard.json": "2026-12-02T22:53:52.239800",
+    "ipo_competition_data/recent.json": "2026-12-02T22:53:52.239800",
+    "ipo_competition_data/yearly/2026.json": "2026-12-02T22:53:52.239800"
+  },
+  "feedParityFields": [
+    "listingDate",
+    "latestCompetitionRate"
+  ],
+  "newMembershipReferencePath": "ipo_competition_data/recent-enki-reference.json",
+  "allowedFeedLeafPointers": {
+    "ipo_competition_data/index.json": [
+      "/expectedGainRate",
+      "/latestCompetitionRate",
+      "/latestSnapshotAt"
+    ],
+    "ipo_competition_data/active.json": [
+      "/expectedGainRate",
+      "/latestCompetitionRate",
+      "/latestSnapshotAt"
+    ],
+    "ipo_competition_data/dashboard.json": [
+      "/bestBrokerCompetitionRate",
+      "/latestCompetitionRate",
+      "/latestSnapshotAt"
+    ],
+    "ipo_competition_data/yearly/2026.json": [
+      "/expectedGainRate",
+      "/latestCompetitionRate",
+      "/latestSnapshotAt"
+    ]
+  },
+  "allowedStockLeafPointers": [
+    "/analysis/brokerScores",
+    "/analysis/decision/reasons",
+    "/analysis/expectedReturn/assumptions/competitionRate",
+    "/analysis/expectedReturn/assumptions/generalCalibrationSampleCount",
+    "/analysis/expectedReturn/assumptions/generalCompetitionBaseline",
+    "/analysis/expectedReturn/baseCaseListingGainRate",
+    "/analysis/expectedReturn/bearCaseListingGainRate",
+    "/analysis/expectedReturn/bullCaseListingGainRate",
+    "/analysis/expectedReturn/expectedAllocatedShares/fiveMillionKrw",
+    "/analysis/expectedReturn/expectedAllocatedShares/minimumSubscription",
+    "/analysis/expectedReturn/expectedAllocatedShares/oneMillionKrw",
+    "/analysis/expectedReturn/expectedListingGainRate",
+    "/analysis/expectedReturn/expectedProfitKrw/fiveMillionKrw",
+    "/analysis/expectedReturn/expectedProfitKrw/minimumSubscription",
+    "/analysis/expectedReturn/expectedProfitKrw/oneMillionKrw",
+    "/analysis/inputs/latestCompetitionRate",
+    "/analysis/inputs/snapshotCount",
+    "/snapshots"
+  ],
+  "allowedCanonicalEventLeafPointers": [],
+  "allowedCanonicalManualLeafPointers": [],
+  "expectedSnapshots": [
+    {
+      "capturedAt": "2026-12-01T08:55:25.722706+09:00",
+      "source": "naver_ipo_disclosed_allocation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/detail?code=A0091L0",
+      "brokers": [
+        {
+          "name": "신영증권",
+          "offeredShares": 425000,
+          "subscribedShares": null,
+          "offerPrice": 16500,
+          "depositRate": null,
+          "feeKrw": null,
+          "competitionRate": null,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": null,
+          "equalAllocationShares": 212500,
+          "proportionalAllocationShares": 212500,
+          "expectedEqualShares": null,
+          "applicationCount": null
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 425000,
+        "subscribedShares": null,
+        "competitionRate": null
+      }
+    },
+    {
+      "capturedAt": "2026-12-01T08:59:15+09:00",
+      "source": "naver_ipo_broker_intraday",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/progress?gsrClass=G%2CS%2CR&page=1&pageSize=50&progressType=subscribing",
+      "brokers": [
+        {
+          "name": "신영증권",
+          "offeredShares": 425000,
+          "subscribedShares": null,
+          "offerPrice": 16500,
+          "depositRate": null,
+          "feeKrw": null,
+          "competitionRate": 0.66,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 1.31,
+          "equalAllocationShares": 212500,
+          "proportionalAllocationShares": 212500,
+          "expectedEqualShares": null,
+          "applicationCount": 1159
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 425000,
+        "subscribedShares": null,
+        "competitionRate": 0.66
+      }
+    },
+    {
+      "capturedAt": "2026-12-02T16:01:08+09:00",
+      "source": "naver_ipo_broker_close_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/detail?code=A0091L0",
+      "brokers": [
+        {
+          "name": "신영증권",
+          "offeredShares": 425000,
+          "subscribedShares": null,
+          "offerPrice": 16500,
+          "depositRate": null,
+          "feeKrw": null,
+          "competitionRate": 523.63,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 1047.25,
+          "equalAllocationShares": 212500,
+          "proportionalAllocationShares": 212500,
+          "expectedEqualShares": null,
+          "applicationCount": 76590
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 425000,
+        "subscribedShares": null,
+        "competitionRate": 523.63
+      }
+    }
+  ],
+  "requireEmptyRetailSnapshots": false,
+  "retainedNullFields": [],
+  "membershipAsOfDate": "2026-12-02",
+  "assertNotMemberPaths": [
+    "ipo_competition_data/upcoming.json"
+  ],
+  "sourceRecordFields": {
+    "broker.updtTm": "2026-12-02T16:01:08",
+    "broker.ttlCmptRatio": 523.63,
+    "broker.prtCmptRatio": 1047.25,
+    "broker.sbscNum": 76590,
+    "broker.orgEqlShares": 212500,
+    "broker.orgPrtShares": 212500
+  },
+  "membershipRemovalEvidence": [
+    {
+      "path": "ipo_competition_data/recent.json",
+      "type": "canonical_recent_window_eviction",
+      "id": "교보20호스팩_2026-03-23",
+      "asOfDate": "2026-12-02",
+      "limit": 60,
+      "referencePath": "ipo_competition_data/recent-enki-reference.json",
+      "referenceSha256": "04437c06a4cee7544564718dea1659c0470858b355cb2f3396742e6965bc7682"
+    }
+  ],
+  "feedVerifiedValues": {
+    "ipo_competition_data/index.json": {
+      "latestCompetitionRate": 523.63,
+      "latestSnapshotAt": "2026-12-02T16:01:08+09:00",
+      "listingDate": "2026-12-11",
+      "identifiers": {
+        "subscriptionKey": "엔키화이트햇_20261201_20261202",
+        "normalizedCompany": "엔키화이트햇",
+        "corpCode": "01795859",
+        "stockCode": "0091L0",
+        "kindCode": null,
+        "isin": null
+      }
+    },
+    "ipo_competition_data/active.json": {
+      "latestCompetitionRate": 523.63,
+      "latestSnapshotAt": "2026-12-02T16:01:08+09:00",
+      "listingDate": "2026-12-11",
+      "identifiers": {
+        "subscriptionKey": "엔키화이트햇_20261201_20261202",
+        "normalizedCompany": "엔키화이트햇",
+        "corpCode": "01795859",
+        "stockCode": "0091L0",
+        "kindCode": null,
+        "isin": null
+      }
+    },
+    "ipo_competition_data/dashboard.json": {
+      "latestCompetitionRate": 523.63,
+      "latestSnapshotAt": "2026-12-02T16:01:08+09:00",
+      "listingDate": "2026-12-11",
+      "identifiers": {
+        "subscriptionKey": "엔키화이트햇_20261201_20261202",
+        "normalizedCompany": "엔키화이트햇",
+        "corpCode": "01795859",
+        "stockCode": "0091L0",
+        "kindCode": null,
+        "isin": null
+      }
+    },
+    "ipo_competition_data/recent.json": {
+      "latestCompetitionRate": 523.63,
+      "latestSnapshotAt": "2026-12-02T16:01:08+09:00",
+      "listingDate": "2026-12-11",
+      "identifiers": {
+        "subscriptionKey": "엔키화이트햇_20261201_20261202",
+        "normalizedCompany": "엔키화이트햇",
+        "corpCode": "01795859",
+        "stockCode": "0091L0",
+        "kindCode": null,
+        "isin": null
+      }
+    },
+    "ipo_competition_data/yearly/2026.json": {
+      "latestCompetitionRate": 523.63,
+      "latestSnapshotAt": "2026-12-02T16:01:08+09:00",
+      "listingDate": "2026-12-11",
+      "identifiers": {
+        "subscriptionKey": "엔키화이트햇_20261201_20261202",
+        "normalizedCompany": "엔키화이트햇",
+        "corpCode": "01795859",
+        "stockCode": "0091L0",
+        "kindCode": null,
+        "isin": null
+      }
+    }
+  },
+  "sourceObservations": [
+    {
+      "kind": "broker_reported_on_subscription_day",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/detail?code=A0091L0",
+      "sourceUpdatedAt": "2026-12-02T16:01:08+09:00",
+      "observedAt": "2026-12-02T22:53:49.165489+09:00",
+      "rawSha256": "811758e558e550ea27ee54fb2cbcd8820d8fd0106f2689702a8a1e96509e7212"
+    }
+  ],
+  "canonicalWindow": {
+    "ipo_competition_data/recent.json": {
+      "generatorPath": "tool/ipo_competition_batch.dart",
+      "generatorSha256": "fa593c801e34aa026b6cf1aa2241128739c7920413a562582698cca56bab2ab1",
+      "limit": 60
+    }
+  },
+  "allowedNonTargetRemovals": {
+    "ipo_competition_data/recent.json": [
+      "교보20호스팩_2026-03-23"
+    ]
+  },
+  "allowedNonTargetAdditions": {
+    "ipo_competition_data/recent.json": []
+  },
+  "generationExecutionEvidence": {
+    "recordPath": "generation.json",
+    "recordSha256": "a5de899841d6d7b0032a020a9a1c87f6d9067238e8a33966dffe42af275ecba5"
+  }
+}
