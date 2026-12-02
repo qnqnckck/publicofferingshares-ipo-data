@@ -1,0 +1,106 @@
+{
+  "policyVersion": "verified_delta_with_deferred_nulls_v1",
+  "baseHead": "da394b5c491cfe0113dfe563f7d363af1dae7344",
+  "target": {
+    "id": "데스틴파워_2026-12-14",
+    "issuer": "데스틴파워",
+    "company": "데스틴파워",
+    "stockCode": null
+  },
+  "allowedChangedPaths": [
+    "data/discovered/ipo_events.json",
+    "ipo_competition_data/stocks/데스틴파워_2026-12-14.json",
+    "ipo_competition_data/index.json",
+    "ipo_competition_data/dashboard.json",
+    "ipo_competition_data/upcoming.json",
+    "ipo_competition_data/yearly/2026.json",
+    "doc/verified-delta-manifests/2026-12-02-destin.json"
+  ],
+  "changedDataPaths": [
+    "data/discovered/ipo_events.json",
+    "ipo_competition_data/stocks/데스틴파워_2026-12-14.json",
+    "ipo_competition_data/index.json",
+    "ipo_competition_data/dashboard.json",
+    "ipo_competition_data/upcoming.json",
+    "ipo_competition_data/yearly/2026.json"
+  ],
+  "canonicalPaths": [
+    "data/discovered/ipo_events.json"
+  ],
+  "canonicalEventPath": "data/discovered/ipo_events.json",
+  "canonicalManualPath": "data/manual_fundamentals.json",
+  "feedPaths": [
+    "ipo_competition_data/index.json",
+    "ipo_competition_data/dashboard.json",
+    "ipo_competition_data/upcoming.json",
+    "ipo_competition_data/yearly/2026.json"
+  ],
+  "feedMembership": {
+    "ipo_competition_data/index.json": "preserve",
+    "ipo_competition_data/dashboard.json": "preserve",
+    "ipo_competition_data/upcoming.json": "preserve",
+    "ipo_competition_data/yearly/2026.json": "preserve"
+  },
+  "feedParityFields": [
+    "listingDate"
+  ],
+  "allowedStockLeafPointers": [
+    "/listingDate"
+  ],
+  "allowedCanonicalEventLeafPointers": [
+    "/listingDate",
+    "/sourceUrl"
+  ],
+  "allowedCanonicalManualLeafPointers": [],
+  "allowedFeedLeafPointers": {
+    "ipo_competition_data/index.json": [
+      "/listingDate"
+    ],
+    "ipo_competition_data/dashboard.json": [
+      "/listingDate"
+    ],
+    "ipo_competition_data/upcoming.json": [
+      "/listingDate"
+    ],
+    "ipo_competition_data/yearly/2026.json": [
+      "/listingDate"
+    ]
+  },
+  "verifiedFields": {
+    "listingDate": "2026-12-22"
+  },
+  "canonicalVerifiedFields": {
+    "listingDate": "2026-12-22",
+    "sourceUrl": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20261201000242&dcmNo=11685298&eleId=9&offset=684932&length=190466&dtd=dart4.xsd"
+  },
+  "verifiedManualFields": {},
+  "sourceRecordFields": {
+    "listingDate": "2026-12-22"
+  },
+  "retainedNullFields": [
+    "fundamentals.offerPrice",
+    "fundamentals.institutionCompetitionRate"
+  ],
+  "expectedSnapshots": [],
+  "requireEmptyRetailSnapshots": true,
+  "allowedNewNullIssueCodes": [],
+  "feedGeneratedAt": {
+    "ipo_competition_data/index.json": "2026-12-02T22:57:50.475570",
+    "ipo_competition_data/dashboard.json": "2026-12-02T22:57:50.475570",
+    "ipo_competition_data/upcoming.json": "2026-12-02T22:57:50.475570",
+    "ipo_competition_data/yearly/2026.json": "2026-12-02T22:57:50.475570"
+  },
+  "manualFundamentalsAbsent": true,
+  "membershipAsOfDate": "2026-12-02",
+  "newMembershipReferencePath": "ipo_competition_data/index.json",
+  "membershipRemovalEvidence": [],
+  "assertNotMemberPaths": [
+    "ipo_competition_data/active.json",
+    "ipo_competition_data/recent.json"
+  ],
+  "sourceObservation": {
+    "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do",
+    "status": "KIND 상장예정",
+    "rawSha256": "5fdb620adb930ee6cca3e770d3008271799f608a1191a5f2ba409a90b07d15ce"
+  }
+}
