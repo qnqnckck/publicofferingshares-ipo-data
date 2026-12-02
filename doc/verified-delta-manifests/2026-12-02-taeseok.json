@@ -1,0 +1,171 @@
+{
+  "policyVersion": "verified_delta_with_deferred_nulls_v1",
+  "baseHead": "039c3e7cb950e9cd621b709bb7aff82ff66942a3",
+  "target": {
+    "id": "태석광학_2026-12-14",
+    "issuer": "태석광학",
+    "company": "태석광학",
+    "stockCode": "0221D0"
+  },
+  "allowedChangedPaths": [
+    "data/discovered/ipo_events.json",
+    "ipo_competition_data/stocks/태석광학_2026-12-14.json",
+    "ipo_competition_data/index.json",
+    "ipo_competition_data/dashboard.json",
+    "ipo_competition_data/upcoming.json",
+    "ipo_competition_data/yearly/2026.json",
+    "ipo_competition_data/yearly/2027.json",
+    "doc/verified-delta-manifests/2026-12-02-taeseok.json"
+  ],
+  "changedDataPaths": [
+    "data/discovered/ipo_events.json",
+    "ipo_competition_data/stocks/태석광학_2026-12-14.json",
+    "ipo_competition_data/index.json",
+    "ipo_competition_data/dashboard.json",
+    "ipo_competition_data/upcoming.json",
+    "ipo_competition_data/yearly/2026.json",
+    "ipo_competition_data/yearly/2027.json"
+  ],
+  "canonicalPaths": [
+    "data/discovered/ipo_events.json"
+  ],
+  "canonicalEventPath": "data/discovered/ipo_events.json",
+  "canonicalManualPath": "data/manual_fundamentals.json",
+  "feedPaths": [
+    "ipo_competition_data/index.json",
+    "ipo_competition_data/dashboard.json",
+    "ipo_competition_data/upcoming.json",
+    "ipo_competition_data/yearly/2026.json",
+    "ipo_competition_data/yearly/2027.json"
+  ],
+  "feedMembership": {
+    "ipo_competition_data/index.json": "preserve",
+    "ipo_competition_data/dashboard.json": "preserve",
+    "ipo_competition_data/upcoming.json": "preserve",
+    "ipo_competition_data/yearly/2026.json": "none",
+    "ipo_competition_data/yearly/2027.json": "one"
+  },
+  "feedParityFields": [
+    "demandForecastDate",
+    "demandForecastStart",
+    "demandForecastEnd",
+    "subscriptionStart",
+    "subscriptionEnd",
+    "refundDate"
+  ],
+  "allowedStockLeafPointers": [
+    "/demandForecastDate",
+    "/demandForecastEnd",
+    "/demandForecastStart",
+    "/identifiers/subscriptionKey",
+    "/refundDate",
+    "/subscriptionEnd",
+    "/subscriptionStart"
+  ],
+  "allowedCanonicalEventLeafPointers": [
+    "/demandForecastDate",
+    "/demandForecastEnd",
+    "/demandForecastStart",
+    "/identifiers/subscriptionKey",
+    "/refundDate",
+    "/sourceUrl",
+    "/subscriptionEnd",
+    "/subscriptionStart"
+  ],
+  "allowedCanonicalManualLeafPointers": [],
+  "allowedFeedLeafPointers": {
+    "ipo_competition_data/index.json": [
+      "/demandForecastDate",
+      "/demandForecastEnd",
+      "/demandForecastStart",
+      "/identifiers/subscriptionKey",
+      "/refundDate",
+      "/subscriptionEnd",
+      "/subscriptionStart"
+    ],
+    "ipo_competition_data/dashboard.json": [
+      "/demandForecastDate",
+      "/demandForecastEnd",
+      "/demandForecastStart",
+      "/identifiers/subscriptionKey",
+      "/refundDate",
+      "/subscriptionEnd",
+      "/subscriptionStart"
+    ],
+    "ipo_competition_data/upcoming.json": [
+      "/demandForecastDate",
+      "/demandForecastEnd",
+      "/demandForecastStart",
+      "/identifiers/subscriptionKey",
+      "/refundDate",
+      "/subscriptionEnd",
+      "/subscriptionStart"
+    ],
+    "ipo_competition_data/yearly/2026.json": [],
+    "ipo_competition_data/yearly/2027.json": []
+  },
+  "verifiedFields": {
+    "demandForecastDate": "2027-01-07",
+    "demandForecastStart": "2027-01-07",
+    "demandForecastEnd": "2027-01-13",
+    "subscriptionStart": "2027-01-18",
+    "subscriptionEnd": "2027-01-19",
+    "refundDate": "2027-01-21",
+    "identifiers.subscriptionKey": "태석광학_20270118_20270119"
+  },
+  "canonicalVerifiedFields": {
+    "demandForecastDate": "2027-01-07",
+    "demandForecastStart": "2027-01-07",
+    "demandForecastEnd": "2027-01-13",
+    "subscriptionStart": "2027-01-18",
+    "subscriptionEnd": "2027-01-19",
+    "refundDate": "2027-01-21",
+    "identifiers.subscriptionKey": "태석광학_20270118_20270119",
+    "sourceUrl": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20261202000378&dcmNo=11687640&eleId=9&offset=1179750&length=216963&dtd=dart4.xsd"
+  },
+  "verifiedManualFields": {},
+  "sourceRecordFields": {
+    "demandForecastDate": "2027-01-07",
+    "demandForecastStart": "2027-01-07",
+    "demandForecastEnd": "2027-01-13",
+    "subscriptionStart": "2027-01-18",
+    "subscriptionEnd": "2027-01-19",
+    "refundDate": "2027-01-21",
+    "identifiers.subscriptionKey": "태석광학_20270118_20270119"
+  },
+  "retainedNullFields": [
+    "fundamentals.offerPrice",
+    "fundamentals.institutionCompetitionRate"
+  ],
+  "expectedSnapshots": [],
+  "requireEmptyRetailSnapshots": true,
+  "allowedNewNullIssueCodes": [],
+  "feedGeneratedAt": {
+    "ipo_competition_data/index.json": "2026-12-02T22:56:37.666295",
+    "ipo_competition_data/dashboard.json": "2026-12-02T22:56:37.666295",
+    "ipo_competition_data/upcoming.json": "2026-12-02T22:56:37.666295",
+    "ipo_competition_data/yearly/2026.json": "2026-12-02T22:56:37.666295",
+    "ipo_competition_data/yearly/2027.json": "2026-12-02T22:56:37.666295"
+  },
+  "manualFundamentalsAbsent": true,
+  "membershipAsOfDate": "2026-12-02",
+  "newMembershipReferencePath": "ipo_competition_data/index.json",
+  "membershipRemovalEvidence": [
+    {
+      "type": "corrected_subscription_year",
+      "id": "태석광학_2026-12-14",
+      "path": "ipo_competition_data/yearly/2026.json",
+      "toPath": "ipo_competition_data/yearly/2027.json",
+      "sourceName": "summary"
+    }
+  ],
+  "assertNotMemberPaths": [
+    "ipo_competition_data/active.json",
+    "ipo_competition_data/recent.json"
+  ],
+  "sourceObservation": {
+    "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20261202000378&dcmNo=11687640&eleId=9&offset=1179750&length=216963&dtd=dart4.xsd",
+    "status": "정정 공모 예정조건",
+    "rawSha256": "c47e01de3bff8b8ba3242030a8f84c7af96d66542678f2a8d6134e57f1c50fc7"
+  }
+}
