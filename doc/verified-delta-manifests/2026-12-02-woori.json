@@ -1,0 +1,298 @@
+{
+  "baseHead": "963068a312735ca3981e645b535309cab7f454fb",
+  "target": {
+    "id": "우리투자제1호스팩_2026-12-02",
+    "issuer": "우리투자제1호스팩",
+    "company": "우리투자제1호스팩",
+    "stockCode": "0227D0",
+    "date": "2026-12-02"
+  },
+  "allowedChangedPaths": [
+    "data/discovered/ipo_events.json",
+    "data/broker_snapshots/2026-12-02-woori.json",
+    "ipo_competition_data/stocks/우리투자제1호스팩_2026-12-02.json",
+    "doc/verified-delta-manifests/2026-12-02-woori.json",
+    "ipo_competition_data/index.json",
+    "ipo_competition_data/upcoming.json",
+    "ipo_competition_data/active.json",
+    "ipo_competition_data/dashboard.json",
+    "ipo_competition_data/yearly/2026.json"
+  ],
+  "changedDataPaths": [
+    "data/discovered/ipo_events.json",
+    "data/broker_snapshots/2026-12-02-woori.json",
+    "ipo_competition_data/stocks/우리투자제1호스팩_2026-12-02.json",
+    "ipo_competition_data/index.json",
+    "ipo_competition_data/upcoming.json",
+    "ipo_competition_data/active.json",
+    "ipo_competition_data/dashboard.json",
+    "ipo_competition_data/yearly/2026.json"
+  ],
+  "canonicalPaths": [
+    "data/broker_snapshots/2026-12-02-woori.json",
+    "data/discovered/ipo_events.json"
+  ],
+  "canonicalEventPath": "data/discovered/ipo_events.json",
+  "canonicalManualPath": "data/manual_fundamentals.json",
+  "canonicalVerifiedFields": {
+    "identifiers.stockCode": "0227D0"
+  },
+  "verifiedManualFields": {},
+  "verifiedFields": {
+    "snapshots.0.brokers.0.name": "우리투자증권",
+    "snapshots.0.brokers.0.offeredShares": 1625000,
+    "snapshots.0.brokers.0.subscribedShares": null,
+    "snapshots.0.brokers.0.offerPrice": 2000,
+    "snapshots.0.brokers.0.competitionRate": 2.1,
+    "snapshots.0.brokers.0.equalAllocationShares": 812500,
+    "snapshots.0.brokers.0.proportionalAllocationShares": 812500,
+    "snapshots.0.brokers.0.applicationCount": 2719,
+    "snapshots.0.brokers.0.proportionalCompetitionRate": 4.2,
+    "snapshots.0.brokers.0.expectedEqualShares": null
+  },
+  "feedPaths": [
+    "ipo_competition_data/index.json",
+    "ipo_competition_data/upcoming.json",
+    "ipo_competition_data/active.json",
+    "ipo_competition_data/dashboard.json",
+    "ipo_competition_data/yearly/2026.json"
+  ],
+  "feedMembership": {
+    "ipo_competition_data/index.json": "preserve",
+    "ipo_competition_data/upcoming.json": "none",
+    "ipo_competition_data/active.json": "one",
+    "ipo_competition_data/dashboard.json": "preserve",
+    "ipo_competition_data/yearly/2026.json": "preserve"
+  },
+  "feedGeneratedAt": {
+    "ipo_competition_data/index.json": "2026-12-02T22:55:15.376734",
+    "ipo_competition_data/upcoming.json": "2026-12-02T22:55:15.376734",
+    "ipo_competition_data/active.json": "2026-12-02T22:55:15.376734",
+    "ipo_competition_data/dashboard.json": "2026-12-02T22:55:15.376734",
+    "ipo_competition_data/yearly/2026.json": "2026-12-02T22:55:15.376734"
+  },
+  "feedParityFields": [
+    "listingDate",
+    "latestCompetitionRate"
+  ],
+  "newMembershipReferencePath": "ipo_competition_data/index.json",
+  "allowedFeedLeafPointers": {
+    "ipo_competition_data/index.json": [
+      "/expectedGainRate",
+      "/identifiers/stockCode",
+      "/latestCompetitionRate",
+      "/latestSnapshotAt",
+      "/score"
+    ],
+    "ipo_competition_data/dashboard.json": [
+      "/bestBrokerCompetitionRate",
+      "/bestBrokerName",
+      "/identifiers/stockCode",
+      "/latestCompetitionRate",
+      "/latestSnapshotAt",
+      "/score"
+    ],
+    "ipo_competition_data/yearly/2026.json": [
+      "/expectedGainRate",
+      "/identifiers/stockCode",
+      "/latestCompetitionRate",
+      "/latestSnapshotAt",
+      "/score"
+    ]
+  },
+  "allowedStockLeafPointers": [
+    "/analysis/brokerScores",
+    "/analysis/decision/reasons",
+    "/analysis/expectedReturn/assumptions/calibrationApplied",
+    "/analysis/expectedReturn/assumptions/calibrationCompetitionBucket",
+    "/analysis/expectedReturn/assumptions/calibrationSampleCount",
+    "/analysis/expectedReturn/assumptions/competitionRate",
+    "/analysis/expectedReturn/assumptions/proportionalCompetitionRate",
+    "/analysis/expectedReturn/assumptions/uncalibratedBaseGainRate",
+    "/analysis/expectedReturn/baseCaseListingGainRate",
+    "/analysis/expectedReturn/bearCaseListingGainRate",
+    "/analysis/expectedReturn/bullCaseListingGainRate",
+    "/analysis/expectedReturn/expectedAllocatedShares/fiveMillionKrw",
+    "/analysis/expectedReturn/expectedAllocatedShares/minimumSubscription",
+    "/analysis/expectedReturn/expectedAllocatedShares/oneMillionKrw",
+    "/analysis/expectedReturn/expectedListingGainRate",
+    "/analysis/expectedReturn/expectedProfitKrw/fiveMillionKrw",
+    "/analysis/expectedReturn/expectedProfitKrw/minimumSubscription",
+    "/analysis/expectedReturn/expectedProfitKrw/oneMillionKrw",
+    "/analysis/inputs/demandScore",
+    "/analysis/inputs/latestCompetitionRate",
+    "/analysis/inputs/snapshotCount",
+    "/analysis/inputs/valueScore",
+    "/analysis/score/confidence",
+    "/analysis/score/demand",
+    "/analysis/score/factors/dataCompleteness",
+    "/analysis/score/overall",
+    "/analysis/score/value",
+    "/identifiers/stockCode",
+    "/snapshots"
+  ],
+  "allowedCanonicalEventLeafPointers": [
+    "/identifiers/stockCode"
+  ],
+  "allowedCanonicalManualLeafPointers": [],
+  "expectedSnapshots": [
+    {
+      "capturedAt": "2026-12-02T16:01:26+09:00",
+      "source": "naver_ipo_broker_close_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/detail?code=A0227D0",
+      "brokers": [
+        {
+          "name": "우리투자증권",
+          "offeredShares": 1625000,
+          "subscribedShares": null,
+          "offerPrice": 2000,
+          "depositRate": null,
+          "feeKrw": null,
+          "competitionRate": 2.1,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 4.2,
+          "equalAllocationShares": 812500,
+          "proportionalAllocationShares": 812500,
+          "expectedEqualShares": null,
+          "applicationCount": 2719
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 1625000,
+        "subscribedShares": null,
+        "competitionRate": 2.1
+      }
+    }
+  ],
+  "requireEmptyRetailSnapshots": false,
+  "retainedNullFields": [],
+  "membershipAsOfDate": "2026-12-02",
+  "assertNotMemberPaths": [
+    "ipo_competition_data/upcoming.json",
+    "ipo_competition_data/recent.json"
+  ],
+  "sourceRecordFields": {
+    "broker.updtTm": "2026-12-02T16:01:26",
+    "broker.ttlCmptRatio": 2.1,
+    "broker.prtCmptRatio": 4.2,
+    "broker.sbscNum": 2719,
+    "broker.orgEqlShares": 812500,
+    "broker.orgPrtShares": 812500
+  },
+  "membershipRemovalEvidence": [
+    {
+      "name": "report",
+      "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20261130001304&dcmNo=11683090&eleId=7&offset=360058&length=265434&dtd=dart4.xsd",
+      "rawFile": "report.html",
+      "httpStatus": 200,
+      "rawSha256": "286b3e7223bb8052974c8121e7d4c5925cb8063475a1b80451231884e1980fa3",
+      "requestStartedAtKst": "2026-12-02T22:55:06.134838+09:00",
+      "responseCompletedAtKst": "2026-12-02T22:55:07.090435+09:00",
+      "bytes": 396317,
+      "path": "ipo_competition_data/upcoming.json",
+      "id": "우리투자제1호스팩_2026-12-02",
+      "issuer": "우리투자제1호기업인수목적",
+      "asOfDate": "2026-12-02",
+      "sourceObservationAsOfDate": "2026-12-02",
+      "subscriptionStart": "2026-12-02",
+      "subscriptionEnd": "2026-12-03",
+      "eligibility": "upcoming_start_on_or_before_as_of",
+      "sourceUrl": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20261130001304&dcmNo=11683090&eleId=7&offset=360058&length=265434&dtd=dart4.xsd",
+      "observedUrl": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20261130001304&dcmNo=11683090&eleId=7&offset=360058&length=265434&dtd=dart4.xsd",
+      "latestFilingSearch": {
+        "name": "search",
+        "url": "https://dart.fss.or.kr/dsab001/search.ax?textCrpNm=%EC%9A%B0%EB%A6%AC%ED%88%AC%EC%9E%90%EC%A0%9C1%ED%98%B8%EA%B8%B0%EC%97%85%EC%9D%B8%EC%88%98%EB%AA%A9%EC%A0%81&startDate=20261101&endDate=20261202&currentPage=1&maxResults=100&maxLinks=10&sort=date&series=desc&finalReport=recent&pageGubun=corp",
+        "rawFile": "search.html",
+        "httpStatus": 200,
+        "rawSha256": "559b60a29cd1371489833a58c6006a4d0578857aaf03a4fd8278d621c9f5aaea",
+        "requestStartedAtKst": "2026-12-02T22:55:05.754150+09:00",
+        "responseCompletedAtKst": "2026-12-02T22:55:06.131606+09:00",
+        "bytes": 4915,
+        "issuer": "우리투자제1호기업인수목적",
+        "latestRcpNo": "20261130001304",
+        "latestFilingTitle": "[기재정정] 투자설명서",
+        "latestFilingDate": "2026.11.30"
+      },
+      "latestScheduleReport": {
+        "name": "report",
+        "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20261130001304&dcmNo=11683090&eleId=7&offset=360058&length=265434&dtd=dart4.xsd",
+        "rawFile": "report.html",
+        "httpStatus": 200,
+        "rawSha256": "286b3e7223bb8052974c8121e7d4c5925cb8063475a1b80451231884e1980fa3",
+        "requestStartedAtKst": "2026-12-02T22:55:06.134838+09:00",
+        "responseCompletedAtKst": "2026-12-02T22:55:07.090435+09:00",
+        "bytes": 396317,
+        "issuer": "우리투자제1호기업인수목적",
+        "rcpNo": "20261130001304",
+        "reportTitle": "[기재정정] 투자설명서",
+        "subscriptionStart": "2026-12-02",
+        "subscriptionEnd": "2026-12-03"
+      }
+    }
+  ],
+  "feedVerifiedValues": {
+    "ipo_competition_data/index.json": {
+      "latestCompetitionRate": 2.1,
+      "latestSnapshotAt": "2026-12-02T16:01:26+09:00",
+      "listingDate": "2026-12-14",
+      "identifiers": {
+        "subscriptionKey": "우리투자제1호스팩_20261202_20261203",
+        "normalizedCompany": "우리투자제1호스팩",
+        "corpCode": null,
+        "stockCode": "0227D0",
+        "kindCode": null,
+        "isin": null
+      }
+    },
+    "ipo_competition_data/upcoming.json": {},
+    "ipo_competition_data/active.json": {
+      "latestCompetitionRate": 2.1,
+      "latestSnapshotAt": "2026-12-02T16:01:26+09:00",
+      "listingDate": "2026-12-14",
+      "identifiers": {
+        "subscriptionKey": "우리투자제1호스팩_20261202_20261203",
+        "normalizedCompany": "우리투자제1호스팩",
+        "corpCode": null,
+        "stockCode": "0227D0",
+        "kindCode": null,
+        "isin": null
+      }
+    },
+    "ipo_competition_data/dashboard.json": {
+      "latestCompetitionRate": 2.1,
+      "latestSnapshotAt": "2026-12-02T16:01:26+09:00",
+      "listingDate": "2026-12-14",
+      "identifiers": {
+        "subscriptionKey": "우리투자제1호스팩_20261202_20261203",
+        "normalizedCompany": "우리투자제1호스팩",
+        "corpCode": null,
+        "stockCode": "0227D0",
+        "kindCode": null,
+        "isin": null
+      }
+    },
+    "ipo_competition_data/yearly/2026.json": {
+      "latestCompetitionRate": 2.1,
+      "latestSnapshotAt": "2026-12-02T16:01:26+09:00",
+      "listingDate": "2026-12-14",
+      "identifiers": {
+        "subscriptionKey": "우리투자제1호스팩_20261202_20261203",
+        "normalizedCompany": "우리투자제1호스팩",
+        "corpCode": null,
+        "stockCode": "0227D0",
+        "kindCode": null,
+        "isin": null
+      }
+    }
+  },
+  "sourceObservations": [
+    {
+      "kind": "broker_reported_on_subscription_day",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/detail?code=A0227D0",
+      "sourceUpdatedAt": "2026-12-02T16:01:26+09:00",
+      "observedAt": "2026-12-02T22:55:05.752822+09:00",
+      "rawSha256": "0da089742ae5d438d34f4baa7f40182b7fb46b664d6fc4fd84f1b23c9fd8e963"
+    }
+  ],
+  "manualFundamentalsAbsent": true
+}

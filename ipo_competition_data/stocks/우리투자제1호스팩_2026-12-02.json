@@ -5,7 +5,7 @@
     "subscriptionKey": "우리투자제1호스팩_20261202_20261203",
     "normalizedCompany": "우리투자제1호스팩",
     "corpCode": null,
-    "stockCode": null,
+    "stockCode": "0227D0",
     "kindCode": null,
     "isin": null
   },
@@ -41,13 +41,41 @@
     "putbackSummary": "투자설명서상 일반청약자 환매청구권 없음"
   },
   "outcome": null,
-  "snapshots": [],
+  "snapshots": [
+    {
+      "capturedAt": "2026-12-02T16:01:26+09:00",
+      "source": "naver_ipo_broker_close_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/detail?code=A0227D0",
+      "brokers": [
+        {
+          "name": "우리투자증권",
+          "offeredShares": 1625000,
+          "subscribedShares": null,
+          "offerPrice": 2000,
+          "depositRate": null,
+          "feeKrw": null,
+          "competitionRate": 2.1,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 4.2,
+          "equalAllocationShares": 812500,
+          "proportionalAllocationShares": 812500,
+          "expectedEqualShares": null,
+          "applicationCount": 2719
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 1625000,
+        "subscribedShares": null,
+        "competitionRate": 2.1
+      }
+    }
+  ],
   "analysis": {
     "methodVersion": "ipo-score-v5-demand-value",
     "score": {
-      "overall": 62,
+      "overall": 64,
       "grade": "B-",
-      "confidence": 0.65,
+      "confidence": 0.9,
       "factors": {
         "competition": 4,
         "institutionDemand": 22,
@@ -56,60 +84,71 @@
         "market": 5,
         "leadManagers": 3,
         "recency": 4,
-        "dataCompleteness": 6
+        "dataCompleteness": 8
       },
-      "demand": 62,
-      "value": 62,
+      "demand": 64,
+      "value": 64,
       "mode": "spac_live_balanced"
     },
     "expectedReturn": {
-      "expectedListingGainRate": 0.6521,
-      "bearCaseListingGainRate": 0.0021,
-      "baseCaseListingGainRate": 0.6521,
-      "bullCaseListingGainRate": 1.3521,
+      "expectedListingGainRate": 0.6307,
+      "bearCaseListingGainRate": -0.0193,
+      "baseCaseListingGainRate": 0.6307,
+      "bullCaseListingGainRate": 1.3307,
       "expectedAllocatedShares": {
-        "minimumSubscription": 0.013,
-        "oneMillionKrw": 0.625,
-        "fiveMillionKrw": 3.125
+        "minimumSubscription": 200.0,
+        "oneMillionKrw": 200.0,
+        "fiveMillionKrw": 200.0
       },
       "expectedProfitKrw": {
-        "minimumSubscription": 16,
-        "oneMillionKrw": 815,
-        "fiveMillionKrw": 4076
+        "minimumSubscription": 252287,
+        "oneMillionKrw": 252287,
+        "fiveMillionKrw": 252287
       },
       "assumptions": {
         "offerPrice": 2000,
-        "competitionRate": null,
+        "competitionRate": 2.1,
         "feeKrw": null,
         "method": "ipo_score_v4_spac_listing_day_momentum",
         "spacModel": true,
-        "proportionalCompetitionRate": null,
+        "proportionalCompetitionRate": 4.2,
         "institutionCompetitionRate": 1150.14,
         "retailTailBoost": 0.0,
         "proportionalTailBoost": 0.0,
         "institutionTailBoost": 0.0,
         "lowLockupVolatility": true,
-        "uncalibratedBaseGainRate": 0.4380054545454546,
-        "calibrationApplied": 0.2141,
-        "calibrationSampleCount": 6,
-        "calibrationCompetitionBucket": null
+        "uncalibratedBaseGainRate": 0.4143163636363637,
+        "calibrationApplied": 0.2164,
+        "calibrationSampleCount": 7,
+        "calibrationCompetitionBucket": "0-499"
       }
     },
     "decision": {
       "level": "neutral",
       "label": "중립",
       "reasons": [
-        "스팩 전용 보정으로 일반 IPO 확약률 대신 상장일 수급 요인을 반영했습니다."
+        "최근 확인된 일반청약 경쟁률은 2.1대 1입니다.",
+        "스팩 전용 보정으로 비례 경쟁률 4.2대 1을 상장일 수급 요인에 반영했습니다."
       ],
       "warnings": [
         "스팩의 낮은 기관 확약률은 일반 IPO 안정성 감점이 아니라 상장일 변동성 위험으로 해석합니다.",
         "본 지표는 투자 권유가 아니라 공개 데이터 기반 참고값입니다."
       ]
     },
-    "brokerScores": [],
+    "brokerScores": [
+      {
+        "broker": "우리투자증권",
+        "equalScore": 100,
+        "proportionalScore": 100,
+        "expectedEqualShares": 298.8231,
+        "estimatedDepositForOneProportionalShare": 4200,
+        "feeKrw": null,
+        "dataQuality": "broker_verified"
+      }
+    ],
     "inputs": {
-      "latestCompetitionRate": null,
-      "snapshotCount": 0,
+      "latestCompetitionRate": 2.1,
+      "snapshotCount": 1,
       "leadManagerCount": 1,
       "market": "KOSDAQ",
       "hasOfferPrice": true,
@@ -118,8 +157,8 @@
       "floatRate": 0.9489,
       "hasOutcome": false,
       "scoreMode": "spac_live_balanced",
-      "demandScore": 62,
-      "valueScore": 62
+      "demandScore": 64,
+      "valueScore": 64
     },
     "disclaimer": "공개 데이터 기반 참고 지표이며 투자 권유가 아닙니다."
   }
