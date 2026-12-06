@@ -1,0 +1,255 @@
+{
+  "baseHead": "d26b23b05f3edb72deab1e7234882f342dd12b73",
+  "target": {
+    "id": "우리투자제1호스팩_2026-12-02",
+    "issuer": "우리투자제1호스팩",
+    "company": "우리투자제1호스팩",
+    "stockCode": "0227D0"
+  },
+  "canonicalPaths": [
+    "data/broker_snapshots/2026-12-07-woori.json"
+  ],
+  "canonicalEventPath": "data/discovered/ipo_events.json",
+  "canonicalManualPath": "data/manual_fundamentals.json",
+  "changedDataPaths": [
+    "data/broker_snapshots/2026-12-07-woori.json",
+    "ipo_competition_data/stocks/우리투자제1호스팩_2026-12-02.json",
+    "ipo_competition_data/index.json",
+    "ipo_competition_data/dashboard.json",
+    "ipo_competition_data/recent.json",
+    "ipo_competition_data/yearly/2026.json"
+  ],
+  "allowedChangedPaths": [
+    "data/broker_snapshots/2026-12-07-woori.json",
+    "ipo_competition_data/stocks/우리투자제1호스팩_2026-12-02.json",
+    "ipo_competition_data/index.json",
+    "ipo_competition_data/dashboard.json",
+    "ipo_competition_data/recent.json",
+    "ipo_competition_data/yearly/2026.json",
+    "doc/verified-delta-manifests/2026-12-07-woori.json"
+  ],
+  "canonicalVerifiedFields": {},
+  "verifiedManualFields": {},
+  "verifiedFields": {
+    "snapshots.1.brokers.0.name": "우리투자증권",
+    "snapshots.1.brokers.0.offeredShares": 1625000,
+    "snapshots.1.brokers.0.offerPrice": 2000,
+    "snapshots.1.brokers.0.competitionRate": 145.33,
+    "snapshots.1.brokers.0.proportionalCompetitionRate": 290.66,
+    "snapshots.1.brokers.0.applicationCount": 19387,
+    "snapshots.1.brokers.0.equalAllocationShares": 812500,
+    "snapshots.1.brokers.0.proportionalAllocationShares": 812500
+  },
+  "feedPaths": [
+    "ipo_competition_data/index.json",
+    "ipo_competition_data/dashboard.json",
+    "ipo_competition_data/recent.json",
+    "ipo_competition_data/yearly/2026.json"
+  ],
+  "feedMembership": {
+    "ipo_competition_data/index.json": "preserve",
+    "ipo_competition_data/dashboard.json": "preserve",
+    "ipo_competition_data/recent.json": "preserve",
+    "ipo_competition_data/yearly/2026.json": "preserve"
+  },
+  "feedParityFields": [],
+  "feedVerifiedValues": {
+    "ipo_competition_data/index.json": {
+      "identifiers": {
+        "subscriptionKey": "우리투자제1호스팩_20261202_20261203",
+        "normalizedCompany": "우리투자제1호스팩",
+        "corpCode": null,
+        "stockCode": "0227D0",
+        "kindCode": null,
+        "isin": null
+      },
+      "latestCompetitionRate": 145.33,
+      "latestSnapshotAt": "2026-12-03T16:02:35+09:00"
+    },
+    "ipo_competition_data/dashboard.json": {
+      "identifiers": {
+        "subscriptionKey": "우리투자제1호스팩_20261202_20261203",
+        "normalizedCompany": "우리투자제1호스팩",
+        "corpCode": null,
+        "stockCode": "0227D0",
+        "kindCode": null,
+        "isin": null
+      },
+      "latestCompetitionRate": 145.33,
+      "latestSnapshotAt": "2026-12-03T16:02:35+09:00"
+    },
+    "ipo_competition_data/recent.json": {
+      "identifiers": {
+        "subscriptionKey": "우리투자제1호스팩_20261202_20261203",
+        "normalizedCompany": "우리투자제1호스팩",
+        "corpCode": null,
+        "stockCode": "0227D0",
+        "kindCode": null,
+        "isin": null
+      },
+      "latestCompetitionRate": 145.33,
+      "latestSnapshotAt": "2026-12-03T16:02:35+09:00"
+    },
+    "ipo_competition_data/yearly/2026.json": {
+      "identifiers": {
+        "subscriptionKey": "우리투자제1호스팩_20261202_20261203",
+        "normalizedCompany": "우리투자제1호스팩",
+        "corpCode": null,
+        "stockCode": "0227D0",
+        "kindCode": null,
+        "isin": null
+      },
+      "latestCompetitionRate": 145.33,
+      "latestSnapshotAt": "2026-12-03T16:02:35+09:00"
+    }
+  },
+  "feedGeneratedAt": {
+    "ipo_competition_data/index.json": "2026-12-07T02:27:48.639958",
+    "ipo_competition_data/dashboard.json": "2026-12-07T02:27:48.639958",
+    "ipo_competition_data/recent.json": "2026-12-07T02:27:48.639958",
+    "ipo_competition_data/yearly/2026.json": "2026-12-07T02:27:48.639958"
+  },
+  "allowedFeedLeafPointers": {
+    "ipo_competition_data/index.json": [
+      "/expectedGainRate",
+      "/latestCompetitionRate",
+      "/latestSnapshotAt",
+      "/score"
+    ],
+    "ipo_competition_data/dashboard.json": [
+      "/bestBrokerCompetitionRate",
+      "/latestCompetitionRate",
+      "/latestSnapshotAt",
+      "/score"
+    ],
+    "ipo_competition_data/recent.json": [
+      "/expectedGainRate",
+      "/grade",
+      "/latestCompetitionRate",
+      "/latestSnapshotAt",
+      "/score"
+    ],
+    "ipo_competition_data/yearly/2026.json": [
+      "/expectedGainRate",
+      "/latestCompetitionRate",
+      "/latestSnapshotAt",
+      "/score"
+    ]
+  },
+  "allowedStockLeafPointers": [
+    "/analysis/brokerScores",
+    "/analysis/decision/reasons",
+    "/analysis/expectedReturn/assumptions/calibrationApplied",
+    "/analysis/expectedReturn/assumptions/calibrationSampleCount",
+    "/analysis/expectedReturn/assumptions/competitionRate",
+    "/analysis/expectedReturn/assumptions/proportionalCompetitionRate",
+    "/analysis/expectedReturn/assumptions/uncalibratedBaseGainRate",
+    "/analysis/expectedReturn/baseCaseListingGainRate",
+    "/analysis/expectedReturn/bearCaseListingGainRate",
+    "/analysis/expectedReturn/bullCaseListingGainRate",
+    "/analysis/expectedReturn/expectedAllocatedShares/fiveMillionKrw",
+    "/analysis/expectedReturn/expectedAllocatedShares/minimumSubscription",
+    "/analysis/expectedReturn/expectedAllocatedShares/oneMillionKrw",
+    "/analysis/expectedReturn/expectedListingGainRate",
+    "/analysis/expectedReturn/expectedProfitKrw/fiveMillionKrw",
+    "/analysis/expectedReturn/expectedProfitKrw/minimumSubscription",
+    "/analysis/expectedReturn/expectedProfitKrw/oneMillionKrw",
+    "/analysis/inputs/demandScore",
+    "/analysis/inputs/latestCompetitionRate",
+    "/analysis/inputs/snapshotCount",
+    "/analysis/inputs/valueScore",
+    "/analysis/score/demand",
+    "/analysis/score/factors/competition",
+    "/analysis/score/factors/recency",
+    "/analysis/score/overall",
+    "/analysis/score/value",
+    "/snapshots"
+  ],
+  "allowedCanonicalEventLeafPointers": [],
+  "allowedCanonicalManualLeafPointers": [],
+  "expectedSnapshots": [
+    {
+      "capturedAt": "2026-12-02T16:01:26+09:00",
+      "source": "naver_ipo_broker_close_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/detail?code=A0227D0",
+      "brokers": [
+        {
+          "name": "우리투자증권",
+          "offeredShares": 1625000,
+          "subscribedShares": null,
+          "offerPrice": 2000,
+          "depositRate": null,
+          "feeKrw": null,
+          "competitionRate": 2.1,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 4.2,
+          "equalAllocationShares": 812500,
+          "proportionalAllocationShares": 812500,
+          "expectedEqualShares": null,
+          "applicationCount": 2719
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 1625000,
+        "subscribedShares": null,
+        "competitionRate": 2.1
+      }
+    },
+    {
+      "capturedAt": "2026-12-03T16:02:35+09:00",
+      "source": "naver_ipo_broker_close_observation",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/detail?code=A0227D0",
+      "brokers": [
+        {
+          "name": "우리투자증권",
+          "offeredShares": 1625000,
+          "subscribedShares": null,
+          "offerPrice": 2000,
+          "depositRate": null,
+          "feeKrw": null,
+          "competitionRate": 145.33,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 290.66,
+          "equalAllocationShares": 812500,
+          "proportionalAllocationShares": 812500,
+          "expectedEqualShares": null,
+          "applicationCount": 19387
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 1625000,
+        "subscribedShares": null,
+        "competitionRate": 145.33
+      }
+    }
+  ],
+  "requireEmptyRetailSnapshots": false,
+  "retainedNullFields": [],
+  "sourceRecordFields": {
+    "broker.name": "우리투자증권",
+    "broker.offeredShares": 1625000,
+    "broker.offerPrice": 2000,
+    "broker.competitionRate": 145.33,
+    "broker.proportionalCompetitionRate": 290.66,
+    "broker.applicationCount": 19387,
+    "broker.equalAllocationShares": 812500,
+    "broker.proportionalAllocationShares": 812500
+  },
+  "assertNotMemberPaths": [
+    "ipo_competition_data/upcoming.json"
+  ],
+  "membershipRemovalEvidence": [],
+  "sourceObservation": {
+    "field": "brokers",
+    "sourceUrl": "https://m.stock.naver.com/front-api/ipo/detail?code=A0227D0",
+    "rawSha256": "2f207bdc461fd6e7ad146bde5548927e964c1c81bcfd8e55a2139f1cd93ee81c"
+  },
+  "sourceObservations": [
+    {
+      "field": "brokers",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/detail?code=A0227D0",
+      "rawSha256": "2f207bdc461fd6e7ad146bde5548927e964c1c81bcfd8e55a2139f1cd93ee81c"
+    }
+  ],
+  "manualFundamentalsAbsent": true
+}
