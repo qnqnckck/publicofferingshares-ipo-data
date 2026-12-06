@@ -5,7 +5,7 @@
     "subscriptionKey": "신영해피투모로우제12호스팩_20261124_20261125",
     "normalizedCompany": "신영해피투모로우제12호스팩",
     "corpCode": null,
-    "stockCode": null,
+    "stockCode": "0231Y0",
     "kindCode": null,
     "isin": null
   },
@@ -40,7 +40,13 @@
     "hasPutbackRight": false,
     "putbackSummary": "증권신고서상 일반청약자 환매청구권 없음"
   },
-  "outcome": null,
+  "outcome": {
+    "listingDate": "2026-12-03",
+    "openReturnRate": 0.2,
+    "highReturnRate": 0.3525,
+    "closeReturnRate": -0.0655,
+    "sourceUrl": "https://fchart.stock.naver.com/sise.nhn?symbol=0231Y0&timeframe=day&count=20&requestType=0"
+  },
   "snapshots": [
     {
       "capturedAt": "2026-11-25T16:03:09+09:00",
@@ -118,19 +124,19 @@
       "mode": "spac_live_balanced"
     },
     "expectedReturn": {
-      "expectedListingGainRate": 0.6431,
-      "bearCaseListingGainRate": -0.0069,
-      "baseCaseListingGainRate": 0.6431,
-      "bullCaseListingGainRate": 1.3431,
+      "expectedListingGainRate": 0.5727,
+      "bearCaseListingGainRate": -0.0773,
+      "baseCaseListingGainRate": 0.5727,
+      "bullCaseListingGainRate": 1.2727,
       "expectedAllocatedShares": {
         "minimumSubscription": 19.112,
         "oneMillionKrw": 21.047,
         "fiveMillionKrw": 28.944
       },
       "expectedProfitKrw": {
-        "minimumSubscription": 24581,
-        "oneMillionKrw": 27069,
-        "fiveMillionKrw": 37227
+        "minimumSubscription": 21890,
+        "oneMillionKrw": 24106,
+        "fiveMillionKrw": 33151
       },
       "assumptions": {
         "offerPrice": 2000,
@@ -145,8 +151,8 @@
         "institutionTailBoost": 0.012633333333333326,
         "lowLockupVolatility": true,
         "uncalibratedBaseGainRate": 0.4266717636363636,
-        "calibrationApplied": 0.2164,
-        "calibrationSampleCount": 6,
+        "calibrationApplied": 0.146,
+        "calibrationSampleCount": 8,
         "calibrationCompetitionBucket": "0-499"
       }
     },
@@ -182,7 +188,7 @@
       "institutionCompetitionRate": 1275.8,
       "lockupCommitmentRate": 0.0015674793680988018,
       "floatRate": 0.9835,
-      "hasOutcome": false,
+      "hasOutcome": true,
       "scoreMode": "spac_live_balanced",
       "demandScore": 64,
       "valueScore": 64
