@@ -1,0 +1,105 @@
+{
+  "baseHead": "1bfffe795e9049975d408ab36646f9e21cf0813a",
+  "target": {
+    "id": "엔키화이트햇_2026-12-01",
+    "issuer": "엔키화이트햇",
+    "company": "엔키화이트햇",
+    "stockCode": "0091L0",
+    "date": "2026-12-01"
+  },
+  "allowedChangedPaths": [
+    "ipo_competition_data/active.json",
+    "doc/verified-delta-manifests/2026-12-07-enki-routing.json"
+  ],
+  "changedDataPaths": [
+    "ipo_competition_data/active.json"
+  ],
+  "canonicalPaths": [],
+  "canonicalEventPath": "data/discovered/ipo_events.json",
+  "canonicalManualPath": "data/manual_fundamentals.json",
+  "canonicalVerifiedFields": {
+    "subscriptionStart": "2026-12-01",
+    "subscriptionEnd": "2026-12-02"
+  },
+  "verifiedManualFields": {},
+  "verifiedFields": {
+    "subscriptionStart": "2026-12-01",
+    "subscriptionEnd": "2026-12-02"
+  },
+  "feedPaths": [
+    "ipo_competition_data/active.json"
+  ],
+  "feedMembership": {
+    "ipo_competition_data/active.json": "none"
+  },
+  "feedGeneratedAt": {
+    "ipo_competition_data/active.json": "2026-12-07T02:27:34.745145"
+  },
+  "feedParityFields": [],
+  "allowedFeedLeafPointers": {},
+  "allowedStockLeafPointers": [],
+  "allowedCanonicalEventLeafPointers": [],
+  "allowedCanonicalManualLeafPointers": [],
+  "membershipAsOfDate": "2026-12-07",
+  "assertNotMemberPaths": [
+    "ipo_competition_data/active.json"
+  ],
+  "sourceRecordFields": {
+    "latest.rcpNo": "20261204000207"
+  },
+  "membershipRemovalEvidence": [
+    {
+      "name": "canonical",
+      "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20261130001208&dcmNo=11682953&eleId=7&offset=419027&length=266432&dtd=dart4.xsd",
+      "rawFile": "canonical.html",
+      "rawSha256": "20828430dd7a2d791dbdb83649c18f3c66ef438b3e3b12918363e689ed5fb03a",
+      "requestStartedAtKst": "2026-12-07T02:20:29.427771+09:00",
+      "responseCompletedAtKst": "2026-12-07T02:20:30.279507+09:00",
+      "httpStatus": 200,
+      "bytes": 372584,
+      "path": "ipo_competition_data/active.json",
+      "id": "엔키화이트햇_2026-12-01",
+      "issuer": "엔키화이트햇",
+      "asOfDate": "2026-12-07",
+      "sourceObservationAsOfDate": "2026-12-07",
+      "eligibility": "active_end_before_as_of",
+      "sourceUrl": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20261130001208&dcmNo=11682953&eleId=7&offset=419027&length=266432&dtd=dart4.xsd",
+      "observedUrl": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20261130001208&dcmNo=11682953&eleId=7&offset=419027&length=266432&dtd=dart4.xsd",
+      "latestFilingSearch": {
+        "name": "search",
+        "url": "https://dart.fss.or.kr/dsab001/search.ax?textCrpNm=%EC%97%94%ED%82%A4%ED%99%94%EC%9D%B4%ED%8A%B8%ED%96%87&startDate=20261101&endDate=20261207&currentPage=1&maxResults=100&maxLinks=10&sort=date&series=desc&finalReport=recent&pageGubun=corp",
+        "rawFile": "search.html",
+        "rawSha256": "f2d5d6356937925c8e9ef5e0693630b9ff2fbbc8b47b6cf932d9313a02258f46",
+        "requestStartedAtKst": "2026-12-07T02:20:04.127301+09:00",
+        "responseCompletedAtKst": "2026-12-07T02:20:04.597249+09:00",
+        "httpStatus": 200,
+        "bytes": 4645,
+        "issuer": "엔키화이트햇",
+        "latestRcpNo": "20261204000207",
+        "latestFilingDate": "2026.12.04",
+        "latestFilingTitle": "증권발행실적보고서"
+      },
+      "latestScheduleReport": {
+        "name": "result",
+        "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20261204000207&dcmNo=11690426&eleId=5&offset=6989&length=107074&dtd=dart4.xsd",
+        "rawFile": "result.html",
+        "rawSha256": "000f3358c2eebea1a51d427174187fcfe5e591588c968a197a70fcebc70559b2",
+        "requestStartedAtKst": "2026-12-07T02:20:05.229761+09:00",
+        "responseCompletedAtKst": "2026-12-07T02:20:05.656510+09:00",
+        "httpStatus": 200,
+        "bytes": 78332,
+        "issuer": "엔키화이트햇",
+        "rcpNo": "20261204000207",
+        "reportTitle": "증권발행실적보고서",
+        "subscriptionStart": "2026-12-01",
+        "subscriptionEnd": "2026-12-02"
+      },
+      "subscriptionStart": "2026-12-01",
+      "subscriptionEnd": "2026-12-02"
+    }
+  ],
+  "feedVerifiedValues": {
+    "ipo_competition_data/active.json": {}
+  },
+  "manualFundamentalsAbsent": false
+}
