@@ -1,0 +1,129 @@
+{
+  "policyVersion": "verified_delta_with_deferred_nulls_v1",
+  "baseHead": "9a431fc7b16b235d9fb1744264b8fa2a2d6722bf",
+  "target": {
+    "id": "스카이랩스_2026-08-26",
+    "company": "스카이랩스",
+    "issuer": "스카이랩스",
+    "stockCode": null
+  },
+  "allowedChangedPaths": [
+    "data/discovered/ipo_events.json",
+    "ipo_competition_data/stocks/스카이랩스_2026-08-26.json",
+    "ipo_competition_data/index.json",
+    "ipo_competition_data/dashboard.json",
+    "ipo_competition_data/recent.json",
+    "ipo_competition_data/yearly/2026.json",
+    "doc/verified-delta-manifests/2026-12-08-skylabs.json"
+  ],
+  "changedDataPaths": [
+    "data/discovered/ipo_events.json",
+    "ipo_competition_data/stocks/스카이랩스_2026-08-26.json",
+    "ipo_competition_data/index.json",
+    "ipo_competition_data/dashboard.json",
+    "ipo_competition_data/recent.json",
+    "ipo_competition_data/yearly/2026.json"
+  ],
+  "canonicalPaths": [
+    "data/discovered/ipo_events.json"
+  ],
+  "canonicalEventPath": "data/discovered/ipo_events.json",
+  "canonicalManualPath": "data/manual_fundamentals.json",
+  "feedPaths": [
+    "ipo_competition_data/index.json",
+    "ipo_competition_data/dashboard.json",
+    "ipo_competition_data/recent.json",
+    "ipo_competition_data/yearly/2026.json"
+  ],
+  "feedMembership": {
+    "ipo_competition_data/index.json": "preserve",
+    "ipo_competition_data/dashboard.json": "preserve",
+    "ipo_competition_data/recent.json": "preserve",
+    "ipo_competition_data/yearly/2026.json": "preserve"
+  },
+  "feedParityFields": [
+    "lockupReleaseDate"
+  ],
+  "allowedStockLeafPointers": [
+    "/lockupReleaseDate"
+  ],
+  "allowedCanonicalEventLeafPointers": [
+    "/lockupReleaseDate"
+  ],
+  "allowedCanonicalManualLeafPointers": [],
+  "allowedFeedLeafPointers": {
+    "ipo_competition_data/index.json": [
+      "/lockupReleaseDate"
+    ],
+    "ipo_competition_data/dashboard.json": [
+      "/lockupReleaseDate"
+    ],
+    "ipo_competition_data/recent.json": [
+      "/lockupReleaseDate"
+    ],
+    "ipo_competition_data/yearly/2026.json": [
+      "/lockupReleaseDate"
+    ]
+  },
+  "verifiedFields": {
+    "lockupReleaseDate": "2026-12-04"
+  },
+  "canonicalVerifiedFields": {
+    "lockupReleaseDate": "2026-12-04"
+  },
+  "verifiedManualFields": {},
+  "sourceRecordFields": {
+    "lockupReleaseDate": "2026-12-04"
+  },
+  "retainedNullFields": [],
+  "expectedSnapshots": [
+    {
+      "capturedAt": "2026-08-26T14:38:33+09:00",
+      "source": "naver_calculator_live_intraday",
+      "sourceUrl": "https://m.stock.naver.com/front-api/ipo/calculator/operands?code=A386380",
+      "brokers": [
+        {
+          "name": "한국투자증권",
+          "offeredShares": 500000,
+          "subscribedShares": 470000,
+          "offerPrice": 10000,
+          "depositRate": 0.5,
+          "feeKrw": 2000,
+          "competitionRate": 0.94,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": 0.87,
+          "equalAllocationShares": 250000,
+          "proportionalAllocationShares": 250000,
+          "expectedEqualShares": 25.6253,
+          "applicationCount": 9756
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 500000,
+        "subscribedShares": 470000,
+        "competitionRate": 0.94
+      }
+    }
+  ],
+  "requireEmptyRetailSnapshots": false,
+  "allowedNewNullIssueCodes": [],
+  "feedGeneratedAt": {
+    "ipo_competition_data/index.json": "2026-12-08T08:55:47.295459",
+    "ipo_competition_data/dashboard.json": "2026-12-08T08:55:47.295459",
+    "ipo_competition_data/recent.json": "2026-12-08T08:55:47.295459",
+    "ipo_competition_data/yearly/2026.json": "2026-12-08T08:55:47.295459"
+  },
+  "manualFundamentalsAbsent": false,
+  "membershipAsOfDate": "2026-12-08",
+  "newMembershipReferencePath": "ipo_competition_data/index.json",
+  "membershipRemovalEvidence": [],
+  "assertNotMemberPaths": [
+    "ipo_competition_data/active.json",
+    "ipo_competition_data/upcoming.json"
+  ],
+  "sourceObservation": {
+    "url": "https://m.seibro.or.kr/cnts/company/selectRelease.do",
+    "rawSha256": "8c6964ae9cc616b56dd8bc5b3fff04b6ec4bd1265617a55f98e0b1473286138d",
+    "status": "SEIBRO 의무보유등록 해제"
+  }
+}
