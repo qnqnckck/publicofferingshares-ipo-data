@@ -95,6 +95,33 @@
         "subscribedShares": null,
         "competitionRate": 145.33
       }
+    },
+    {
+      "capturedAt": "2026-12-08T08:55:00.441383+09:00",
+      "source": "dart_official_issuance_results_report",
+      "sourceUrl": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20261207000343&dcmNo=11692803&eleId=5&offset=6310&length=79584&dtd=dart4.xsd",
+      "brokers": [
+        {
+          "name": "우리투자증권",
+          "offeredShares": 1625000,
+          "subscribedShares": 236167700,
+          "offerPrice": 2000,
+          "depositRate": null,
+          "feeKrw": null,
+          "competitionRate": 145.33396923076924,
+          "equalCompetitionRate": null,
+          "proportionalCompetitionRate": null,
+          "equalAllocationShares": 812500,
+          "proportionalAllocationShares": 812500,
+          "expectedEqualShares": null,
+          "applicationCount": 19387
+        }
+      ],
+      "aggregate": {
+        "offeredShares": 1625000,
+        "subscribedShares": 236167700,
+        "competitionRate": 145.33396923076924
+      }
     }
   ],
   "analysis": {
@@ -125,7 +152,7 @@
       "expectedAllocatedShares": {
         "minimumSubscription": 41.978,
         "oneMillionKrw": 45.35,
-        "fiveMillionKrw": 59.112
+        "fiveMillionKrw": 59.111
       },
       "expectedProfitKrw": {
         "minimumSubscription": 45549,
@@ -134,7 +161,7 @@
       },
       "assumptions": {
         "offerPrice": 2000,
-        "competitionRate": 145.33,
+        "competitionRate": 145.33396923076924,
         "feeKrw": null,
         "method": "ipo_score_v4_spac_listing_day_momentum",
         "spacModel": true,
@@ -166,16 +193,16 @@
       {
         "broker": "우리투자증권",
         "equalScore": 100,
-        "proportionalScore": 100,
+        "proportionalScore": null,
         "expectedEqualShares": 41.9095,
-        "estimatedDepositForOneProportionalShare": 290660,
+        "estimatedDepositForOneProportionalShare": null,
         "feeKrw": null,
         "dataQuality": "broker_verified"
       }
     ],
     "inputs": {
-      "latestCompetitionRate": 145.33,
-      "snapshotCount": 2,
+      "latestCompetitionRate": 145.33396923076924,
+      "snapshotCount": 3,
       "leadManagerCount": 1,
       "market": "KOSDAQ",
       "hasOfferPrice": true,
