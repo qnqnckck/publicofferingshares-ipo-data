@@ -1634,6 +1634,186 @@
         "language": "ko",
         "filingType": "철회신고서"
       }
+    },
+    {
+      "id": "마더스제약_2026-12-08",
+      "company": "마더스제약",
+      "lifecycleStatus": "withdrawn",
+      "filedDate": "2026-12-07",
+      "originalEvent": {
+        "schemaVersion": 1,
+        "id": "마더스제약_2026-12-08",
+        "company": "마더스제약",
+        "market": "KOSDAQ",
+        "industry": "합성의약품 및 기타 완제 의약품 제조업",
+        "identifiers": {
+          "subscriptionKey": "마더스제약_20261208_20261209",
+          "normalizedCompany": "마더스제약",
+          "corpCode": "01136597",
+          "stockCode": "363170"
+        },
+        "subscriptionStart": "2026-12-08",
+        "subscriptionEnd": "2026-12-09",
+        "demandForecastDate": "2026-11-27",
+        "demandForecastStart": "2026-11-27",
+        "demandForecastEnd": "2026-12-03",
+        "refundDate": "2026-12-11",
+        "listingDate": null,
+        "securityType": "IPO",
+        "leadManagers": [
+          "KB증권",
+          "NH투자증권"
+        ],
+        "fundamentals": {
+          "priceBandMin": 11000,
+          "priceBandMax": 14500,
+          "publicAllocationShares": 600000,
+          "floatRate": 0.4653,
+          "hasPutbackRight": false,
+          "putbackSummary": "일반청약자 환매청구권 없음"
+        },
+        "outcome": null,
+        "snapshots": [],
+        "sourceUrl": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20261125000378&dcmNo=11674116&eleId=9&offset=1162594&length=298459&dtd=dart4.xsd"
+      },
+      "originalStockDetail": {
+        "schemaVersion": 1,
+        "id": "마더스제약_2026-12-08",
+        "identifiers": {
+          "subscriptionKey": "마더스제약_20261208_20261209",
+          "normalizedCompany": "마더스제약",
+          "corpCode": "01136597",
+          "stockCode": "363170",
+          "kindCode": null,
+          "isin": null
+        },
+        "company": "마더스제약",
+        "market": "KOSDAQ",
+        "industry": "합성의약품 및 기타 완제 의약품 제조업",
+        "demandForecastDate": "2026-11-27",
+        "demandForecastStart": "2026-11-27",
+        "demandForecastEnd": "2026-12-03",
+        "subscriptionStart": "2026-12-08",
+        "subscriptionEnd": "2026-12-09",
+        "refundDate": "2026-12-11",
+        "listingDate": null,
+        "lockupReleaseDate": null,
+        "generalSharesDate": null,
+        "cbBwDate": null,
+        "securityType": "IPO",
+        "leadManagers": [
+          "KB증권",
+          "NH투자증권"
+        ],
+        "fundamentals": {
+          "offerPrice": null,
+          "priceBandMin": 11000,
+          "priceBandMax": 14500,
+          "topBandConfirmation": null,
+          "institutionCompetitionRate": null,
+          "institutionParticipants": null,
+          "lockupCommitmentRate": null,
+          "floatRate": 0.4653,
+          "marketCapKrw": null,
+          "publicAllocationShares": 600000,
+          "hasPutbackRight": false,
+          "putbackSummary": "일반청약자 환매청구권 없음"
+        },
+        "outcome": null,
+        "snapshots": [],
+        "analysis": {
+          "methodVersion": "ipo-score-v5-demand-value",
+          "score": {
+            "overall": 22,
+            "grade": "-",
+            "confidence": 0.4,
+            "factors": {
+              "institutionDemand": 0,
+              "demandStrength": 0,
+              "lockupCommitment": 0,
+              "pricing": 3,
+              "publicAllocation": 8,
+              "leadManagerCoverage": 2
+            },
+            "demand": 5,
+            "value": 100,
+            "mode": "general_pre_subscription_demand_value"
+          },
+          "expectedReturn": {
+            "expectedListingGainRate": 0.1962,
+            "bearCaseListingGainRate": -0.0038,
+            "baseCaseListingGainRate": 0.1962,
+            "bullCaseListingGainRate": 0.4762,
+            "expectedAllocatedShares": {
+              "minimumSubscription": 0.013,
+              "oneMillionKrw": 0.042,
+              "fiveMillionKrw": 0.208
+            },
+            "expectedProfitKrw": {
+              "minimumSubscription": 74,
+              "oneMillionKrw": 245,
+              "fiveMillionKrw": 1226
+            },
+            "assumptions": {
+              "offerPrice": null,
+              "competitionRate": null,
+              "feeKrw": null,
+              "method": "ipo_score_v6_general_competition_calibrated",
+              "generalCompetitionBaseline": 0.0,
+              "generalPriorBase": 0.016160000000000015,
+              "institutionBoost": 0.0,
+              "lockupBoost": 0.0,
+              "participantBoost": 0.0,
+              "topBandBoost": 0.0,
+              "scoreBoost": -0.04,
+              "competitionPresent": false,
+              "generalCalibrationApplied": 0.18,
+              "generalCalibrationSampleCount": 68,
+              "generalCompetitionPending": true
+            }
+          },
+          "decision": {
+            "level": "insufficient_data",
+            "label": "데이터 부족",
+            "reasons": [
+              "복수 주관사가 참여해 청약 채널이 분산되어 있습니다."
+            ],
+            "warnings": [
+              "기관 수요예측, 확약, 유통가능물량 등 핵심 입력이 부족해 신뢰도가 낮습니다.",
+              "공모가가 없어 기대 수익은 3만원 가정값으로 계산했습니다.",
+              "본 지표는 투자 권유가 아니라 공개 데이터 기반 참고값입니다."
+            ]
+          },
+          "brokerScores": [],
+          "inputs": {
+            "latestCompetitionRate": null,
+            "snapshotCount": 0,
+            "leadManagerCount": 2,
+            "market": "KOSDAQ",
+            "hasOfferPrice": false,
+            "institutionCompetitionRate": null,
+            "lockupCommitmentRate": null,
+            "floatRate": 0.4653,
+            "hasOutcome": false,
+            "scoreMode": "general_pre_subscription_demand_value",
+            "demandScore": 5,
+            "valueScore": 100
+          },
+          "disclaimer": "공개 데이터 기반 참고 지표이며 투자 권유가 아닙니다."
+        }
+      },
+      "withdrawalEvidence": {
+        "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20261207000029&dcmNo=11691835&eleId=1&offset=401&length=3541&dtd=dart4.xsd",
+        "rawFile": "raw/withdraw-body.html",
+        "sha256": "8423f5a13e748a3d024910e5cb37719a8fd5699cbc04bc8f2e08a70d4ea6ff7a",
+        "requestStartedAtKst": "2026-12-08T08:54:09.753280+09:00",
+        "responseCompletedAtKst": "2026-12-08T08:54:09.848234+09:00",
+        "sourceUrl": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20261207000029&dcmNo=11691835&eleId=1&offset=401&length=3541&dtd=dart4.xsd",
+        "rawSha256": "8423f5a13e748a3d024910e5cb37719a8fd5699cbc04bc8f2e08a70d4ea6ff7a",
+        "timezone": "Asia/Seoul",
+        "language": "ko",
+        "filingType": "철회신고서"
+      }
     }
   ]
 }
